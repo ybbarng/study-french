@@ -65,10 +65,9 @@ pnpm 은 `/opt/homebrew/bin/pnpm` 으로 부른다(다른 pnpm 이면 store 가 
 ## 배포와 비밀 (이름만, 값은 적지 않는다)
 
 - main push → 저장소 맨 위 `.github/workflows/app-image.yml` 이 이미지 `ghcr.io/ybbarng/study-fr`(앱)·`study-fr-tools`(마이그레이션)를 만들고 서버 `deploy.sh` 를 부른다. `app/**` 밖(학습 기록)이나 `app/docs/`·`*.md` 만 바뀐 push 는 돌지 않는다. 자세한 것은 [docs/DEPLOY.md](docs/DEPLOY.md).
-- GitHub Actions 비밀: `SERVER_HOST`, `SERVER_USER`, `SERVER_PORT`, `SERVER_SSH_KEY`(배포 키, 서버 `authorized_keys` 에서 forced-command 로 `servers/byb.kr/apps/ftf/deploy.sh` 에 묶임), `GITHUB_TOKEN`(자동, GHCR 받기에 씀).
-- 서버 비밀: `servers/byb.kr/apps/ftf/.env` 의 `ADMIN_PASSWORD`. 앱이 읽는 환경 변수는 이것 하나.
-- 서버 설정: `ybbarng/servers` 저장소 `byb.kr/apps/ftf/`(compose.yaml, deploy.sh). DB 는 서버 `~/data/ftf/`(progress.db, exercises.db), 배포마다 백업 14개.
-- 3단계(배포 옮기기)에서 바뀔 것: 이미지 이름, 워크플로 위치와 경로 필터(`app/**`), deploy.sh 경로와 배포 키 forced-command.
+- GitHub Actions 비밀: `SERVER_HOST`, `SERVER_USER`, `SERVER_PORT`, `SERVER_SSH_KEY`(배포 키, 서버 `authorized_keys` 에서 forced-command 로 `servers/byb.kr/apps/study-fr/deploy.sh study-fr` 에 묶임), `GITHUB_TOKEN`(자동, GHCR 받기에 씀).
+- 서버 비밀: `servers/byb.kr/apps/study-fr/.env` 의 `ADMIN_PASSWORD`. 앱이 읽는 환경 변수는 이것 하나. 값을 바꾸면 컨테이너를 새로 띄워야 읽는다(다음 배포나 `ssh byb-ops recreate study-fr`).
+- 서버 설정: `ybbarng/servers` 저장소 `byb.kr/apps/study-fr/`(compose.yaml, deploy.sh), 컨테이너 `study-fr-study-fr-1`. DB 는 서버 `~/data/study-fr/`(progress.db, exercises.db), 배포마다 백업 14개. 2026-12-06 서버 쪽 이름을 ftf 에서 study-fr 로 바꿨다(servers a42210d·dfd9931).
 
 ## DELF 를 수준마다 미니 100 + 실제 25 로 늘리기
 
