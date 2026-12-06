@@ -1,6 +1,6 @@
 "use client";
 
-import { KeyRound, Loader2, Lock, Unlock } from "lucide-react";
+import { Eye, EyeOff, KeyRound, Loader2, Lock, Unlock } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   AUTH_CHANGE_EVENT,
@@ -21,6 +21,8 @@ export default function PasswordPrompt() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [isChecking, setIsChecking] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // 넣은 암호를 눈 단추로 보이게 한다(오타 확인용). 창을 닫으면 다시 가린다
+  const [showPassword, setShowPassword] = useState(false);
 
   useEffect(() => {
     const sync = () => setIsAuthenticated(!!getStoredPassword());
@@ -40,6 +42,7 @@ export default function PasswordPrompt() {
     setIsOpen(false);
     setPassword("");
     setError(null);
+    setShowPassword(false);
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -83,7 +86,10 @@ export default function PasswordPrompt() {
       <div className="relative">
         <form onSubmit={handleSubmit} className="flex items-center gap-2">
           <Input
-            type="password"
+            type={showPassword ? "text" : "password"}
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
             value={password}
             onChange={(e) => {
               setPassword(e.target.value);
@@ -95,6 +101,17 @@ export default function PasswordPrompt() {
             className="h-8 w-32 text-sm bg-white/10 border-white/20 text-white placeholder:text-white/50"
             autoFocus
           />
+          <Button
+            type="button"
+            size="sm"
+            variant="ghost"
+            onClick={() => setShowPassword((v) => !v)}
+            className="h-8 px-2 text-white/80 hover:text-white hover:bg-white/10"
+            title={showPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
+            aria-pressed={showPassword}
+          >
+            {showPassword ? <EyeOff className="h-3 w-3" /> : <Eye className="h-3 w-3" />}
+          </Button>
           <Button
             type="submit"
             size="sm"

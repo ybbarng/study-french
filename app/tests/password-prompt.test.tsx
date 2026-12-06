@@ -46,6 +46,19 @@ describe("헤더 자물쇠와 저장된 암호", () => {
       expect(screen.getByTitle("Se déconnecter")).toBeInTheDocument();
     });
 
+    it("눈 단추를 누르면 넣은 암호가 보이고 다시 누르면 가려진다", () => {
+      render(<PasswordPrompt />);
+      fireEvent.click(screen.getByTitle("Entrer le mot de passe"));
+      const input = screen.getByPlaceholderText("Mot de passe");
+      expect(input).toHaveAttribute("type", "password");
+
+      fireEvent.click(screen.getByTitle("Afficher le mot de passe"));
+      expect(input).toHaveAttribute("type", "text");
+
+      fireEvent.click(screen.getByTitle("Masquer le mot de passe"));
+      expect(input).toHaveAttribute("type", "password");
+    });
+
     it("틀린 암호면 저장하지 않고 서버 메시지를 입력 칸 옆에 보인다", async () => {
       fetchMock.mockResolvedValue(json({ error: "Mot de passe incorrect." }, 401));
       render(<PasswordPrompt />);
