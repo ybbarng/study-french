@@ -63,7 +63,7 @@
 
 ## 커밋 규칙
 - 학습 기록(세션·진도·시험·작문·드릴·어휘) 커밋은 `/project:end` 실행 시에만 한다. 앱(`app/`)·말하기 운영·자료 작업은 작은 단위가 끝날 때마다 커밋한다(2026-11-23).
-- 앱(`app/`)의 명령·배포·규칙은 `app/HANDOFF.md`와 `app/docs/`를 따른다.
+- 앱(`app/`)의 명령·배포·규칙은 `app/HANDOFF.md`와 `app/docs/`를 따른다. 테스트·lint·타입 검사가 통과한 앱 변경은 묻지 않고 main에 push해 운영(study-fr.byb.kr)에 배포한다(2026-12-06 사용자).
 - 커밋 메시지 형식: `학습: [주제명] - 간단 요약` / `복습: ...` / `작문: ...`
 - 커밋 후 항상 `git push`까지 실행한다.
 - 스테이징 대상: `progress.md`, `sessions/`, `grammar/tests/`, `writing/exercises/`, `grammar/drills/`, `docs/vocabulaire.md`
