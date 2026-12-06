@@ -1,22 +1,22 @@
 # 말하기 세션 카드 (v10)
 
 이 파일은 스크립트가 만든다(speaking/tools/build-sessions.mjs). 「S 월-회차」 카드를 글자 그대로 쓴다.
-복습 줄 = 한국어 → 프랑스어 정답. 표현의 「말하기」 = 소리 내어 말할 형태(틀 기호 없음).
+복습 줄 = 한국어만. 프랑스어 정답은 카드 끝 「복습 정답」의 같은 번호. 표현의 「말하기」 = 소리 내어 말할 형태(틀 기호 없음).
 
 ## S 11-01
 
 Session 11-01
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E79 폰 찾았어! — 잘됐다. → J'ai retrouvé mon portable ! — Tant mieux.
- E80 가게 닫았네. — 할 수 없지. → Le magasin est fermé. — Tant pis.
- E81 네 생일 깜빡했어… — 그럴 수도 있지. → J'ai oublié ton anniversaire… — Ça arrive.
- E73 토요일에 같이 밥 먹을래? → Ça te dit de manger ensemble samedi ?
- E74 토요일 정오? — 좋아. → Samedi à midi ? — Ça me va.
- E75 빨리 휴가 가고 싶어. → J'ai hâte de partir en vacances.
- E61 사실 나 커피 별로 안 좋아해. → En fait, je n'aime pas trop le café.
- E62 비가 와서 우린 집에 있었어. → Il pleuvait, du coup, on est restés à la maison.
- E63 아무튼 긴 하루였어. → Bref, c'était une longue journée.
+ 1. E79 폰 찾았어! — 잘됐다.
+ 2. E80 가게 닫았네. — 할 수 없지.
+ 3. E81 네 생일 깜빡했어… — 그럴 수도 있지.
+ 4. E73 토요일에 같이 밥 먹을래?
+ 5. E74 토요일 정오? — 좋아.
+ 6. E75 빨리 휴가 가고 싶어.
+ 7. E61 사실 나 커피 별로 안 좋아해.
+ 8. E62 비가 와서 우린 집에 있었어.
+ 9. E63 아무튼 긴 하루였어.
 오늘 표현:
 1. E82 Il vaut mieux + 동사원형 = …하는 게 낫겠어.
  말하기) Il vaut mieux…
@@ -32,21 +32,31 @@ Session 11-01
  질문) Je ne sais pas quel vin acheter. — 어떤 와인 살지 모르겠어. → À ta place, je prendrais un bordeaux.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E79 J'ai retrouvé mon portable ! — Tant mieux.
+ 2. E80 Le magasin est fermé. — Tant pis.
+ 3. E81 J'ai oublié ton anniversaire… — Ça arrive.
+ 4. E73 Ça te dit de manger ensemble samedi ?
+ 5. E74 Samedi à midi ? — Ça me va.
+ 6. E75 J'ai hâte de partir en vacances.
+ 7. E61 En fait, je n'aime pas trop le café.
+ 8. E62 Il pleuvait, du coup, on est restés à la maison.
+ 9. E63 Bref, c'était une longue journée.
 
 ## S 11-02
 
 Session 11-02
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E82 오늘 밤엔 쉬는 게 낫겠어. → Il vaut mieux se reposer ce soir.
- E83 너 병원 가 보는 게 좋겠어. → Tu devrais voir un médecin.
- E84 내가 너라면 더 잘 거야. → À ta place, je dormirais plus.
- E76 자정까지 일했어. 완전 지쳤어. → J'ai travaillé jusqu'à minuit. Je suis crevé.
- E77 요즘 잠이 잘 안 와. → J'ai du mal à dormir en ce moment.
- E78 밥 먹을 시간이 없었어. → Je n'ai pas eu le temps de manger.
- E64 솔직히 이 게임 너무 어려워. → Franchement, ce jeu est trop difficile.
- E65 어제 콘서트? 마음에 들었어. → Le concert d'hier ? Ça m'a plu.
- E66 네 새 와인? 꽤 괜찮네! → Ton nouveau vin ? Pas mal !
+ 1. E82 오늘 밤엔 쉬는 게 낫겠어.
+ 2. E83 너 병원 가 보는 게 좋겠어.
+ 3. E84 내가 너라면 더 잘 거야.
+ 4. E76 자정까지 일했어. 완전 지쳤어.
+ 5. E77 요즘 잠이 잘 안 와.
+ 6. E78 밥 먹을 시간이 없었어.
+ 7. E64 솔직히 이 게임 너무 어려워.
+ 8. E65 어제 콘서트? 마음에 들었어.
+ 9. E66 네 새 와인? 꽤 괜찮네!
 오늘 표현:
 1. E85 J'aimerais bien … = …하고 싶어.
  말하기) J'aimerais bien…
@@ -62,21 +72,31 @@ Session 11-02
  질문) Tu viendras à ma fête samedi ? — 토요일 내 파티 올 거야? → Peut-être… on verra.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E82 Il vaut mieux se reposer ce soir.
+ 2. E83 Tu devrais voir un médecin.
+ 3. E84 À ta place, je dormirais plus.
+ 4. E76 J'ai travaillé jusqu'à minuit. Je suis crevé.
+ 5. E77 J'ai du mal à dormir en ce moment.
+ 6. E78 Je n'ai pas eu le temps de manger.
+ 7. E64 Franchement, ce jeu est trop difficile.
+ 8. E65 Le concert d'hier ? Ça m'a plu.
+ 9. E66 Ton nouveau vin ? Pas mal !
 
 ## S 11-03
 
 Session 11-03
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E85 피아노 배워 보고 싶어. → J'aimerais bien apprendre le piano.
- E86 이번 여름에 브르타뉴에 갈 생각이야. → Je compte partir en Bretagne cet été.
- E87 내일 와? — 그때 가서 보자. → Tu viens demain ? — On verra.
- E79 폰 찾았어! — 잘됐다. → J'ai retrouvé mon portable ! — Tant mieux.
- E80 가게 닫았네. — 할 수 없지. → Le magasin est fermé. — Tant pis.
- E81 네 생일 깜빡했어… — 그럴 수도 있지. → J'ai oublié ton anniversaire… — Ça arrive.
- E67 도와줄 수 있어? — 문제없어. → Tu peux m'aider ? — Pas de souci.
- E68 8시에 볼까? — 좋아! → On se voit à huit heures ? — Ça marche !
- E69 나 늦었어. — 괜찮아. → Je suis en retard. — Ce n'est pas grave.
+ 1. E85 피아노 배워 보고 싶어.
+ 2. E86 이번 여름에 브르타뉴에 갈 생각이야.
+ 3. E87 내일 와? — 그때 가서 보자.
+ 4. E79 폰 찾았어! — 잘됐다.
+ 5. E80 가게 닫았네. — 할 수 없지.
+ 6. E81 네 생일 깜빡했어… — 그럴 수도 있지.
+ 7. E67 도와줄 수 있어? — 문제없어.
+ 8. E68 8시에 볼까? — 좋아!
+ 9. E69 나 늦었어. — 괜찮아.
 오늘 표현:
 1. E88 Ça fait longtemps ! = 오랜만이야!
  말하기) Ça fait longtemps !
@@ -93,21 +113,31 @@ Session 11-03
  질문) Je t'ai apporté du vin coréen. — 한국 와인 가져왔어. → Merci, ça me fait plaisir !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E85 J'aimerais bien apprendre le piano.
+ 2. E86 Je compte partir en Bretagne cet été.
+ 3. E87 Tu viens demain ? — On verra.
+ 4. E79 J'ai retrouvé mon portable ! — Tant mieux.
+ 5. E80 Le magasin est fermé. — Tant pis.
+ 6. E81 J'ai oublié ton anniversaire… — Ça arrive.
+ 7. E67 Tu peux m'aider ? — Pas de souci.
+ 8. E68 On se voit à huit heures ? — Ça marche !
+ 9. E69 Je suis en retard. — Ce n'est pas grave.
 
 ## S 11-04
 
 Session 11-04
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E88 안녕 마르크! 오랜만이야! → Salut Marc ! Ça fait longtemps !
- E89 표? 내가 할게. → Les billets ? Je m'en occupe.
- E90 선물 고마워, 기쁘다. → Merci pour le cadeau, ça me fait plaisir.
- E82 오늘 밤엔 쉬는 게 낫겠어. → Il vaut mieux se reposer ce soir.
- E83 너 병원 가 보는 게 좋겠어. → Tu devrais voir un médecin.
- E84 내가 너라면 더 잘 거야. → À ta place, je dormirais plus.
- E70 너무 비싸. — 네 말이 맞아. → C'est trop cher. — Tu as raison.
- E71 이번 달 일이 많아. — 그렇구나. → J'ai beaucoup de travail ce mois-ci. — Je vois.
- E72 나 커피 끊었어. — 정말? → J'ai arrêté le café. — Ah bon ?
+ 1. E88 안녕 마르크! 오랜만이야!
+ 2. E89 표? 내가 할게.
+ 3. E90 선물 고마워, 기쁘다.
+ 4. E82 오늘 밤엔 쉬는 게 낫겠어.
+ 5. E83 너 병원 가 보는 게 좋겠어.
+ 6. E84 내가 너라면 더 잘 거야.
+ 7. E70 너무 비싸. — 네 말이 맞아.
+ 8. E71 이번 달 일이 많아. — 그렇구나.
+ 9. E72 나 커피 끊었어. — 정말?
 오늘 표현:
 1. E61 En fait, … = 사실은 …
  말하기) En fait,…
@@ -125,24 +155,34 @@ Session 11-04
  질문) Raconte-moi ta semaine ! — 이번 주 얘기해 봐! → Réunions, bugs, réunions… Bref, une semaine normale.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E88 Salut Marc ! Ça fait longtemps !
+ 2. E89 Les billets ? Je m'en occupe.
+ 3. E90 Merci pour le cadeau, ça me fait plaisir.
+ 4. E82 Il vaut mieux se reposer ce soir.
+ 5. E83 Tu devrais voir un médecin.
+ 6. E84 À ta place, je dormirais plus.
+ 7. E70 C'est trop cher. — Tu as raison.
+ 8. E71 J'ai beaucoup de travail ce mois-ci. — Je vois.
+ 9. E72 J'ai arrêté le café. — Ah bon ?
 
 ## S 11-05
 
 Session 11-05
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E61 사실 나 커피 별로 안 좋아해. → En fait, je n'aime pas trop le café.
- E62 비가 와서 우린 집에 있었어. → Il pleuvait, du coup, on est restés à la maison.
- E63 아무튼 긴 하루였어. → Bref, c'était une longue journée.
- E85 피아노 배워 보고 싶어. → J'aimerais bien apprendre le piano.
- E86 이번 여름에 브르타뉴에 갈 생각이야. → Je compte partir en Bretagne cet été.
- E87 내일 와? — 그때 가서 보자. → Tu viens demain ? — On verra.
- E73 토요일에 같이 밥 먹을래? → Ça te dit de manger ensemble samedi ?
- E74 토요일 정오? — 좋아. → Samedi à midi ? — Ça me va.
- E75 빨리 휴가 가고 싶어. → J'ai hâte de partir en vacances.
- E64 솔직히 이 게임 너무 어려워. → Franchement, ce jeu est trop difficile.
- E65 어제 콘서트? 마음에 들었어. → Le concert d'hier ? Ça m'a plu.
- E66 네 새 와인? 꽤 괜찮네! → Ton nouveau vin ? Pas mal !
+ 1. E61 사실 나 커피 별로 안 좋아해.
+ 2. E62 비가 와서 우린 집에 있었어.
+ 3. E63 아무튼 긴 하루였어.
+ 4. E85 피아노 배워 보고 싶어.
+ 5. E86 이번 여름에 브르타뉴에 갈 생각이야.
+ 6. E87 내일 와? — 그때 가서 보자.
+ 7. E73 토요일에 같이 밥 먹을래?
+ 8. E74 토요일 정오? — 좋아.
+ 9. E75 빨리 휴가 가고 싶어.
+ 10. E64 솔직히 이 게임 너무 어려워.
+ 11. E65 어제 콘서트? 마음에 들었어.
+ 12. E66 네 새 와인? 꽤 괜찮네!
 오늘 표현:
 1. E91 Ça alors ! = 세상에, 이럴 수가!
  말하기) Ça alors !
@@ -161,24 +201,37 @@ Session 11-05
  질문) Tu as réussi ton examen, tu as eu 18 sur 20 ! — 너 시험 붙었어, 20점 만점에 18점이야! → C'est vrai ? Je n'arrive pas à y croire !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E61 En fait, je n'aime pas trop le café.
+ 2. E62 Il pleuvait, du coup, on est restés à la maison.
+ 3. E63 Bref, c'était une longue journée.
+ 4. E85 J'aimerais bien apprendre le piano.
+ 5. E86 Je compte partir en Bretagne cet été.
+ 6. E87 Tu viens demain ? — On verra.
+ 7. E73 Ça te dit de manger ensemble samedi ?
+ 8. E74 Samedi à midi ? — Ça me va.
+ 9. E75 J'ai hâte de partir en vacances.
+ 10. E64 Franchement, ce jeu est trop difficile.
+ 11. E65 Le concert d'hier ? Ça m'a plu.
+ 12. E66 Ton nouveau vin ? Pas mal !
 
 ## S 11-06
 
 Session 11-06
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E91 세상에! 너 이제 한국어 해? → Ça alors ! Tu parles coréen maintenant ?
- E92 대박, 11월에 25도야! → C'est dingue, il fait 25 degrés en novembre !
- E93 내가 이겼다고? 믿기지가 않아! → J'ai gagné ? Je n'arrive pas à y croire !
- E88 안녕 마르크! 오랜만이야! → Salut Marc ! Ça fait longtemps !
- E89 표? 내가 할게. → Les billets ? Je m'en occupe.
- E90 선물 고마워, 기쁘다. → Merci pour le cadeau, ça me fait plaisir.
- E76 자정까지 일했어. 완전 지쳤어. → J'ai travaillé jusqu'à minuit. Je suis crevé.
- E77 요즘 잠이 잘 안 와. → J'ai du mal à dormir en ce moment.
- E78 밥 먹을 시간이 없었어. → Je n'ai pas eu le temps de manger.
- E67 도와줄 수 있어? — 문제없어. → Tu peux m'aider ? — Pas de souci.
- E68 8시에 볼까? — 좋아! → On se voit à huit heures ? — Ça marche !
- E69 나 늦었어. — 괜찮아. → Je suis en retard. — Ce n'est pas grave.
+ 1. E91 세상에! 너 이제 한국어 해?
+ 2. E92 대박, 11월에 25도야!
+ 3. E93 내가 이겼다고? 믿기지가 않아!
+ 4. E88 안녕 마르크! 오랜만이야!
+ 5. E89 표? 내가 할게.
+ 6. E90 선물 고마워, 기쁘다.
+ 7. E76 자정까지 일했어. 완전 지쳤어.
+ 8. E77 요즘 잠이 잘 안 와.
+ 9. E78 밥 먹을 시간이 없었어.
+ 10. E67 도와줄 수 있어? — 문제없어.
+ 11. E68 8시에 볼까? — 좋아!
+ 12. E69 나 늦었어. — 괜찮아.
 오늘 표현:
 1. E94 Ça se tient. = 말이 되네, 일리 있어.
  말하기) Ça se tient.
@@ -197,24 +250,37 @@ Session 11-06
  질문) Si on prend le vélo, on fait du sport en même temps. — 자전거 타면 운동도 같이 되잖아. → Tu marques un point. Allez, on prend le vélo !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E91 Ça alors ! Tu parles coréen maintenant ?
+ 2. E92 C'est dingue, il fait 25 degrés en novembre !
+ 3. E93 J'ai gagné ? Je n'arrive pas à y croire !
+ 4. E88 Salut Marc ! Ça fait longtemps !
+ 5. E89 Les billets ? Je m'en occupe.
+ 6. E90 Merci pour le cadeau, ça me fait plaisir.
+ 7. E76 J'ai travaillé jusqu'à minuit. Je suis crevé.
+ 8. E77 J'ai du mal à dormir en ce moment.
+ 9. E78 Je n'ai pas eu le temps de manger.
+ 10. E67 Tu peux m'aider ? — Pas de souci.
+ 11. E68 On se voit à huit heures ? — Ça marche !
+ 12. E69 Je suis en retard. — Ce n'est pas grave.
 
 ## S 11-07
 
 Session 11-07
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E94 설명은 길지만 말이 되네. → Ton explication est longue, mais ça se tient.
- E95 아, 잘 봤다, 나는 몰랐어. → Ah, c'est bien vu, je n'avais pas remarqué.
- E96 그 말 맞네, 기차가 더 싸. → Tu marques un point, c'est moins cher en train.
- E61 사실 나 커피 별로 안 좋아해. → En fait, je n'aime pas trop le café.
- E62 비가 와서 우린 집에 있었어. → Il pleuvait, du coup, on est restés à la maison.
- E63 아무튼 긴 하루였어. → Bref, c'était une longue journée.
- E79 폰 찾았어! — 잘됐다. → J'ai retrouvé mon portable ! — Tant mieux.
- E80 가게 닫았네. — 할 수 없지. → Le magasin est fermé. — Tant pis.
- E81 네 생일 깜빡했어… — 그럴 수도 있지. → J'ai oublié ton anniversaire… — Ça arrive.
- E70 너무 비싸. — 네 말이 맞아. → C'est trop cher. — Tu as raison.
- E71 이번 달 일이 많아. — 그렇구나. → J'ai beaucoup de travail ce mois-ci. — Je vois.
- E72 나 커피 끊었어. — 정말? → J'ai arrêté le café. — Ah bon ?
+ 1. E94 설명은 길지만 말이 되네.
+ 2. E95 아, 잘 봤다, 나는 몰랐어.
+ 3. E96 그 말 맞네, 기차가 더 싸.
+ 4. E61 사실 나 커피 별로 안 좋아해.
+ 5. E62 비가 와서 우린 집에 있었어.
+ 6. E63 아무튼 긴 하루였어.
+ 7. E79 폰 찾았어! — 잘됐다.
+ 8. E80 가게 닫았네. — 할 수 없지.
+ 9. E81 네 생일 깜빡했어… — 그럴 수도 있지.
+ 10. E70 너무 비싸. — 네 말이 맞아.
+ 11. E71 이번 달 일이 많아. — 그렇구나.
+ 12. E72 나 커피 끊었어. — 정말?
 오늘 표현:
 1. E97 Tu peux me donner un coup de main ? = 좀 도와줄래?
  말하기) Tu peux me donner un coup de main ?
@@ -230,24 +296,37 @@ Session 11-07
  질문) Je vais au supermarché. — 나 슈퍼 갈 거야. → Ça te dérange de m'acheter du lait ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E94 Ton explication est longue, mais ça se tient.
+ 2. E95 Ah, c'est bien vu, je n'avais pas remarqué.
+ 3. E96 Tu marques un point, c'est moins cher en train.
+ 4. E61 En fait, je n'aime pas trop le café.
+ 5. E62 Il pleuvait, du coup, on est restés à la maison.
+ 6. E63 Bref, c'était une longue journée.
+ 7. E79 J'ai retrouvé mon portable ! — Tant mieux.
+ 8. E80 Le magasin est fermé. — Tant pis.
+ 9. E81 J'ai oublié ton anniversaire… — Ça arrive.
+ 10. E70 C'est trop cher. — Tu as raison.
+ 11. E71 J'ai beaucoup de travail ce mois-ci. — Je vois.
+ 12. E72 J'ai arrêté le café. — Ah bon ?
 
 ## S 11-08
 
 Session 11-08
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E97 이 상자들 좀 도와줄래? → Tu peux me donner un coup de main avec ces cartons ?
- E98 내 글 좀 봐 줄래? → Tu peux jeter un coup d'œil à mon texte ?
- E99 창문 좀 닫아 줄 수 있어? → Ça te dérange de fermer la fenêtre ?
- E91 세상에! 너 이제 한국어 해? → Ça alors ! Tu parles coréen maintenant ?
- E92 대박, 11월에 25도야! → C'est dingue, il fait 25 degrés en novembre !
- E93 내가 이겼다고? 믿기지가 않아! → J'ai gagné ? Je n'arrive pas à y croire !
- E82 오늘 밤엔 쉬는 게 낫겠어. → Il vaut mieux se reposer ce soir.
- E83 너 병원 가 보는 게 좋겠어. → Tu devrais voir un médecin.
- E84 내가 너라면 더 잘 거야. → À ta place, je dormirais plus.
- E73 토요일에 같이 밥 먹을래? → Ça te dit de manger ensemble samedi ?
- E74 토요일 정오? — 좋아. → Samedi à midi ? — Ça me va.
- E75 빨리 휴가 가고 싶어. → J'ai hâte de partir en vacances.
+ 1. E97 이 상자들 좀 도와줄래?
+ 2. E98 내 글 좀 봐 줄래?
+ 3. E99 창문 좀 닫아 줄 수 있어?
+ 4. E91 세상에! 너 이제 한국어 해?
+ 5. E92 대박, 11월에 25도야!
+ 6. E93 내가 이겼다고? 믿기지가 않아!
+ 7. E82 오늘 밤엔 쉬는 게 낫겠어.
+ 8. E83 너 병원 가 보는 게 좋겠어.
+ 9. E84 내가 너라면 더 잘 거야.
+ 10. E73 토요일에 같이 밥 먹을래?
+ 11. E74 토요일 정오? — 좋아.
+ 12. E75 빨리 휴가 가고 싶어.
 오늘 표현:
 1. E100 J'ai un coup de barre. = 갑자기 확 피곤해.
  말하기) J'ai un coup de barre.
@@ -266,24 +345,37 @@ Session 11-08
  질문) Tu travailles encore ce week-end ? — 이번 주말에도 일해? → Non, j'ai besoin de souffler un peu.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E97 Tu peux me donner un coup de main avec ces cartons ?
+ 2. E98 Tu peux jeter un coup d'œil à mon texte ?
+ 3. E99 Ça te dérange de fermer la fenêtre ?
+ 4. E91 Ça alors ! Tu parles coréen maintenant ?
+ 5. E92 C'est dingue, il fait 25 degrés en novembre !
+ 6. E93 J'ai gagné ? Je n'arrive pas à y croire !
+ 7. E82 Il vaut mieux se reposer ce soir.
+ 8. E83 Tu devrais voir un médecin.
+ 9. E84 À ta place, je dormirais plus.
+ 10. E73 Ça te dit de manger ensemble samedi ?
+ 11. E74 Samedi à midi ? — Ça me va.
+ 12. E75 J'ai hâte de partir en vacances.
 
 ## S 11-09
 
 Session 11-09
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E100 점심 먹고 나니 확 피곤해. → Après le déjeuner, j'ai un coup de barre.
- E101 요리하기 귀찮아. 피자 시킬까? → J'ai la flemme de cuisiner. On commande une pizza ?
- E102 이번 주 힘들었어, 숨 좀 돌려야겠어. → Cette semaine a été dure, j'ai besoin de souffler un peu.
- E94 설명은 길지만 말이 되네. → Ton explication est longue, mais ça se tient.
- E95 아, 잘 봤다, 나는 몰랐어. → Ah, c'est bien vu, je n'avais pas remarqué.
- E96 그 말 맞네, 기차가 더 싸. → Tu marques un point, c'est moins cher en train.
- E85 피아노 배워 보고 싶어. → J'aimerais bien apprendre le piano.
- E86 이번 여름에 브르타뉴에 갈 생각이야. → Je compte partir en Bretagne cet été.
- E87 내일 와? — 그때 가서 보자. → Tu viens demain ? — On verra.
- E76 자정까지 일했어. 완전 지쳤어. → J'ai travaillé jusqu'à minuit. Je suis crevé.
- E77 요즘 잠이 잘 안 와. → J'ai du mal à dormir en ce moment.
- E78 밥 먹을 시간이 없었어. → Je n'ai pas eu le temps de manger.
+ 1. E100 점심 먹고 나니 확 피곤해.
+ 2. E101 요리하기 귀찮아. 피자 시킬까?
+ 3. E102 이번 주 힘들었어, 숨 좀 돌려야겠어.
+ 4. E94 설명은 길지만 말이 되네.
+ 5. E95 아, 잘 봤다, 나는 몰랐어.
+ 6. E96 그 말 맞네, 기차가 더 싸.
+ 7. E85 피아노 배워 보고 싶어.
+ 8. E86 이번 여름에 브르타뉴에 갈 생각이야.
+ 9. E87 내일 와? — 그때 가서 보자.
+ 10. E76 자정까지 일했어. 완전 지쳤어.
+ 11. E77 요즘 잠이 잘 안 와.
+ 12. E78 밥 먹을 시간이 없었어.
 오늘 표현:
 1. E103 Tu m'étonnes ! = 당연하지, 그럴 만하지!
  말하기) Tu m'étonnes !
@@ -300,24 +392,37 @@ Session 11-09
  질문) On va à la plage ce week-end ? — 이번 주말에 바다 갈까? → Carrément ! J'adore la mer.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E100 Après le déjeuner, j'ai un coup de barre.
+ 2. E101 J'ai la flemme de cuisiner. On commande une pizza ?
+ 3. E102 Cette semaine a été dure, j'ai besoin de souffler un peu.
+ 4. E94 Ton explication est longue, mais ça se tient.
+ 5. E95 Ah, c'est bien vu, je n'avais pas remarqué.
+ 6. E96 Tu marques un point, c'est moins cher en train.
+ 7. E85 J'aimerais bien apprendre le piano.
+ 8. E86 Je compte partir en Bretagne cet été.
+ 9. E87 Tu viens demain ? — On verra.
+ 10. E76 J'ai travaillé jusqu'à minuit. Je suis crevé.
+ 11. E77 J'ai du mal à dormir en ce moment.
+ 12. E78 Je n'ai pas eu le temps de manger.
 
 ## S 11-10
 
 Session 11-10
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E103 걔 피곤하대? 당연하지, 밤에 일하잖아! → Il est fatigué ? Tu m'étonnes, il travaille la nuit !
- E104 인정, 그 영화 좀 길었어. → J'avoue, ce film était un peu long.
- E105 오늘 저녁 피자? 완전 좋지! → Une pizza ce soir ? Carrément !
- E97 이 상자들 좀 도와줄래? → Tu peux me donner un coup de main avec ces cartons ?
- E98 내 글 좀 봐 줄래? → Tu peux jeter un coup d'œil à mon texte ?
- E99 창문 좀 닫아 줄 수 있어? → Ça te dérange de fermer la fenêtre ?
- E88 안녕 마르크! 오랜만이야! → Salut Marc ! Ça fait longtemps !
- E89 표? 내가 할게. → Les billets ? Je m'en occupe.
- E90 선물 고마워, 기쁘다. → Merci pour le cadeau, ça me fait plaisir.
- E79 폰 찾았어! — 잘됐다. → J'ai retrouvé mon portable ! — Tant mieux.
- E80 가게 닫았네. — 할 수 없지. → Le magasin est fermé. — Tant pis.
- E81 네 생일 깜빡했어… — 그럴 수도 있지. → J'ai oublié ton anniversaire… — Ça arrive.
+ 1. E103 걔 피곤하대? 당연하지, 밤에 일하잖아!
+ 2. E104 인정, 그 영화 좀 길었어.
+ 3. E105 오늘 저녁 피자? 완전 좋지!
+ 4. E97 이 상자들 좀 도와줄래?
+ 5. E98 내 글 좀 봐 줄래?
+ 6. E99 창문 좀 닫아 줄 수 있어?
+ 7. E88 안녕 마르크! 오랜만이야!
+ 8. E89 표? 내가 할게.
+ 9. E90 선물 고마워, 기쁘다.
+ 10. E79 폰 찾았어! — 잘됐다.
+ 11. E80 가게 닫았네. — 할 수 없지.
+ 12. E81 네 생일 깜빡했어… — 그럴 수도 있지.
 오늘 표현:
 1. E106 Je suis partagé. = 마음이 반반이야.
  말하기) Je suis partagé.
@@ -334,24 +439,37 @@ Session 11-10
  질문) Paul n'est pas encore arrivé. — 폴이 아직 안 왔어. → Je me demande s'il a oublié.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E103 Il est fatigué ? Tu m'étonnes, il travaille la nuit !
+ 2. E104 J'avoue, ce film était un peu long.
+ 3. E105 Une pizza ce soir ? Carrément !
+ 4. E97 Tu peux me donner un coup de main avec ces cartons ?
+ 5. E98 Tu peux jeter un coup d'œil à mon texte ?
+ 6. E99 Ça te dérange de fermer la fenêtre ?
+ 7. E88 Salut Marc ! Ça fait longtemps !
+ 8. E89 Les billets ? Je m'en occupe.
+ 9. E90 Merci pour le cadeau, ça me fait plaisir.
+ 10. E79 J'ai retrouvé mon portable ! — Tant mieux.
+ 11. E80 Le magasin est fermé. — Tant pis.
+ 12. E81 J'ai oublié ton anniversaire… — Ça arrive.
 
 ## S 11-11
 
 Session 11-11
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E106 남을까 떠날까? 마음이 반반이야. → Rester ou partir ? Je suis partagé.
- E107 휴가는 아직 못 정했어. → Pour les vacances, je ne suis pas encore fixé.
- E108 폴이 오늘 밤에 올지 궁금해. → Je me demande si Paul va venir ce soir.
- E100 점심 먹고 나니 확 피곤해. → Après le déjeuner, j'ai un coup de barre.
- E101 요리하기 귀찮아. 피자 시킬까? → J'ai la flemme de cuisiner. On commande une pizza ?
- E102 이번 주 힘들었어, 숨 좀 돌려야겠어. → Cette semaine a été dure, j'ai besoin de souffler un peu.
- E61 사실 나 커피 별로 안 좋아해. → En fait, je n'aime pas trop le café.
- E62 비가 와서 우린 집에 있었어. → Il pleuvait, du coup, on est restés à la maison.
- E63 아무튼 긴 하루였어. → Bref, c'était une longue journée.
- E34 오늘 아침에 빵집에 갔어. → Ce matin, je suis allé à la boulangerie.
- E35 먼저 밥 먹고, 그다음에 게임했어. → D'abord, j'ai mangé, et ensuite j'ai joué.
- E36 그다음에 우린 집에 가기로 했어. → Après ça, on a décidé de rentrer.
+ 1. E106 남을까 떠날까? 마음이 반반이야.
+ 2. E107 휴가는 아직 못 정했어.
+ 3. E108 폴이 오늘 밤에 올지 궁금해.
+ 4. E100 점심 먹고 나니 확 피곤해.
+ 5. E101 요리하기 귀찮아. 피자 시킬까?
+ 6. E102 이번 주 힘들었어, 숨 좀 돌려야겠어.
+ 7. E61 사실 나 커피 별로 안 좋아해.
+ 8. E62 비가 와서 우린 집에 있었어.
+ 9. E63 아무튼 긴 하루였어.
+ 10. E34 오늘 아침에 빵집에 갔어.
+ 11. E35 먼저 밥 먹고, 그다음에 게임했어.
+ 12. E36 그다음에 우린 집에 가기로 했어.
 오늘 표현:
 1. E109 Et si on … ? = 우리 …하는 건 어때? (뒤 동사는 반과거)
  말하기) Et si on… ?
@@ -367,24 +485,37 @@ Session 11-11
  질문) Je vais à Paris pour le travail lundi. — 월요일에 일 때문에 파리 가. → Tant qu'à faire, reste le week-end !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E106 Rester ou partir ? Je suis partagé.
+ 2. E107 Pour les vacances, je ne suis pas encore fixé.
+ 3. E108 Je me demande si Paul va venir ce soir.
+ 4. E100 Après le déjeuner, j'ai un coup de barre.
+ 5. E101 J'ai la flemme de cuisiner. On commande une pizza ?
+ 6. E102 Cette semaine a été dure, j'ai besoin de souffler un peu.
+ 7. E61 En fait, je n'aime pas trop le café.
+ 8. E62 Il pleuvait, du coup, on est restés à la maison.
+ 9. E63 Bref, c'était une longue journée.
+ 10. E34 Ce matin, je suis allé à la boulangerie.
+ 11. E35 D'abord, j'ai mangé, et ensuite j'ai joué.
+ 12. E36 Après ça, on a décidé de rentrer.
 
 ## S 11-12
 
 Session 11-12
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E109 오늘 밤 영화 보러 가는 건 어때? → Et si on allait au cinéma ce soir ?
- E110 마리도 부르면 되겠다. → On pourrait inviter Marie aussi.
- E111 이왕 가는 김에 빵도 사. → Tant qu'à faire, prends aussi du pain.
- E103 걔 피곤하대? 당연하지, 밤에 일하잖아! → Il est fatigué ? Tu m'étonnes, il travaille la nuit !
- E104 인정, 그 영화 좀 길었어. → J'avoue, ce film était un peu long.
- E105 오늘 저녁 피자? 완전 좋지! → Une pizza ce soir ? Carrément !
- E91 세상에! 너 이제 한국어 해? → Ça alors ! Tu parles coréen maintenant ?
- E92 대박, 11월에 25도야! → C'est dingue, il fait 25 degrés en novembre !
- E93 내가 이겼다고? 믿기지가 않아! → J'ai gagné ? Je n'arrive pas à y croire !
- E37 기다리는 동안 책을 읽었어. → Pendant que j'attendais, j'ai lu un livre.
- E38 갑자기 비가 오기 시작했어. → Tout à coup, il a commencé à pleuvoir.
- E39 그가 선물을 줬어. 예상 못 했어. → Il m'a offert un cadeau. Je ne m'y attendais pas.
+ 1. E109 오늘 밤 영화 보러 가는 건 어때?
+ 2. E110 마리도 부르면 되겠다.
+ 3. E111 이왕 가는 김에 빵도 사.
+ 4. E103 걔 피곤하대? 당연하지, 밤에 일하잖아!
+ 5. E104 인정, 그 영화 좀 길었어.
+ 6. E105 오늘 저녁 피자? 완전 좋지!
+ 7. E91 세상에! 너 이제 한국어 해?
+ 8. E92 대박, 11월에 25도야!
+ 9. E93 내가 이겼다고? 믿기지가 않아!
+ 10. E37 기다리는 동안 책을 읽었어.
+ 11. E38 갑자기 비가 오기 시작했어.
+ 12. E39 그가 선물을 줬어. 예상 못 했어.
 오늘 표현:
 1. E112 J'en ai marre (de …). = (…가) 지긋지긋해.
  말하기) J'en ai marre.
@@ -402,24 +533,37 @@ Session 11-12
  질문) On fait encore une heure de travail ? — 한 시간 더 일할까? → Non, je n'en peux plus. On arrête !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E109 Et si on allait au cinéma ce soir ?
+ 2. E110 On pourrait inviter Marie aussi.
+ 3. E111 Tant qu'à faire, prends aussi du pain.
+ 4. E103 Il est fatigué ? Tu m'étonnes, il travaille la nuit !
+ 5. E104 J'avoue, ce film était un peu long.
+ 6. E105 Une pizza ce soir ? Carrément !
+ 7. E91 Ça alors ! Tu parles coréen maintenant ?
+ 8. E92 C'est dingue, il fait 25 degrés en novembre !
+ 9. E93 J'ai gagné ? Je n'arrive pas à y croire !
+ 10. E37 Pendant que j'attendais, j'ai lu un livre.
+ 11. E38 Tout à coup, il a commencé à pleuvoir.
+ 12. E39 Il m'a offert un cadeau. Je ne m'y attendais pas.
 
 ## S 11-13
 
 Session 11-13
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E112 비 지긋지긋해! → J'en ai marre de la pluie !
- E113 버스 또 늦어, 짜증 나. → Le bus est encore en retard, ça m'énerve.
- E114 회의 세 시간? 더는 못 하겠어! → Trois heures de réunion ? Je n'en peux plus !
- E106 남을까 떠날까? 마음이 반반이야. → Rester ou partir ? Je suis partagé.
- E107 휴가는 아직 못 정했어. → Pour les vacances, je ne suis pas encore fixé.
- E108 폴이 오늘 밤에 올지 궁금해. → Je me demande si Paul va venir ce soir.
- E94 설명은 길지만 말이 되네. → Ton explication est longue, mais ça se tient.
- E95 아, 잘 봤다, 나는 몰랐어. → Ah, c'est bien vu, je n'avais pas remarqué.
- E96 그 말 맞네, 기차가 더 싸. → Tu marques un point, c'est moins cher en train.
- E40 자리가 하나 남아 있었어. 운이 좋았어. → Il restait une table. On a eu de la chance.
- E41 콘서트? 대략 두 시간 걸렸어. → Le concert ? Ça a duré environ deux heures.
- E42 하마터면 기차를 놓칠 뻔했어. → J'ai failli rater le train.
+ 1. E112 비 지긋지긋해!
+ 2. E113 버스 또 늦어, 짜증 나.
+ 3. E114 회의 세 시간? 더는 못 하겠어!
+ 4. E106 남을까 떠날까? 마음이 반반이야.
+ 5. E107 휴가는 아직 못 정했어.
+ 6. E108 폴이 오늘 밤에 올지 궁금해.
+ 7. E94 설명은 길지만 말이 되네.
+ 8. E95 아, 잘 봤다, 나는 몰랐어.
+ 9. E96 그 말 맞네, 기차가 더 싸.
+ 10. E40 자리가 하나 남아 있었어. 운이 좋았어.
+ 11. E41 콘서트? 대략 두 시간 걸렸어.
+ 12. E42 하마터면 기차를 놓칠 뻔했어.
 오늘 표현:
 1. E115 Ça tombe bien ! = 마침 잘됐다!
  말하기) Ça tombe bien !
@@ -438,24 +582,37 @@ Session 11-13
  질문) J'ai eu une promotion au travail ! — 나 회사에서 승진했어! → Bravo ! Ça se fête !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E112 J'en ai marre de la pluie !
+ 2. E113 Le bus est encore en retard, ça m'énerve.
+ 3. E114 Trois heures de réunion ? Je n'en peux plus !
+ 4. E106 Rester ou partir ? Je suis partagé.
+ 5. E107 Pour les vacances, je ne suis pas encore fixé.
+ 6. E108 Je me demande si Paul va venir ce soir.
+ 7. E94 Ton explication est longue, mais ça se tient.
+ 8. E95 Ah, c'est bien vu, je n'avais pas remarqué.
+ 9. E96 Tu marques un point, c'est moins cher en train.
+ 10. E40 Il restait une table. On a eu de la chance.
+ 11. E41 Le concert ? Ça a duré environ deux heures.
+ 12. E42 J'ai failli rater le train.
 
 ## S 11-14
 
 Session 11-14
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E115 배고파? 마침 잘됐다, 나 크레프 만들었어. → Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
- E116 드디어 보고서 다 끝냈어! → Ça y est, j'ai fini mon rapport !
- E117 그 자리 붙었어? 축하할 일이네! → Tu as eu le poste ? Ça se fête !
- E109 오늘 밤 영화 보러 가는 건 어때? → Et si on allait au cinéma ce soir ?
- E110 마리도 부르면 되겠다. → On pourrait inviter Marie aussi.
- E111 이왕 가는 김에 빵도 사. → Tant qu'à faire, prends aussi du pain.
- E97 이 상자들 좀 도와줄래? → Tu peux me donner un coup de main avec ces cartons ?
- E98 내 글 좀 봐 줄래? → Tu peux jeter un coup d'œil à mon texte ?
- E99 창문 좀 닫아 줄 수 있어? → Ça te dérange de fermer la fenêtre ?
- E43 GPS 없이 갔다가 길을 잃었어. → Sans GPS, on s'est perdus.
- E44 우산을 깜빡했어. → J'ai oublié mon parapluie.
- E45 안타깝게도 가게가 닫혀 있었어. → Malheureusement, le magasin était fermé.
+ 1. E115 배고파? 마침 잘됐다, 나 크레프 만들었어.
+ 2. E116 드디어 보고서 다 끝냈어!
+ 3. E117 그 자리 붙었어? 축하할 일이네!
+ 4. E109 오늘 밤 영화 보러 가는 건 어때?
+ 5. E110 마리도 부르면 되겠다.
+ 6. E111 이왕 가는 김에 빵도 사.
+ 7. E97 이 상자들 좀 도와줄래?
+ 8. E98 내 글 좀 봐 줄래?
+ 9. E99 창문 좀 닫아 줄 수 있어?
+ 10. E43 GPS 없이 갔다가 길을 잃었어.
+ 11. E44 우산을 깜빡했어.
+ 12. E45 안타깝게도 가게가 닫혀 있었어.
 오늘 표현:
 1. E118 On dirait que … = (보니까) …인 것 같아.
  말하기) On dirait que…
@@ -471,24 +628,37 @@ Session 11-14
  질문) On peut partager l'addition en trois. — 계산은 셋이서 나눠 내자. → Ça me paraît juste.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E115 Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
+ 2. E116 Ça y est, j'ai fini mon rapport !
+ 3. E117 Tu as eu le poste ? Ça se fête !
+ 4. E109 Et si on allait au cinéma ce soir ?
+ 5. E110 On pourrait inviter Marie aussi.
+ 6. E111 Tant qu'à faire, prends aussi du pain.
+ 7. E97 Tu peux me donner un coup de main avec ces cartons ?
+ 8. E98 Tu peux jeter un coup d'œil à mon texte ?
+ 9. E99 Ça te dérange de fermer la fenêtre ?
+ 10. E43 Sans GPS, on s'est perdus.
+ 11. E44 J'ai oublié mon parapluie.
+ 12. E45 Malheureusement, le magasin était fermé.
 
 ## S 11-15
 
 Session 11-15
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E118 너 피곤해 보인다. → On dirait que tu es fatigué.
- E119 다들 피곤한 것 같은 느낌이야. → J'ai l'impression que tout le monde est fatigué.
- E120 20유로? 비싼 것 같은데. → Vingt euros ? Ça me paraît cher.
- E112 비 지긋지긋해! → J'en ai marre de la pluie !
- E113 버스 또 늦어, 짜증 나. → Le bus est encore en retard, ça m'énerve.
- E114 회의 세 시간? 더는 못 하겠어! → Trois heures de réunion ? Je n'en peux plus !
- E100 점심 먹고 나니 확 피곤해. → Après le déjeuner, j'ai un coup de barre.
- E101 요리하기 귀찮아. 피자 시킬까? → J'ai la flemme de cuisiner. On commande une pizza ?
- E102 이번 주 힘들었어, 숨 좀 돌려야겠어. → Cette semaine a été dure, j'ai besoin de souffler un peu.
- E46 걱정했는데 결국 잘 끝났어. → J'avais peur, mais finalement, ça s'est bien passé.
- E47 눈을 본 건 처음이었어. → C'était la première fois que je voyais la neige.
- E48 그 저녁은 꿈같았어. 오래 기억할 거야. → Ce dîner était magique. Je m'en souviendrai longtemps.
+ 1. E118 너 피곤해 보인다.
+ 2. E119 다들 피곤한 것 같은 느낌이야.
+ 3. E120 20유로? 비싼 것 같은데.
+ 4. E112 비 지긋지긋해!
+ 5. E113 버스 또 늦어, 짜증 나.
+ 6. E114 회의 세 시간? 더는 못 하겠어!
+ 7. E100 점심 먹고 나니 확 피곤해.
+ 8. E101 요리하기 귀찮아. 피자 시킬까?
+ 9. E102 이번 주 힘들었어, 숨 좀 돌려야겠어.
+ 10. E46 걱정했는데 결국 잘 끝났어.
+ 11. E47 눈을 본 건 처음이었어.
+ 12. E48 그 저녁은 꿈같았어. 오래 기억할 거야.
 오늘 표현:
 1. E121 On se retrouve à … ? = …에서(…시에) 만날까?
  말하기) On se retrouve à… ?
@@ -504,24 +674,37 @@ Session 11-15
  질문) Tu viens toujours au dîner ce soir ? — 오늘 저녁 식사 오는 거 맞지? → Désolé, j'ai un empêchement. On peut se voir demain ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E118 On dirait que tu es fatigué.
+ 2. E119 J'ai l'impression que tout le monde est fatigué.
+ 3. E120 Vingt euros ? Ça me paraît cher.
+ 4. E112 J'en ai marre de la pluie !
+ 5. E113 Le bus est encore en retard, ça m'énerve.
+ 6. E114 Trois heures de réunion ? Je n'en peux plus !
+ 7. E100 Après le déjeuner, j'ai un coup de barre.
+ 8. E101 J'ai la flemme de cuisiner. On commande une pizza ?
+ 9. E102 Cette semaine a été dure, j'ai besoin de souffler un peu.
+ 10. E46 J'avais peur, mais finalement, ça s'est bien passé.
+ 11. E47 C'était la première fois que je voyais la neige.
+ 12. E48 Ce dîner était magique. Je m'en souviendrai longtemps.
 
 ## S 11-16
 
 Session 11-16
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E121 정오에 역에서 만날까? → On se retrouve à la gare à midi ?
- E122 토요일 정오, 괜찮아? → Samedi à midi, ça te convient ?
- E123 미안, 오늘 밤에 일이 생겼어. → Désolé, j'ai un empêchement ce soir.
- E115 배고파? 마침 잘됐다, 나 크레프 만들었어. → Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
- E116 드디어 보고서 다 끝냈어! → Ça y est, j'ai fini mon rapport !
- E117 그 자리 붙었어? 축하할 일이네! → Tu as eu le poste ? Ça se fête !
- E103 걔 피곤하대? 당연하지, 밤에 일하잖아! → Il est fatigué ? Tu m'étonnes, il travaille la nuit !
- E104 인정, 그 영화 좀 길었어. → J'avoue, ce film était un peu long.
- E105 오늘 저녁 피자? 완전 좋지! → Une pizza ce soir ? Carrément !
- E49 내 생각엔 이 영화 너무 길어. → À mon avis, ce film est trop long.
- E50 재택근무는 편하다고 생각해. → Je pense que le télétravail, c'est pratique.
- E51 형이랑 달리 나는 요리를 정말 좋아해. → Contrairement à mon frère, j'adore cuisiner.
+ 1. E121 정오에 역에서 만날까?
+ 2. E122 토요일 정오, 괜찮아?
+ 3. E123 미안, 오늘 밤에 일이 생겼어.
+ 4. E115 배고파? 마침 잘됐다, 나 크레프 만들었어.
+ 5. E116 드디어 보고서 다 끝냈어!
+ 6. E117 그 자리 붙었어? 축하할 일이네!
+ 7. E103 걔 피곤하대? 당연하지, 밤에 일하잖아!
+ 8. E104 인정, 그 영화 좀 길었어.
+ 9. E105 오늘 저녁 피자? 완전 좋지!
+ 10. E49 내 생각엔 이 영화 너무 길어.
+ 11. E50 재택근무는 편하다고 생각해.
+ 12. E51 형이랑 달리 나는 요리를 정말 좋아해.
 오늘 표현:
 1. E124 Ça m'inquiète. = 걱정돼.
  말하기) Ça m'inquiète.
@@ -540,24 +723,37 @@ Session 11-16
  질문) C'est bientôt ton tour de parler ! — 곧 네가 말할 차례야! → Je sais, j'ai le trac !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E121 On se retrouve à la gare à midi ?
+ 2. E122 Samedi à midi, ça te convient ?
+ 3. E123 Désolé, j'ai un empêchement ce soir.
+ 4. E115 Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
+ 5. E116 Ça y est, j'ai fini mon rapport !
+ 6. E117 Tu as eu le poste ? Ça se fête !
+ 7. E103 Il est fatigué ? Tu m'étonnes, il travaille la nuit !
+ 8. E104 J'avoue, ce film était un peu long.
+ 9. E105 Une pizza ce soir ? Carrément !
+ 10. E49 À mon avis, ce film est trop long.
+ 11. E50 Je pense que le télétravail, c'est pratique.
+ 12. E51 Contrairement à mon frère, j'adore cuisiner.
 
 ## S 11-17
 
 Session 11-17
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E124 걔가 전화를 안 받아, 걱정돼. → Il ne répond pas au téléphone, ça m'inquiète.
- E125 잘 도착했어? 안심된다. → Tu es bien arrivé ? Ça me rassure.
- E126 내일 발표하는데 떨려. → Demain, je fais un exposé, j'ai le trac.
- E118 너 피곤해 보인다. → On dirait que tu es fatigué.
- E119 다들 피곤한 것 같은 느낌이야. → J'ai l'impression que tout le monde est fatigué.
- E120 20유로? 비싼 것 같은데. → Vingt euros ? Ça me paraît cher.
- E106 남을까 떠날까? 마음이 반반이야. → Rester ou partir ? Je suis partagé.
- E107 휴가는 아직 못 정했어. → Pour les vacances, je ne suis pas encore fixé.
- E108 폴이 오늘 밤에 올지 궁금해. → Je me demande si Paul va venir ce soir.
- E52 한국에선 빨리 먹는데, 여기선 천천히 먹어. → En Corée, on mange vite, alors qu'ici, on prend son temps.
- E53 난 요리 안 해. 부모님은 매일 하셔. → Moi, je ne cuisine pas. Mes parents, eux, le font tous les jours.
- E54 기차가 버스보다 더 빨라. → Le train, c'est plus rapide que le bus.
+ 1. E124 걔가 전화를 안 받아, 걱정돼.
+ 2. E125 잘 도착했어? 안심된다.
+ 3. E126 내일 발표하는데 떨려.
+ 4. E118 너 피곤해 보인다.
+ 5. E119 다들 피곤한 것 같은 느낌이야.
+ 6. E120 20유로? 비싼 것 같은데.
+ 7. E106 남을까 떠날까? 마음이 반반이야.
+ 8. E107 휴가는 아직 못 정했어.
+ 9. E108 폴이 오늘 밤에 올지 궁금해.
+ 10. E52 한국에선 빨리 먹는데, 여기선 천천히 먹어.
+ 11. E53 난 요리 안 해. 부모님은 매일 하셔.
+ 12. E54 기차가 버스보다 더 빨라.
 오늘 표현:
 1. E127 Ça se comprend. = 그럴 만해, 이해돼.
  말하기) Ça se comprend.
@@ -575,24 +771,37 @@ Session 11-17
  질문) Le restaurant est fermé ce soir. — 그 식당 오늘 밤 문 닫았대. → C'est dommage. On y va demain, alors ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E124 Il ne répond pas au téléphone, ça m'inquiète.
+ 2. E125 Tu es bien arrivé ? Ça me rassure.
+ 3. E126 Demain, je fais un exposé, j'ai le trac.
+ 4. E118 On dirait que tu es fatigué.
+ 5. E119 J'ai l'impression que tout le monde est fatigué.
+ 6. E120 Vingt euros ? Ça me paraît cher.
+ 7. E106 Rester ou partir ? Je suis partagé.
+ 8. E107 Pour les vacances, je ne suis pas encore fixé.
+ 9. E108 Je me demande si Paul va venir ce soir.
+ 10. E52 En Corée, on mange vite, alors qu'ici, on prend son temps.
+ 11. E53 Moi, je ne cuisine pas. Mes parents, eux, le font tous les jours.
+ 12. E54 Le train, c'est plus rapide que le bus.
 
 ## S 11-18
 
 Session 11-18
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E127 실망했어? 그럴 만해. → Tu es déçu ? Ça se comprend.
- E128 혼자 이사했어? 쉽지 않았겠다. → Tu as déménagé seul ? Ça n'a pas dû être facile.
- E129 안 와? 아쉽다! → Tu ne viens pas ? C'est dommage !
- E121 정오에 역에서 만날까? → On se retrouve à la gare à midi ?
- E122 토요일 정오, 괜찮아? → Samedi à midi, ça te convient ?
- E123 미안, 오늘 밤에 일이 생겼어. → Désolé, j'ai un empêchement ce soir.
- E109 오늘 밤 영화 보러 가는 건 어때? → Et si on allait au cinéma ce soir ?
- E110 마리도 부르면 되겠다. → On pourrait inviter Marie aussi.
- E111 이왕 가는 김에 빵도 사. → Tant qu'à faire, prends aussi du pain.
- E55 내가 제일 좋아하는 건 레드 와인이야. → Ce que je préfère, c'est le vin rouge.
- E56 주말에 나가냐고? 날씨에 따라 달라. → Je sors ce week-end ? Ça dépend de la météo.
- E57 좋은 식당이라고? 동의해, 근데 비싸. → C'est un bon restaurant ? Je suis d'accord, mais c'est cher.
+ 1. E127 실망했어? 그럴 만해.
+ 2. E128 혼자 이사했어? 쉽지 않았겠다.
+ 3. E129 안 와? 아쉽다!
+ 4. E121 정오에 역에서 만날까?
+ 5. E122 토요일 정오, 괜찮아?
+ 6. E123 미안, 오늘 밤에 일이 생겼어.
+ 7. E109 오늘 밤 영화 보러 가는 건 어때?
+ 8. E110 마리도 부르면 되겠다.
+ 9. E111 이왕 가는 김에 빵도 사.
+ 10. E55 내가 제일 좋아하는 건 레드 와인이야.
+ 11. E56 주말에 나가냐고? 날씨에 따라 달라.
+ 12. E57 좋은 식당이라고? 동의해, 근데 비싸.
 오늘 표현:
 1. E130 Il y a du vrai dans ce que tu dis. = 네 말에도 일리가 있어.
  말하기) Il y a du vrai dans ce que tu dis.
@@ -611,24 +820,37 @@ Session 11-18
  질문) Paul est toujours en retard ! — 폴은 맨날 늦어! → Oui. En même temps, il habite très loin.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E127 Tu es déçu ? Ça se comprend.
+ 2. E128 Tu as déménagé seul ? Ça n'a pas dû être facile.
+ 3. E129 Tu ne viens pas ? C'est dommage !
+ 4. E121 On se retrouve à la gare à midi ?
+ 5. E122 Samedi à midi, ça te convient ?
+ 6. E123 Désolé, j'ai un empêchement ce soir.
+ 7. E109 Et si on allait au cinéma ce soir ?
+ 8. E110 On pourrait inviter Marie aussi.
+ 9. E111 Tant qu'à faire, prends aussi du pain.
+ 10. E55 Ce que je préfère, c'est le vin rouge.
+ 11. E56 Je sors ce week-end ? Ça dépend de la météo.
+ 12. E57 C'est un bon restaurant ? Je suis d'accord, mais c'est cher.
 
 ## S 11-19
 
 Session 11-19
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E130 네 말에 일리는 있는데, 복잡한 문제야. → Il y a du vrai dans ce que tu dis, mais c'est compliqué.
- E131 그게 웃기다고? 그것도 하나의 관점이지. → Tu trouves ça drôle ? C'est une façon de voir les choses.
- E132 비싸. 근데 또 아주 맛있어. → C'est cher. En même temps, c'est très bon.
- E124 걔가 전화를 안 받아, 걱정돼. → Il ne répond pas au téléphone, ça m'inquiète.
- E125 잘 도착했어? 안심된다. → Tu es bien arrivé ? Ça me rassure.
- E126 내일 발표하는데 떨려. → Demain, je fais un exposé, j'ai le trac.
- E112 비 지긋지긋해! → J'en ai marre de la pluie !
- E113 버스 또 늦어, 짜증 나. → Le bus est encore en retard, ça m'énerve.
- E114 회의 세 시간? 더는 못 하겠어! → Trois heures de réunion ? Je n'en peux plus !
- E58 아침에 밥 먹는 거? 틀린 게 아니라 다른 거야. → Manger du riz le matin ? Ce n'est pas une erreur, c'est une différence.
- E59 한편으로 파리는 아름답고, 다른 한편으론 비싸. → D'un côté, Paris est beau, de l'autre, c'est cher.
- E60 그 식당 멀지만 갈 만해. → Ce restaurant est loin, mais ça vaut la peine.
+ 1. E130 네 말에 일리는 있는데, 복잡한 문제야.
+ 2. E131 그게 웃기다고? 그것도 하나의 관점이지.
+ 3. E132 비싸. 근데 또 아주 맛있어.
+ 4. E124 걔가 전화를 안 받아, 걱정돼.
+ 5. E125 잘 도착했어? 안심된다.
+ 6. E126 내일 발표하는데 떨려.
+ 7. E112 비 지긋지긋해!
+ 8. E113 버스 또 늦어, 짜증 나.
+ 9. E114 회의 세 시간? 더는 못 하겠어!
+ 10. E58 아침에 밥 먹는 거? 틀린 게 아니라 다른 거야.
+ 11. E59 한편으로 파리는 아름답고, 다른 한편으론 비싸.
+ 12. E60 그 식당 멀지만 갈 만해.
 오늘 표현:
 1. E133 Rien ne presse. = 서두를 거 없어.
  말하기) Rien ne presse.
@@ -647,24 +869,37 @@ Session 11-19
  질문) Je dois apporter du vin ce soir ? — 오늘 저녁에 와인 가져가야 해? → Non, tu n'es pas obligé d'apporter du vin.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E130 Il y a du vrai dans ce que tu dis, mais c'est compliqué.
+ 2. E131 Tu trouves ça drôle ? C'est une façon de voir les choses.
+ 3. E132 C'est cher. En même temps, c'est très bon.
+ 4. E124 Il ne répond pas au téléphone, ça m'inquiète.
+ 5. E125 Tu es bien arrivé ? Ça me rassure.
+ 6. E126 Demain, je fais un exposé, j'ai le trac.
+ 7. E112 J'en ai marre de la pluie !
+ 8. E113 Le bus est encore en retard, ça m'énerve.
+ 9. E114 Trois heures de réunion ? Je n'en peux plus !
+ 10. E58 Manger du riz le matin ? Ce n'est pas une erreur, c'est une différence.
+ 11. E59 D'un côté, Paris est beau, de l'autre, c'est cher.
+ 12. E60 Ce restaurant est loin, mais ça vaut la peine.
 
 ## S 11-20
 
 Session 11-20
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E133 책은 아무 때나 돌려줘, 서두를 거 없어. → Rends-moi le livre quand tu veux, rien ne presse.
- E134 단어 찾는 중이야? 천천히 해. → Tu cherches tes mots ? Prends ton temps.
- E135 안 와도 돼, 알지? → Tu n'es pas obligé de venir, tu sais.
- E127 실망했어? 그럴 만해. → Tu es déçu ? Ça se comprend.
- E128 혼자 이사했어? 쉽지 않았겠다. → Tu as déménagé seul ? Ça n'a pas dû être facile.
- E129 안 와? 아쉽다! → Tu ne viens pas ? C'est dommage !
- E115 배고파? 마침 잘됐다, 나 크레프 만들었어. → Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
- E116 드디어 보고서 다 끝냈어! → Ça y est, j'ai fini mon rapport !
- E117 그 자리 붙었어? 축하할 일이네! → Tu as eu le poste ? Ça se fête !
- E01 미안, 못 들었어. 다시 말해 줄래? → Désolé, je n'ai pas entendu. Tu peux répéter, s'il te plaît ?
- E02 너 말 빨라! 좀 더 천천히. → Tu parles vite ! Plus lentement, s'il te plaît.
- E03 그 단어 몰라. 써 줄 수 있어? → Je ne connais pas ce mot. Tu peux l'écrire ?
+ 1. E133 책은 아무 때나 돌려줘, 서두를 거 없어.
+ 2. E134 단어 찾는 중이야? 천천히 해.
+ 3. E135 안 와도 돼, 알지?
+ 4. E127 실망했어? 그럴 만해.
+ 5. E128 혼자 이사했어? 쉽지 않았겠다.
+ 6. E129 안 와? 아쉽다!
+ 7. E115 배고파? 마침 잘됐다, 나 크레프 만들었어.
+ 8. E116 드디어 보고서 다 끝냈어!
+ 9. E117 그 자리 붙었어? 축하할 일이네!
+ 10. E01 미안, 못 들었어. 다시 말해 줄래?
+ 11. E02 너 말 빨라! 좀 더 천천히.
+ 12. E03 그 단어 몰라. 써 줄 수 있어?
 오늘 표현:
 1. E136 Je suis de bonne humeur. = 기분 좋아.
  말하기) Je suis de bonne humeur.
@@ -683,24 +918,37 @@ Session 11-20
  질문) Regarde la recette de tarte de ma grand-mère. — 우리 할머니 타르트 레시피 좀 봐. → Ça me donne envie d'en faire une !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E133 Rends-moi le livre quand tu veux, rien ne presse.
+ 2. E134 Tu cherches tes mots ? Prends ton temps.
+ 3. E135 Tu n'es pas obligé de venir, tu sais.
+ 4. E127 Tu es déçu ? Ça se comprend.
+ 5. E128 Tu as déménagé seul ? Ça n'a pas dû être facile.
+ 6. E129 Tu ne viens pas ? C'est dommage !
+ 7. E115 Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
+ 8. E116 Ça y est, j'ai fini mon rapport !
+ 9. E117 Tu as eu le poste ? Ça se fête !
+ 10. E01 Désolé, je n'ai pas entendu. Tu peux répéter, s'il te plaît ?
+ 11. E02 Tu parles vite ! Plus lentement, s'il te plaît.
+ 12. E03 Je ne connais pas ce mot. Tu peux l'écrire ?
 
 ## S 11-21
 
 Session 11-21
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E136 날씨 좋아서 기분 좋아. → Il fait beau, je suis de bonne humeur.
- E137 맛있는 커피 한 잔이면 기운이 나. → Un bon café, ça me remonte le moral.
- E138 이 햇살 보니 바다 가고 싶어지네. → Ce soleil, ça me donne envie de partir à la plage.
- E130 네 말에 일리는 있는데, 복잡한 문제야. → Il y a du vrai dans ce que tu dis, mais c'est compliqué.
- E131 그게 웃기다고? 그것도 하나의 관점이지. → Tu trouves ça drôle ? C'est une façon de voir les choses.
- E132 비싸. 근데 또 아주 맛있어. → C'est cher. En même temps, c'est très bon.
- E118 너 피곤해 보인다. → On dirait que tu es fatigué.
- E119 다들 피곤한 것 같은 느낌이야. → J'ai l'impression que tout le monde est fatigué.
- E120 20유로? 비싼 것 같은데. → Vingt euros ? Ça me paraît cher.
- E04 « crevé »가 무슨 뜻이야? → Qu'est-ce que ça veut dire, « crevé » ?
- E05 ‘회식’을 프랑스어로 뭐라고 해? → Comment on dit « 회식 » en français ?
- E06 잠깐… 단어가 안 떠올라. → Attends… je cherche le mot.
+ 1. E136 날씨 좋아서 기분 좋아.
+ 2. E137 맛있는 커피 한 잔이면 기운이 나.
+ 3. E138 이 햇살 보니 바다 가고 싶어지네.
+ 4. E130 네 말에 일리는 있는데, 복잡한 문제야.
+ 5. E131 그게 웃기다고? 그것도 하나의 관점이지.
+ 6. E132 비싸. 근데 또 아주 맛있어.
+ 7. E118 너 피곤해 보인다.
+ 8. E119 다들 피곤한 것 같은 느낌이야.
+ 9. E120 20유로? 비싼 것 같은데.
+ 10. E04 « crevé »가 무슨 뜻이야?
+ 11. E05 ‘회식’을 프랑스어로 뭐라고 해?
+ 12. E06 잠깐… 단어가 안 떠올라.
 오늘 표현:
 1. E139 Raconte ! = 얘기해 봐!
  말하기) Raconte !
@@ -719,24 +967,37 @@ Session 11-21
  질문) Tu es fâché contre moi ? — 나한테 화났어? → Mais pas du tout ! Tout va bien.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E136 Il fait beau, je suis de bonne humeur.
+ 2. E137 Un bon café, ça me remonte le moral.
+ 3. E138 Ce soleil, ça me donne envie de partir à la plage.
+ 4. E130 Il y a du vrai dans ce que tu dis, mais c'est compliqué.
+ 5. E131 Tu trouves ça drôle ? C'est une façon de voir les choses.
+ 6. E132 C'est cher. En même temps, c'est très bon.
+ 7. E118 On dirait que tu es fatigué.
+ 8. E119 J'ai l'impression que tout le monde est fatigué.
+ 9. E120 Vingt euros ? Ça me paraît cher.
+ 10. E04 Qu'est-ce que ça veut dire, « crevé » ?
+ 11. E05 Comment on dit « 회식 » en français ?
+ 12. E06 Attends… je cherche le mot.
 
 ## S 11-22
 
 Session 11-22
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E139 어제 폴 만났어? 얘기해 봐! → Tu as vu Paul hier ? Raconte !
- E140 너 달리기 싫어해? 나도! → Tu n'aimes pas courir ? Moi non plus !
- E141 내가 방해돼? 전혀 아니야! → Je te dérange ? Mais pas du tout !
- E133 책은 아무 때나 돌려줘, 서두를 거 없어. → Rends-moi le livre quand tu veux, rien ne presse.
- E134 단어 찾는 중이야? 천천히 해. → Tu cherches tes mots ? Prends ton temps.
- E135 안 와도 돼, 알지? → Tu n'es pas obligé de venir, tu sais.
- E121 정오에 역에서 만날까? → On se retrouve à la gare à midi ?
- E122 토요일 정오, 괜찮아? → Samedi à midi, ça te convient ?
- E123 미안, 오늘 밤에 일이 생겼어. → Désolé, j'ai un empêchement ce soir.
- E07 어렵네… 어떻게 말할지 모르겠어. → C'est difficile… je ne sais pas comment le dire.
- E08 내 말은 쉬어야 한다는 거야. → Je veux dire que j'ai besoin de repos.
- E09 나 개발자야, 그러니까 코드를 짜. → Je suis développeur, c'est-à-dire que j'écris du code.
+ 1. E139 어제 폴 만났어? 얘기해 봐!
+ 2. E140 너 달리기 싫어해? 나도!
+ 3. E141 내가 방해돼? 전혀 아니야!
+ 4. E133 책은 아무 때나 돌려줘, 서두를 거 없어.
+ 5. E134 단어 찾는 중이야? 천천히 해.
+ 6. E135 안 와도 돼, 알지?
+ 7. E121 정오에 역에서 만날까?
+ 8. E122 토요일 정오, 괜찮아?
+ 9. E123 미안, 오늘 밤에 일이 생겼어.
+ 10. E07 어렵네… 어떻게 말할지 모르겠어.
+ 11. E08 내 말은 쉬어야 한다는 거야.
+ 12. E09 나 개발자야, 그러니까 코드를 짜.
 오늘 표현:
 1. E142 Le problème, c'est que … = 문제는 …라는 거야.
  말하기) Le problème, c'est que…
@@ -754,24 +1015,37 @@ Session 11-22
  질문) Tu as aimé le film d'hier ? — 어제 영화 좋았어? → Je t'avoue que je me suis un peu ennuyé.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E139 Tu as vu Paul hier ? Raconte !
+ 2. E140 Tu n'aimes pas courir ? Moi non plus !
+ 3. E141 Je te dérange ? Mais pas du tout !
+ 4. E133 Rends-moi le livre quand tu veux, rien ne presse.
+ 5. E134 Tu cherches tes mots ? Prends ton temps.
+ 6. E135 Tu n'es pas obligé de venir, tu sais.
+ 7. E121 On se retrouve à la gare à midi ?
+ 8. E122 Samedi à midi, ça te convient ?
+ 9. E123 Désolé, j'ai un empêchement ce soir.
+ 10. E07 C'est difficile… je ne sais pas comment le dire.
+ 11. E08 Je veux dire que j'ai besoin de repos.
+ 12. E09 Je suis développeur, c'est-à-dire que j'écris du code.
 
 ## S 11-23
 
 Session 11-23
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E142 이 동네 좋아. 문제는 시끄럽다는 거야. → J'aime ce quartier. Le problème, c'est que c'est bruyant.
- E143 거슬리는 건 아무도 고맙다고 안 한다는 거야. → Ce qui me dérange, c'est que personne ne dit merci.
- E144 솔직히 네 메시지 안 읽었어. → Je t'avoue que je n'ai pas lu ton message.
- E136 날씨 좋아서 기분 좋아. → Il fait beau, je suis de bonne humeur.
- E137 맛있는 커피 한 잔이면 기운이 나. → Un bon café, ça me remonte le moral.
- E138 이 햇살 보니 바다 가고 싶어지네. → Ce soleil, ça me donne envie de partir à la plage.
- E124 걔가 전화를 안 받아, 걱정돼. → Il ne répond pas au téléphone, ça m'inquiète.
- E125 잘 도착했어? 안심된다. → Tu es bien arrivé ? Ça me rassure.
- E126 내일 발표하는데 떨려. → Demain, je fais un exposé, j'ai le trac.
- E10 제일 좋아하는 와인? 잠깐, 생각 좀. → Ton vin préféré ? Attends, je réfléchis.
- E11 어제 나는… 아니, 그게 아니라. 다시 말할게. → Hier, je suis… non, ce n'est pas ça. Je recommence.
- E12 김치는 일종의 발효 배추야. → Le kimchi, c'est une sorte de chou fermenté.
+ 1. E142 이 동네 좋아. 문제는 시끄럽다는 거야.
+ 2. E143 거슬리는 건 아무도 고맙다고 안 한다는 거야.
+ 3. E144 솔직히 네 메시지 안 읽었어.
+ 4. E136 날씨 좋아서 기분 좋아.
+ 5. E137 맛있는 커피 한 잔이면 기운이 나.
+ 6. E138 이 햇살 보니 바다 가고 싶어지네.
+ 7. E124 걔가 전화를 안 받아, 걱정돼.
+ 8. E125 잘 도착했어? 안심된다.
+ 9. E126 내일 발표하는데 떨려.
+ 10. E10 제일 좋아하는 와인? 잠깐, 생각 좀.
+ 11. E11 어제 나는… 아니, 그게 아니라. 다시 말할게.
+ 12. E12 김치는 일종의 발효 배추야.
 오늘 표현:
 1. E145 Je te tiens au courant. = 상황 알려 줄게.
  말하기) Je te tiens au courant.
@@ -789,24 +1063,37 @@ Session 11-23
  질문) Allô ? Tu as deux minutes ? — 여보세요? 2분 시간 돼? → Pas maintenant, je suis en réunion. Je te rappelle !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E142 J'aime ce quartier. Le problème, c'est que c'est bruyant.
+ 2. E143 Ce qui me dérange, c'est que personne ne dit merci.
+ 3. E144 Je t'avoue que je n'ai pas lu ton message.
+ 4. E136 Il fait beau, je suis de bonne humeur.
+ 5. E137 Un bon café, ça me remonte le moral.
+ 6. E138 Ce soleil, ça me donne envie de partir à la plage.
+ 7. E124 Il ne répond pas au téléphone, ça m'inquiète.
+ 8. E125 Tu es bien arrivé ? Ça me rassure.
+ 9. E126 Demain, je fais un exposé, j'ai le trac.
+ 10. E10 Ton vin préféré ? Attends, je réfléchis.
+ 11. E11 Hier, je suis… non, ce n'est pas ça. Je recommence.
+ 12. E12 Le kimchi, c'est une sorte de chou fermenté.
 
 ## S 11-24
 
 Session 11-24
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E145 아직 답을 못 받았어, 알려 줄게. → Je n'ai pas encore la réponse, je te tiens au courant.
- E146 약속한 대로 8시에 기다릴게. → Comme convenu, je t'attends à huit heures.
- E147 지하철이야, 다시 전화할게. → Je suis dans le métro, je te rappelle.
- E139 어제 폴 만났어? 얘기해 봐! → Tu as vu Paul hier ? Raconte !
- E140 너 달리기 싫어해? 나도! → Tu n'aimes pas courir ? Moi non plus !
- E141 내가 방해돼? 전혀 아니야! → Je te dérange ? Mais pas du tout !
- E127 실망했어? 그럴 만해. → Tu es déçu ? Ça se comprend.
- E128 혼자 이사했어? 쉽지 않았겠다. → Tu as déménagé seul ? Ça n'a pas dû être facile.
- E129 안 와? 아쉽다! → Tu ne viens pas ? C'est dommage !
- E13 소주는 보드카 같은데 더 순해. → Le soju, c'est comme la vodka, mais plus doux.
- E14 내 프랑스어가 완벽하진 않아. 알아듣겠어? → Mon français n'est pas parfait. Tu me comprends ?
- E15 미안, 질문을 잘 못 알아들었어. → Pardon, je n'ai pas bien compris ta question.
+ 1. E145 아직 답을 못 받았어, 알려 줄게.
+ 2. E146 약속한 대로 8시에 기다릴게.
+ 3. E147 지하철이야, 다시 전화할게.
+ 4. E139 어제 폴 만났어? 얘기해 봐!
+ 5. E140 너 달리기 싫어해? 나도!
+ 6. E141 내가 방해돼? 전혀 아니야!
+ 7. E127 실망했어? 그럴 만해.
+ 8. E128 혼자 이사했어? 쉽지 않았겠다.
+ 9. E129 안 와? 아쉽다!
+ 10. E13 소주는 보드카 같은데 더 순해.
+ 11. E14 내 프랑스어가 완벽하진 않아. 알아듣겠어?
+ 12. E15 미안, 질문을 잘 못 알아들었어.
 오늘 표현:
 1. E148 J'ai envie de … = (지금) …하고 싶어.
  말하기) J'ai envie de…
@@ -824,24 +1111,37 @@ Session 11-24
  질문) Alors, tu as aimé le couscous ? — 그래서, 쿠스쿠스 맛있었어? → Oui, je me suis régalé !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E145 Je n'ai pas encore la réponse, je te tiens au courant.
+ 2. E146 Comme convenu, je t'attends à huit heures.
+ 3. E147 Je suis dans le métro, je te rappelle.
+ 4. E139 Tu as vu Paul hier ? Raconte !
+ 5. E140 Tu n'aimes pas courir ? Moi non plus !
+ 6. E141 Je te dérange ? Mais pas du tout !
+ 7. E127 Tu es déçu ? Ça se comprend.
+ 8. E128 Tu as déménagé seul ? Ça n'a pas dû être facile.
+ 9. E129 Tu ne viens pas ? C'est dommage !
+ 10. E13 Le soju, c'est comme la vodka, mais plus doux.
+ 11. E14 Mon français n'est pas parfait. Tu me comprends ?
+ 12. E15 Pardon, je n'ai pas bien compris ta question.
 
 ## S 11-25
 
 Session 11-25
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E148 아이스크림 먹고 싶어. → J'ai envie de manger une glace.
- E149 4시네, 출출해. → Il est seize heures, j'ai un petit creux.
- E150 저녁 고마워, 정말 맛있게 먹었어! → Merci pour le dîner, je me suis régalé !
- E142 이 동네 좋아. 문제는 시끄럽다는 거야. → J'aime ce quartier. Le problème, c'est que c'est bruyant.
- E143 거슬리는 건 아무도 고맙다고 안 한다는 거야. → Ce qui me dérange, c'est que personne ne dit merci.
- E144 솔직히 네 메시지 안 읽었어. → Je t'avoue que je n'ai pas lu ton message.
- E130 네 말에 일리는 있는데, 복잡한 문제야. → Il y a du vrai dans ce que tu dis, mais c'est compliqué.
- E131 그게 웃기다고? 그것도 하나의 관점이지. → Tu trouves ça drôle ? C'est une façon de voir les choses.
- E132 비싸. 근데 또 아주 맛있어. → C'est cher. En même temps, c'est très bon.
- E16 나 회사야. 코딩하는 중이야. → Je suis au bureau. Je suis en train de coder.
- E17 이 동네엔 식당이 많아. → Dans ce quartier, il y a beaucoup de restaurants.
- E18 이 요리? 비빔밥이랑 비슷해. → Ce plat ? Ça ressemble à un bibimbap.
+ 1. E148 아이스크림 먹고 싶어.
+ 2. E149 4시네, 출출해.
+ 3. E150 저녁 고마워, 정말 맛있게 먹었어!
+ 4. E142 이 동네 좋아. 문제는 시끄럽다는 거야.
+ 5. E143 거슬리는 건 아무도 고맙다고 안 한다는 거야.
+ 6. E144 솔직히 네 메시지 안 읽었어.
+ 7. E130 네 말에 일리는 있는데, 복잡한 문제야.
+ 8. E131 그게 웃기다고? 그것도 하나의 관점이지.
+ 9. E132 비싸. 근데 또 아주 맛있어.
+ 10. E16 나 회사야. 코딩하는 중이야.
+ 11. E17 이 동네엔 식당이 많아.
+ 12. E18 이 요리? 비빔밥이랑 비슷해.
 오늘 표현:
 1. E151 C'est pas vrai ! = 말도 안 돼! (어이없음)
  말하기) C'est pas vrai !
@@ -859,24 +1159,37 @@ Session 11-25
  질문) Tu as pris ton parapluie ? Il pleut. — 우산 챙겼어? 비 와. → Mince ! Je l'ai laissé au bureau.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E148 J'ai envie de manger une glace.
+ 2. E149 Il est seize heures, j'ai un petit creux.
+ 3. E150 Merci pour le dîner, je me suis régalé !
+ 4. E142 J'aime ce quartier. Le problème, c'est que c'est bruyant.
+ 5. E143 Ce qui me dérange, c'est que personne ne dit merci.
+ 6. E144 Je t'avoue que je n'ai pas lu ton message.
+ 7. E130 Il y a du vrai dans ce que tu dis, mais c'est compliqué.
+ 8. E131 Tu trouves ça drôle ? C'est une façon de voir les choses.
+ 9. E132 C'est cher. En même temps, c'est très bon.
+ 10. E16 Je suis au bureau. Je suis en train de coder.
+ 11. E17 Dans ce quartier, il y a beaucoup de restaurants.
+ 12. E18 Ce plat ? Ça ressemble à un bibimbap.
 
 ## S 11-26
 
 Session 11-26
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E151 말도 안 돼, 또 버스 놓쳤어! → C'est pas vrai, j'ai encore raté le bus !
- E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어! → Non mais je rêve, il a pris ma place !
- E153 아차, 열쇠 깜빡했다! → Mince, j'ai oublié mes clés !
- E145 아직 답을 못 받았어, 알려 줄게. → Je n'ai pas encore la réponse, je te tiens au courant.
- E146 약속한 대로 8시에 기다릴게. → Comme convenu, je t'attends à huit heures.
- E147 지하철이야, 다시 전화할게. → Je suis dans le métro, je te rappelle.
- E133 책은 아무 때나 돌려줘, 서두를 거 없어. → Rends-moi le livre quand tu veux, rien ne presse.
- E134 단어 찾는 중이야? 천천히 해. → Tu cherches tes mots ? Prends ton temps.
- E135 안 와도 돼, 알지? → Tu n'es pas obligé de venir, tu sais.
- E19 오늘 아침은 쌀쌀해. → Ce matin, il fait frais.
- E20 오늘은 하늘이 흐려. → Aujourd'hui, le ciel est couvert.
- E21 내 호텔? 강가에 있어. → Mon hôtel ? C'est au bord de la rivière.
+ 1. E151 말도 안 돼, 또 버스 놓쳤어!
+ 2. E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어!
+ 3. E153 아차, 열쇠 깜빡했다!
+ 4. E145 아직 답을 못 받았어, 알려 줄게.
+ 5. E146 약속한 대로 8시에 기다릴게.
+ 6. E147 지하철이야, 다시 전화할게.
+ 7. E133 책은 아무 때나 돌려줘, 서두를 거 없어.
+ 8. E134 단어 찾는 중이야? 천천히 해.
+ 9. E135 안 와도 돼, 알지?
+ 10. E19 오늘 아침은 쌀쌀해.
+ 11. E20 오늘은 하늘이 흐려.
+ 12. E21 내 호텔? 강가에 있어.
 오늘 표현:
 1. E154 Tout compte fait, … = 이것저것 따져 보니, 결국 …
  말하기) Tout compte fait,…
@@ -894,24 +1207,37 @@ Session 11-26
  질문) Et si le restaurant est complet ? — 식당이 꽉 차 있으면? → Au pire, on va au café d'à côté.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E151 C'est pas vrai, j'ai encore raté le bus !
+ 2. E152 Non mais je rêve, il a pris ma place !
+ 3. E153 Mince, j'ai oublié mes clés !
+ 4. E145 Je n'ai pas encore la réponse, je te tiens au courant.
+ 5. E146 Comme convenu, je t'attends à huit heures.
+ 6. E147 Je suis dans le métro, je te rappelle.
+ 7. E133 Rends-moi le livre quand tu veux, rien ne presse.
+ 8. E134 Tu cherches tes mots ? Prends ton temps.
+ 9. E135 Tu n'es pas obligé de venir, tu sais.
+ 10. E19 Ce matin, il fait frais.
+ 11. E20 Aujourd'hui, le ciel est couvert.
+ 12. E21 Mon hôtel ? C'est au bord de la rivière.
 
 ## S 11-27
 
 Session 11-27
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E154 따져 보니 여기 있는 게 낫겠어. → Tout compte fait, je préfère rester ici.
- E155 졌지만 적어도 해 봤잖아. → On a perdu, mais au moins, on a essayé.
- E156 안 되면 집에서 피자 먹자. → Au pire, on mange une pizza à la maison.
- E148 아이스크림 먹고 싶어. → J'ai envie de manger une glace.
- E149 4시네, 출출해. → Il est seize heures, j'ai un petit creux.
- E150 저녁 고마워, 정말 맛있게 먹었어! → Merci pour le dîner, je me suis régalé !
- E136 날씨 좋아서 기분 좋아. → Il fait beau, je suis de bonne humeur.
- E137 맛있는 커피 한 잔이면 기운이 나. → Un bon café, ça me remonte le moral.
- E138 이 햇살 보니 바다 가고 싶어지네. → Ce soleil, ça me donne envie de partir à la plage.
- E22 여기서 멀리 산이 보여. → D'ici, on voit la montagne au loin.
- E23 빵 굽고 있어? 냄새 좋다! → Tu fais du pain ? Ça sent bon !
- E24 음, 수프가… 좀 싱겁네. → Hmm, la soupe… c'est un peu fade.
+ 1. E154 따져 보니 여기 있는 게 낫겠어.
+ 2. E155 졌지만 적어도 해 봤잖아.
+ 3. E156 안 되면 집에서 피자 먹자.
+ 4. E148 아이스크림 먹고 싶어.
+ 5. E149 4시네, 출출해.
+ 6. E150 저녁 고마워, 정말 맛있게 먹었어!
+ 7. E136 날씨 좋아서 기분 좋아.
+ 8. E137 맛있는 커피 한 잔이면 기운이 나.
+ 9. E138 이 햇살 보니 바다 가고 싶어지네.
+ 10. E22 여기서 멀리 산이 보여.
+ 11. E23 빵 굽고 있어? 냄새 좋다!
+ 12. E24 음, 수프가… 좀 싱겁네.
 오늘 표현:
 1. E157 Ne t'inquiète pas, tout va bien se passer. = 걱정 마, 다 잘될 거야.
  말하기) Ne t'inquiète pas, tout va bien se passer.
@@ -930,24 +1256,37 @@ Session 11-27
  질문) Je suis malade depuis lundi. — 월요일부터 아파. → Oh, prends soin de toi ! Repose-toi bien.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E154 Tout compte fait, je préfère rester ici.
+ 2. E155 On a perdu, mais au moins, on a essayé.
+ 3. E156 Au pire, on mange une pizza à la maison.
+ 4. E148 J'ai envie de manger une glace.
+ 5. E149 Il est seize heures, j'ai un petit creux.
+ 6. E150 Merci pour le dîner, je me suis régalé !
+ 7. E136 Il fait beau, je suis de bonne humeur.
+ 8. E137 Un bon café, ça me remonte le moral.
+ 9. E138 Ce soleil, ça me donne envie de partir à la plage.
+ 10. E22 D'ici, on voit la montagne au loin.
+ 11. E23 Tu fais du pain ? Ça sent bon !
+ 12. E24 Hmm, la soupe… c'est un peu fade.
 
 ## S 11-28
 
 Session 11-28
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E157 걱정 마, 내일 다 잘될 거야. → Ne t'inquiète pas, tout va bien se passer demain.
- E158 휴가 가? 잘 즐기고 와! → Tu pars en vacances ? Profites-en bien !
- E159 피곤해 보여. 몸 잘 챙겨. → Tu as l'air fatigué. Prends soin de toi.
- E151 말도 안 돼, 또 버스 놓쳤어! → C'est pas vrai, j'ai encore raté le bus !
- E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어! → Non mais je rêve, il a pris ma place !
- E153 아차, 열쇠 깜빡했다! → Mince, j'ai oublié mes clés !
- E139 어제 폴 만났어? 얘기해 봐! → Tu as vu Paul hier ? Raconte !
- E140 너 달리기 싫어해? 나도! → Tu n'aimes pas courir ? Moi non plus !
- E141 내가 방해돼? 전혀 아니야! → Je te dérange ? Mais pas du tout !
- E25 어제 굴을 처음 먹어 봤어. → Hier, j'ai goûté des huîtres pour la première fois.
- E26 이 치즈? 이 지역 특산물이야. → Ce fromage ? C'est une spécialité de la région.
- E27 오늘 사람들이 기분 좋아 보여. → Les gens ont l'air contents aujourd'hui.
+ 1. E157 걱정 마, 내일 다 잘될 거야.
+ 2. E158 휴가 가? 잘 즐기고 와!
+ 3. E159 피곤해 보여. 몸 잘 챙겨.
+ 4. E151 말도 안 돼, 또 버스 놓쳤어!
+ 5. E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어!
+ 6. E153 아차, 열쇠 깜빡했다!
+ 7. E139 어제 폴 만났어? 얘기해 봐!
+ 8. E140 너 달리기 싫어해? 나도!
+ 9. E141 내가 방해돼? 전혀 아니야!
+ 10. E25 어제 굴을 처음 먹어 봤어.
+ 11. E26 이 치즈? 이 지역 특산물이야.
+ 12. E27 오늘 사람들이 기분 좋아 보여.
 오늘 표현:
 1. E160 J'ai la tête ailleurs. = 정신이 딴 데 가 있어.
  말하기) J'ai la tête ailleurs.
@@ -965,24 +1304,37 @@ Session 11-28
  질문) On prend un café cet après-midi ? — 오늘 오후에 커피 한잔할까? → Désolé, je suis débordé aujourd'hui.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E157 Ne t'inquiète pas, tout va bien se passer demain.
+ 2. E158 Tu pars en vacances ? Profites-en bien !
+ 3. E159 Tu as l'air fatigué. Prends soin de toi.
+ 4. E151 C'est pas vrai, j'ai encore raté le bus !
+ 5. E152 Non mais je rêve, il a pris ma place !
+ 6. E153 Mince, j'ai oublié mes clés !
+ 7. E139 Tu as vu Paul hier ? Raconte !
+ 8. E140 Tu n'aimes pas courir ? Moi non plus !
+ 9. E141 Je te dérange ? Mais pas du tout !
+ 10. E25 Hier, j'ai goûté des huîtres pour la première fois.
+ 11. E26 Ce fromage ? C'est une spécialité de la région.
+ 12. E27 Les gens ont l'air contents aujourd'hui.
 
 ## S 11-29
 
 Session 11-29
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E160 미안, 오늘 정신이 딴 데 가 있어. → Pardon, j'ai la tête ailleurs aujourd'hui.
- E161 힘든 주지만 버티고 있어. → C'est une semaine difficile, mais je tiens le coup.
- E162 점심 못 먹어, 일에 치여 있어. → Je ne peux pas déjeuner, je suis débordé.
- E154 따져 보니 여기 있는 게 낫겠어. → Tout compte fait, je préfère rester ici.
- E155 졌지만 적어도 해 봤잖아. → On a perdu, mais au moins, on a essayé.
- E156 안 되면 집에서 피자 먹자. → Au pire, on mange une pizza à la maison.
- E142 이 동네 좋아. 문제는 시끄럽다는 거야. → J'aime ce quartier. Le problème, c'est que c'est bruyant.
- E143 거슬리는 건 아무도 고맙다고 안 한다는 거야. → Ce qui me dérange, c'est que personne ne dit merci.
- E144 솔직히 네 메시지 안 읽었어. → Je t'avoue que je n'ai pas lu ton message.
- E28 오늘 밤 바에 사람 많아. → Ce soir, il y a du monde au bar.
- E29 저녁엔 우리 동네가 아주 북적여. → Le soir, mon quartier est très animé.
- E30 괜찮은 와인 한 병은 대략 20유로야. → Une bonne bouteille, ça coûte à peu près vingt euros.
+ 1. E160 미안, 오늘 정신이 딴 데 가 있어.
+ 2. E161 힘든 주지만 버티고 있어.
+ 3. E162 점심 못 먹어, 일에 치여 있어.
+ 4. E154 따져 보니 여기 있는 게 낫겠어.
+ 5. E155 졌지만 적어도 해 봤잖아.
+ 6. E156 안 되면 집에서 피자 먹자.
+ 7. E142 이 동네 좋아. 문제는 시끄럽다는 거야.
+ 8. E143 거슬리는 건 아무도 고맙다고 안 한다는 거야.
+ 9. E144 솔직히 네 메시지 안 읽었어.
+ 10. E28 오늘 밤 바에 사람 많아.
+ 11. E29 저녁엔 우리 동네가 아주 북적여.
+ 12. E30 괜찮은 와인 한 병은 대략 20유로야.
 오늘 표현:
 1. E163 Ça m'étonnerait. = 설마, 그럴 리가.
  말하기) Ça m'étonnerait.
@@ -1001,24 +1353,37 @@ Session 11-29
  질문) Les Coréens ne mangent que du riz. — 한국 사람들은 밥만 먹어. → N'importe quoi ! On mange aussi beaucoup de nouilles.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E160 Pardon, j'ai la tête ailleurs aujourd'hui.
+ 2. E161 C'est une semaine difficile, mais je tiens le coup.
+ 3. E162 Je ne peux pas déjeuner, je suis débordé.
+ 4. E154 Tout compte fait, je préfère rester ici.
+ 5. E155 On a perdu, mais au moins, on a essayé.
+ 6. E156 Au pire, on mange une pizza à la maison.
+ 7. E142 J'aime ce quartier. Le problème, c'est que c'est bruyant.
+ 8. E143 Ce qui me dérange, c'est que personne ne dit merci.
+ 9. E144 Je t'avoue que je n'ai pas lu ton message.
+ 10. E28 Ce soir, il y a du monde au bar.
+ 11. E29 Le soir, mon quartier est très animé.
+ 12. E30 Une bonne bouteille, ça coûte à peu près vingt euros.
 
 ## S 11-30
 
 Session 11-30
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E163 걔가 제시간에 온다고? 설마. → Il va arriver à l'heure ? Ça m'étonnerait.
- E164 두 시간? 오버하지 마, 20분이었어! → Deux heures ? Tu exagères, c'était vingt minutes !
- E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리! → Les chats détestent les gens ? N'importe quoi !
- E157 걱정 마, 내일 다 잘될 거야. → Ne t'inquiète pas, tout va bien se passer demain.
- E158 휴가 가? 잘 즐기고 와! → Tu pars en vacances ? Profites-en bien !
- E159 피곤해 보여. 몸 잘 챙겨. → Tu as l'air fatigué. Prends soin de toi.
- E145 아직 답을 못 받았어, 알려 줄게. → Je n'ai pas encore la réponse, je te tiens au courant.
- E146 약속한 대로 8시에 기다릴게. → Comme convenu, je t'attends à huit heures.
- E147 지하철이야, 다시 전화할게. → Je suis dans le métro, je te rappelle.
- E31 이 게임? 정말 좋다고 생각해. → Ce jeu ? Je trouve ça génial.
- E32 인상 깊었던 건 그 고요함이야. → Ce qui m'a frappé, c'est le silence.
- E33 회사에서 내 옆엔 아주 웃긴 동료가 있어. → Au bureau, à côté de moi, il y a un collègue très drôle.
+ 1. E163 걔가 제시간에 온다고? 설마.
+ 2. E164 두 시간? 오버하지 마, 20분이었어!
+ 3. E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리!
+ 4. E157 걱정 마, 내일 다 잘될 거야.
+ 5. E158 휴가 가? 잘 즐기고 와!
+ 6. E159 피곤해 보여. 몸 잘 챙겨.
+ 7. E145 아직 답을 못 받았어, 알려 줄게.
+ 8. E146 약속한 대로 8시에 기다릴게.
+ 9. E147 지하철이야, 다시 전화할게.
+ 10. E31 이 게임? 정말 좋다고 생각해.
+ 11. E32 인상 깊었던 건 그 고요함이야.
+ 12. E33 회사에서 내 옆엔 아주 웃긴 동료가 있어.
 오늘 표현:
 1. E166 Je n'y avais jamais pensé. = 그건 생각도 못 해 봤어.
  말하기) Je n'y avais jamais pensé.
@@ -1036,24 +1401,37 @@ Session 11-30
  질문) Apprendre une langue, c'est comme le sport. — 언어 배우기는 운동 같은 거야. → Ça me parle ! Il faut pratiquer tous les jours.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E163 Il va arriver à l'heure ? Ça m'étonnerait.
+ 2. E164 Deux heures ? Tu exagères, c'était vingt minutes !
+ 3. E165 Les chats détestent les gens ? N'importe quoi !
+ 4. E157 Ne t'inquiète pas, tout va bien se passer demain.
+ 5. E158 Tu pars en vacances ? Profites-en bien !
+ 6. E159 Tu as l'air fatigué. Prends soin de toi.
+ 7. E145 Je n'ai pas encore la réponse, je te tiens au courant.
+ 8. E146 Comme convenu, je t'attends à huit heures.
+ 9. E147 Je suis dans le métro, je te rappelle.
+ 10. E31 Ce jeu ? Je trouve ça génial.
+ 11. E32 Ce qui m'a frappé, c'est le silence.
+ 12. E33 Au bureau, à côté de moi, il y a un collègue très drôle.
 
 ## S 12-01
 
 Session 12-01
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어. → Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
- E167 지하철 타자고? 괜찮은 생각인데. → Prendre le métro ? C'est pas bête.
- E168 이 책은 외로움 얘기야. 와닿아. → Ce livre parle de la solitude. Ça me parle.
- E160 미안, 오늘 정신이 딴 데 가 있어. → Pardon, j'ai la tête ailleurs aujourd'hui.
- E161 힘든 주지만 버티고 있어. → C'est une semaine difficile, mais je tiens le coup.
- E162 점심 못 먹어, 일에 치여 있어. → Je ne peux pas déjeuner, je suis débordé.
- E148 아이스크림 먹고 싶어. → J'ai envie de manger une glace.
- E149 4시네, 출출해. → Il est seize heures, j'ai un petit creux.
- E150 저녁 고마워, 정말 맛있게 먹었어! → Merci pour le dîner, je me suis régalé !
- E91 세상에! 너 이제 한국어 해? → Ça alors ! Tu parles coréen maintenant ?
- E92 대박, 11월에 25도야! → C'est dingue, il fait 25 degrés en novembre !
- E93 내가 이겼다고? 믿기지가 않아! → J'ai gagné ? Je n'arrive pas à y croire !
+ 1. E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어.
+ 2. E167 지하철 타자고? 괜찮은 생각인데.
+ 3. E168 이 책은 외로움 얘기야. 와닿아.
+ 4. E160 미안, 오늘 정신이 딴 데 가 있어.
+ 5. E161 힘든 주지만 버티고 있어.
+ 6. E162 점심 못 먹어, 일에 치여 있어.
+ 7. E148 아이스크림 먹고 싶어.
+ 8. E149 4시네, 출출해.
+ 9. E150 저녁 고마워, 정말 맛있게 먹었어!
+ 10. E91 세상에! 너 이제 한국어 해?
+ 11. E92 대박, 11월에 25도야!
+ 12. E93 내가 이겼다고? 믿기지가 않아!
 오늘 표현:
 1. E169 Quelle bonne nouvelle ! = 정말 좋은 소식이다!
  말하기) Quelle bonne nouvelle !
@@ -1072,24 +1450,37 @@ Session 12-01
  질문) J'ai appris à jouer de la guitare tout seul. — 혼자 기타 치는 법 배웠어. → Tout seul ? Chapeau !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E166 Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
+ 2. E167 Prendre le métro ? C'est pas bête.
+ 3. E168 Ce livre parle de la solitude. Ça me parle.
+ 4. E160 Pardon, j'ai la tête ailleurs aujourd'hui.
+ 5. E161 C'est une semaine difficile, mais je tiens le coup.
+ 6. E162 Je ne peux pas déjeuner, je suis débordé.
+ 7. E148 J'ai envie de manger une glace.
+ 8. E149 Il est seize heures, j'ai un petit creux.
+ 9. E150 Merci pour le dîner, je me suis régalé !
+ 10. E91 Ça alors ! Tu parles coréen maintenant ?
+ 11. E92 C'est dingue, il fait 25 degrés en novembre !
+ 12. E93 J'ai gagné ? Je n'arrive pas à y croire !
 
 ## S 12-02
 
 Session 12-02
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E169 집 구했어? 정말 좋은 소식이다! → Tu as trouvé un appartement ? Quelle bonne nouvelle !
- E170 그 자리 붙었다고? 내가 다 기쁘다! → Tu as eu le poste ? Je suis super content pour toi !
- E171 마라톤을 뛰었다고? 대단하다! → Tu as couru un marathon ? Chapeau !
- E163 걔가 제시간에 온다고? 설마. → Il va arriver à l'heure ? Ça m'étonnerait.
- E164 두 시간? 오버하지 마, 20분이었어! → Deux heures ? Tu exagères, c'était vingt minutes !
- E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리! → Les chats détestent les gens ? N'importe quoi !
- E151 말도 안 돼, 또 버스 놓쳤어! → C'est pas vrai, j'ai encore raté le bus !
- E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어! → Non mais je rêve, il a pris ma place !
- E153 아차, 열쇠 깜빡했다! → Mince, j'ai oublié mes clés !
- E94 설명은 길지만 말이 되네. → Ton explication est longue, mais ça se tient.
- E95 아, 잘 봤다, 나는 몰랐어. → Ah, c'est bien vu, je n'avais pas remarqué.
- E96 그 말 맞네, 기차가 더 싸. → Tu marques un point, c'est moins cher en train.
+ 1. E169 집 구했어? 정말 좋은 소식이다!
+ 2. E170 그 자리 붙었다고? 내가 다 기쁘다!
+ 3. E171 마라톤을 뛰었다고? 대단하다!
+ 4. E163 걔가 제시간에 온다고? 설마.
+ 5. E164 두 시간? 오버하지 마, 20분이었어!
+ 6. E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리!
+ 7. E151 말도 안 돼, 또 버스 놓쳤어!
+ 8. E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어!
+ 9. E153 아차, 열쇠 깜빡했다!
+ 10. E94 설명은 길지만 말이 되네.
+ 11. E95 아, 잘 봤다, 나는 몰랐어.
+ 12. E96 그 말 맞네, 기차가 더 싸.
 오늘 표현:
 1. E172 Pourquoi pas ! = 그것도 좋지, 안 될 거 없지!
  말하기) Pourquoi pas !
@@ -1108,24 +1499,37 @@ Session 12-02
  질문) Tu veux encore un morceau de gâteau ? — 케이크 한 조각 더 먹을래? → Volontiers ! Il est délicieux.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E169 Tu as trouvé un appartement ? Quelle bonne nouvelle !
+ 2. E170 Tu as eu le poste ? Je suis super content pour toi !
+ 3. E171 Tu as couru un marathon ? Chapeau !
+ 4. E163 Il va arriver à l'heure ? Ça m'étonnerait.
+ 5. E164 Deux heures ? Tu exagères, c'était vingt minutes !
+ 6. E165 Les chats détestent les gens ? N'importe quoi !
+ 7. E151 C'est pas vrai, j'ai encore raté le bus !
+ 8. E152 Non mais je rêve, il a pris ma place !
+ 9. E153 Mince, j'ai oublié mes clés !
+ 10. E94 Ton explication est longue, mais ça se tient.
+ 11. E95 Ah, c'est bien vu, je n'avais pas remarqué.
+ 12. E96 Tu marques un point, c'est moins cher en train.
 
 ## S 12-03
 
 Session 12-03
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E172 오늘 밤에 영화? 좋지! → Un film ce soir ? Pourquoi pas !
- E173 일요일에 등산? 나 콜! → Une randonnée dimanche ? Je suis partant !
- E174 차 좀 더 줄까? — 좋지! → Encore un peu de thé ? — Volontiers !
- E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어. → Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
- E167 지하철 타자고? 괜찮은 생각인데. → Prendre le métro ? C'est pas bête.
- E168 이 책은 외로움 얘기야. 와닿아. → Ce livre parle de la solitude. Ça me parle.
- E154 따져 보니 여기 있는 게 낫겠어. → Tout compte fait, je préfère rester ici.
- E155 졌지만 적어도 해 봤잖아. → On a perdu, mais au moins, on a essayé.
- E156 안 되면 집에서 피자 먹자. → Au pire, on mange une pizza à la maison.
- E97 이 상자들 좀 도와줄래? → Tu peux me donner un coup de main avec ces cartons ?
- E98 내 글 좀 봐 줄래? → Tu peux jeter un coup d'œil à mon texte ?
- E99 창문 좀 닫아 줄 수 있어? → Ça te dérange de fermer la fenêtre ?
+ 1. E172 오늘 밤에 영화? 좋지!
+ 2. E173 일요일에 등산? 나 콜!
+ 3. E174 차 좀 더 줄까? — 좋지!
+ 4. E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어.
+ 5. E167 지하철 타자고? 괜찮은 생각인데.
+ 6. E168 이 책은 외로움 얘기야. 와닿아.
+ 7. E154 따져 보니 여기 있는 게 낫겠어.
+ 8. E155 졌지만 적어도 해 봤잖아.
+ 9. E156 안 되면 집에서 피자 먹자.
+ 10. E97 이 상자들 좀 도와줄래?
+ 11. E98 내 글 좀 봐 줄래?
+ 12. E99 창문 좀 닫아 줄 수 있어?
 오늘 표현:
 1. E175 Bonne question ! = 좋은 질문이네!(생각할 시간 벌 때)
  말하기) Bonne question !
@@ -1144,24 +1548,37 @@ Session 12-03
  질문) Tu préfères la mer ou la montagne ? — 바다가 좋아, 산이 좋아? → Je ne sais pas trop, j'aime les deux.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E172 Un film ce soir ? Pourquoi pas !
+ 2. E173 Une randonnée dimanche ? Je suis partant !
+ 3. E174 Encore un peu de thé ? — Volontiers !
+ 4. E166 Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
+ 5. E167 Prendre le métro ? C'est pas bête.
+ 6. E168 Ce livre parle de la solitude. Ça me parle.
+ 7. E154 Tout compte fait, je préfère rester ici.
+ 8. E155 On a perdu, mais au moins, on a essayé.
+ 9. E156 Au pire, on mange une pizza à la maison.
+ 10. E97 Tu peux me donner un coup de main avec ces cartons ?
+ 11. E98 Tu peux jeter un coup d'œil à mon texte ?
+ 12. E99 Ça te dérange de fermer la fenêtre ?
 
 ## S 12-04
 
 Session 12-04
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네! → Pourquoi les Français dînent si tard ? Bonne question !
- E176 누가 이길까? 말하기 어렵네. → Qui va gagner ? C'est difficile à dire.
- E177 오늘 밤에 나가자고? 잘 모르겠어. → Sortir ce soir ? Je ne sais pas trop.
- E169 집 구했어? 정말 좋은 소식이다! → Tu as trouvé un appartement ? Quelle bonne nouvelle !
- E170 그 자리 붙었다고? 내가 다 기쁘다! → Tu as eu le poste ? Je suis super content pour toi !
- E171 마라톤을 뛰었다고? 대단하다! → Tu as couru un marathon ? Chapeau !
- E157 걱정 마, 내일 다 잘될 거야. → Ne t'inquiète pas, tout va bien se passer demain.
- E158 휴가 가? 잘 즐기고 와! → Tu pars en vacances ? Profites-en bien !
- E159 피곤해 보여. 몸 잘 챙겨. → Tu as l'air fatigué. Prends soin de toi.
- E100 점심 먹고 나니 확 피곤해. → Après le déjeuner, j'ai un coup de barre.
- E101 요리하기 귀찮아. 피자 시킬까? → J'ai la flemme de cuisiner. On commande une pizza ?
- E102 이번 주 힘들었어, 숨 좀 돌려야겠어. → Cette semaine a été dure, j'ai besoin de souffler un peu.
+ 1. E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네!
+ 2. E176 누가 이길까? 말하기 어렵네.
+ 3. E177 오늘 밤에 나가자고? 잘 모르겠어.
+ 4. E169 집 구했어? 정말 좋은 소식이다!
+ 5. E170 그 자리 붙었다고? 내가 다 기쁘다!
+ 6. E171 마라톤을 뛰었다고? 대단하다!
+ 7. E157 걱정 마, 내일 다 잘될 거야.
+ 8. E158 휴가 가? 잘 즐기고 와!
+ 9. E159 피곤해 보여. 몸 잘 챙겨.
+ 10. E100 점심 먹고 나니 확 피곤해.
+ 11. E101 요리하기 귀찮아. 피자 시킬까?
+ 12. E102 이번 주 힘들었어, 숨 좀 돌려야겠어.
 오늘 표현:
 1. E178 Ça me fait chaud au cœur. = 마음이 따뜻해진다, 뭉클하다.
  말하기) Ça me fait chaud au cœur.
@@ -1180,24 +1597,37 @@ Session 12-04
  질문) Alors, ton week-end à la mer ? — 그래서, 바닷가 주말은 어땠어? → Super, ça m'a fait du bien.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E175 Pourquoi les Français dînent si tard ? Bonne question !
+ 2. E176 Qui va gagner ? C'est difficile à dire.
+ 3. E177 Sortir ce soir ? Je ne sais pas trop.
+ 4. E169 Tu as trouvé un appartement ? Quelle bonne nouvelle !
+ 5. E170 Tu as eu le poste ? Je suis super content pour toi !
+ 6. E171 Tu as couru un marathon ? Chapeau !
+ 7. E157 Ne t'inquiète pas, tout va bien se passer demain.
+ 8. E158 Tu pars en vacances ? Profites-en bien !
+ 9. E159 Tu as l'air fatigué. Prends soin de toi.
+ 10. E100 Après le déjeuner, j'ai un coup de barre.
+ 11. E101 J'ai la flemme de cuisiner. On commande une pizza ?
+ 12. E102 Cette semaine a été dure, j'ai besoin de souffler un peu.
 
 ## S 12-05
 
 Session 12-05
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E178 메시지 고마워, 마음이 따뜻해진다. → Merci pour ton message, ça me fait chaud au cœur.
- E179 걔가 좋대! 날아갈 것 같아! → Elle a dit oui ! Je suis aux anges !
- E180 잠깐 산책했더니 개운해졌어. → Une petite promenade, ça m'a fait du bien.
- E172 오늘 밤에 영화? 좋지! → Un film ce soir ? Pourquoi pas !
- E173 일요일에 등산? 나 콜! → Une randonnée dimanche ? Je suis partant !
- E174 차 좀 더 줄까? — 좋지! → Encore un peu de thé ? — Volontiers !
- E160 미안, 오늘 정신이 딴 데 가 있어. → Pardon, j'ai la tête ailleurs aujourd'hui.
- E161 힘든 주지만 버티고 있어. → C'est une semaine difficile, mais je tiens le coup.
- E162 점심 못 먹어, 일에 치여 있어. → Je ne peux pas déjeuner, je suis débordé.
- E103 걔 피곤하대? 당연하지, 밤에 일하잖아! → Il est fatigué ? Tu m'étonnes, il travaille la nuit !
- E104 인정, 그 영화 좀 길었어. → J'avoue, ce film était un peu long.
- E105 오늘 저녁 피자? 완전 좋지! → Une pizza ce soir ? Carrément !
+ 1. E178 메시지 고마워, 마음이 따뜻해진다.
+ 2. E179 걔가 좋대! 날아갈 것 같아!
+ 3. E180 잠깐 산책했더니 개운해졌어.
+ 4. E172 오늘 밤에 영화? 좋지!
+ 5. E173 일요일에 등산? 나 콜!
+ 6. E174 차 좀 더 줄까? — 좋지!
+ 7. E160 미안, 오늘 정신이 딴 데 가 있어.
+ 8. E161 힘든 주지만 버티고 있어.
+ 9. E162 점심 못 먹어, 일에 치여 있어.
+ 10. E103 걔 피곤하대? 당연하지, 밤에 일하잖아!
+ 11. E104 인정, 그 영화 좀 길었어.
+ 12. E105 오늘 저녁 피자? 완전 좋지!
 오늘 표현:
 1. E181 Comment ça ? = 그게 무슨 말이야?
  말하기) Comment ça ?
@@ -1214,24 +1644,37 @@ Session 12-05
  질문) Moi, je trouve que Séoul est trop grand. — 나는 서울이 너무 크다고 생각해. → Moi, j'aime bien. Et Paris, tu en penses quoi ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E178 Merci pour ton message, ça me fait chaud au cœur.
+ 2. E179 Elle a dit oui ! Je suis aux anges !
+ 3. E180 Une petite promenade, ça m'a fait du bien.
+ 4. E172 Un film ce soir ? Pourquoi pas !
+ 5. E173 Une randonnée dimanche ? Je suis partant !
+ 6. E174 Encore un peu de thé ? — Volontiers !
+ 7. E160 Pardon, j'ai la tête ailleurs aujourd'hui.
+ 8. E161 C'est une semaine difficile, mais je tiens le coup.
+ 9. E162 Je ne peux pas déjeuner, je suis débordé.
+ 10. E103 Il est fatigué ? Tu m'étonnes, il travaille la nuit !
+ 11. E104 J'avoue, ce film était un peu long.
+ 12. E105 Une pizza ce soir ? Carrément !
 
 ## S 12-06
 
 Session 12-06
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E181 가게가 닫혔다니 무슨 말이야? → Comment ça, le magasin est fermé ?
- E182 너 슬퍼 보여. 다 말해 봐. → Tu as l'air triste. Dis-moi tout.
- E183 이 코트 샀어. 어떻게 생각해? → J'ai acheté ce manteau. Tu en penses quoi ?
- E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네! → Pourquoi les Français dînent si tard ? Bonne question !
- E176 누가 이길까? 말하기 어렵네. → Qui va gagner ? C'est difficile à dire.
- E177 오늘 밤에 나가자고? 잘 모르겠어. → Sortir ce soir ? Je ne sais pas trop.
- E163 걔가 제시간에 온다고? 설마. → Il va arriver à l'heure ? Ça m'étonnerait.
- E164 두 시간? 오버하지 마, 20분이었어! → Deux heures ? Tu exagères, c'était vingt minutes !
- E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리! → Les chats détestent les gens ? N'importe quoi !
- E106 남을까 떠날까? 마음이 반반이야. → Rester ou partir ? Je suis partagé.
- E107 휴가는 아직 못 정했어. → Pour les vacances, je ne suis pas encore fixé.
- E108 폴이 오늘 밤에 올지 궁금해. → Je me demande si Paul va venir ce soir.
+ 1. E181 가게가 닫혔다니 무슨 말이야?
+ 2. E182 너 슬퍼 보여. 다 말해 봐.
+ 3. E183 이 코트 샀어. 어떻게 생각해?
+ 4. E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네!
+ 5. E176 누가 이길까? 말하기 어렵네.
+ 6. E177 오늘 밤에 나가자고? 잘 모르겠어.
+ 7. E163 걔가 제시간에 온다고? 설마.
+ 8. E164 두 시간? 오버하지 마, 20분이었어!
+ 9. E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리!
+ 10. E106 남을까 떠날까? 마음이 반반이야.
+ 11. E107 휴가는 아직 못 정했어.
+ 12. E108 폴이 오늘 밤에 올지 궁금해.
 오늘 표현:
 1. E184 Tu es libre … ? = …에 시간 돼?
  말하기) Tu es libre… ?
@@ -1249,24 +1692,37 @@ Session 12-06
  질문) On se voit toujours demain à midi ? — 내일 정오에 보는 거 그대로지? → Désolé, on peut repousser à vendredi ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E181 Comment ça, le magasin est fermé ?
+ 2. E182 Tu as l'air triste. Dis-moi tout.
+ 3. E183 J'ai acheté ce manteau. Tu en penses quoi ?
+ 4. E175 Pourquoi les Français dînent si tard ? Bonne question !
+ 5. E176 Qui va gagner ? C'est difficile à dire.
+ 6. E177 Sortir ce soir ? Je ne sais pas trop.
+ 7. E163 Il va arriver à l'heure ? Ça m'étonnerait.
+ 8. E164 Deux heures ? Tu exagères, c'était vingt minutes !
+ 9. E165 Les chats détestent les gens ? N'importe quoi !
+ 10. E106 Rester ou partir ? Je suis partagé.
+ 11. E107 Pour les vacances, je ne suis pas encore fixé.
+ 12. E108 Je me demande si Paul va venir ce soir.
 
 ## S 12-07
 
 Session 12-07
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E184 토요일 오후에 시간 돼? → Tu es libre samedi après-midi ?
- E185 화요일에 볼까? 나한테 딱 좋아. → On se voit mardi ? Ça m'arrange bien.
- E186 나 아파. 월요일로 미룰 수 있을까? → Je suis malade. On peut repousser à lundi ?
- E178 메시지 고마워, 마음이 따뜻해진다. → Merci pour ton message, ça me fait chaud au cœur.
- E179 걔가 좋대! 날아갈 것 같아! → Elle a dit oui ! Je suis aux anges !
- E180 잠깐 산책했더니 개운해졌어. → Une petite promenade, ça m'a fait du bien.
- E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어. → Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
- E167 지하철 타자고? 괜찮은 생각인데. → Prendre le métro ? C'est pas bête.
- E168 이 책은 외로움 얘기야. 와닿아. → Ce livre parle de la solitude. Ça me parle.
- E109 오늘 밤 영화 보러 가는 건 어때? → Et si on allait au cinéma ce soir ?
- E110 마리도 부르면 되겠다. → On pourrait inviter Marie aussi.
- E111 이왕 가는 김에 빵도 사. → Tant qu'à faire, prends aussi du pain.
+ 1. E184 토요일 오후에 시간 돼?
+ 2. E185 화요일에 볼까? 나한테 딱 좋아.
+ 3. E186 나 아파. 월요일로 미룰 수 있을까?
+ 4. E178 메시지 고마워, 마음이 따뜻해진다.
+ 5. E179 걔가 좋대! 날아갈 것 같아!
+ 6. E180 잠깐 산책했더니 개운해졌어.
+ 7. E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어.
+ 8. E167 지하철 타자고? 괜찮은 생각인데.
+ 9. E168 이 책은 외로움 얘기야. 와닿아.
+ 10. E109 오늘 밤 영화 보러 가는 건 어때?
+ 11. E110 마리도 부르면 되겠다.
+ 12. E111 이왕 가는 김에 빵도 사.
 오늘 표현:
 1. E187 Je m'en doutais. = 그럴 줄 알았어.
  말하기) Je m'en doutais.
@@ -1284,24 +1740,37 @@ Session 12-07
  질문) Le musée est ouvert le lundi ? — 박물관 월요일에 열어? → Si je me souviens bien, il est fermé le lundi.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E184 Tu es libre samedi après-midi ?
+ 2. E185 On se voit mardi ? Ça m'arrange bien.
+ 3. E186 Je suis malade. On peut repousser à lundi ?
+ 4. E178 Merci pour ton message, ça me fait chaud au cœur.
+ 5. E179 Elle a dit oui ! Je suis aux anges !
+ 6. E180 Une petite promenade, ça m'a fait du bien.
+ 7. E166 Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
+ 8. E167 Prendre le métro ? C'est pas bête.
+ 9. E168 Ce livre parle de la solitude. Ça me parle.
+ 10. E109 Et si on allait au cinéma ce soir ?
+ 11. E110 On pourrait inviter Marie aussi.
+ 12. E111 Tant qu'à faire, prends aussi du pain.
 
 ## S 12-08
 
 Session 12-08
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E187 걔 또 잊어버렸어? 그럴 줄 알았어. → Il a encore oublié ? Je m'en doutais.
- E188 어쩌면 걔 벌써 갔을지도 몰라. → Ça se trouve, il est déjà parti.
- E189 내 기억이 맞다면, 걔 리옹에 살아. → Si je me souviens bien, il habite à Lyon.
- E181 가게가 닫혔다니 무슨 말이야? → Comment ça, le magasin est fermé ?
- E182 너 슬퍼 보여. 다 말해 봐. → Tu as l'air triste. Dis-moi tout.
- E183 이 코트 샀어. 어떻게 생각해? → J'ai acheté ce manteau. Tu en penses quoi ?
- E169 집 구했어? 정말 좋은 소식이다! → Tu as trouvé un appartement ? Quelle bonne nouvelle !
- E170 그 자리 붙었다고? 내가 다 기쁘다! → Tu as eu le poste ? Je suis super content pour toi !
- E171 마라톤을 뛰었다고? 대단하다! → Tu as couru un marathon ? Chapeau !
- E112 비 지긋지긋해! → J'en ai marre de la pluie !
- E113 버스 또 늦어, 짜증 나. → Le bus est encore en retard, ça m'énerve.
- E114 회의 세 시간? 더는 못 하겠어! → Trois heures de réunion ? Je n'en peux plus !
+ 1. E187 걔 또 잊어버렸어? 그럴 줄 알았어.
+ 2. E188 어쩌면 걔 벌써 갔을지도 몰라.
+ 3. E189 내 기억이 맞다면, 걔 리옹에 살아.
+ 4. E181 가게가 닫혔다니 무슨 말이야?
+ 5. E182 너 슬퍼 보여. 다 말해 봐.
+ 6. E183 이 코트 샀어. 어떻게 생각해?
+ 7. E169 집 구했어? 정말 좋은 소식이다!
+ 8. E170 그 자리 붙었다고? 내가 다 기쁘다!
+ 9. E171 마라톤을 뛰었다고? 대단하다!
+ 10. E112 비 지긋지긋해!
+ 11. E113 버스 또 늦어, 짜증 나.
+ 12. E114 회의 세 시간? 더는 못 하겠어!
 오늘 표현:
 1. E190 Je ne l'ai pas fait exprès. = 일부러 그런 거 아니야.
  말하기) Je ne l'ai pas fait exprès.
@@ -1319,24 +1788,37 @@ Session 12-08
  질문) Tu ne m'as pas appelé hier… — 어제 나한테 전화 안 했더라… → Je sais, je m'en veux. J'ai complètement oublié.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E187 Il a encore oublié ? Je m'en doutais.
+ 2. E188 Ça se trouve, il est déjà parti.
+ 3. E189 Si je me souviens bien, il habite à Lyon.
+ 4. E181 Comment ça, le magasin est fermé ?
+ 5. E182 Tu as l'air triste. Dis-moi tout.
+ 6. E183 J'ai acheté ce manteau. Tu en penses quoi ?
+ 7. E169 Tu as trouvé un appartement ? Quelle bonne nouvelle !
+ 8. E170 Tu as eu le poste ? Je suis super content pour toi !
+ 9. E171 Tu as couru un marathon ? Chapeau !
+ 10. E112 J'en ai marre de la pluie !
+ 11. E113 Le bus est encore en retard, ça m'énerve.
+ 12. E114 Trois heures de réunion ? Je n'en peux plus !
 
 ## S 12-09
 
 Session 12-09
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E190 컵 미안해, 일부러 그런 거 아니야. → Pardon pour ton verre, je ne l'ai pas fait exprès.
- E191 우리 기차 놓쳤어, 내 잘못이야. → On a raté le train, c'est ma faute.
- E192 네 생일을 깜빡했어, 너무 미안해. → J'ai oublié ton anniversaire, je m'en veux.
- E184 토요일 오후에 시간 돼? → Tu es libre samedi après-midi ?
- E185 화요일에 볼까? 나한테 딱 좋아. → On se voit mardi ? Ça m'arrange bien.
- E186 나 아파. 월요일로 미룰 수 있을까? → Je suis malade. On peut repousser à lundi ?
- E172 오늘 밤에 영화? 좋지! → Un film ce soir ? Pourquoi pas !
- E173 일요일에 등산? 나 콜! → Une randonnée dimanche ? Je suis partant !
- E174 차 좀 더 줄까? — 좋지! → Encore un peu de thé ? — Volontiers !
- E115 배고파? 마침 잘됐다, 나 크레프 만들었어. → Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
- E116 드디어 보고서 다 끝냈어! → Ça y est, j'ai fini mon rapport !
- E117 그 자리 붙었어? 축하할 일이네! → Tu as eu le poste ? Ça se fête !
+ 1. E190 컵 미안해, 일부러 그런 거 아니야.
+ 2. E191 우리 기차 놓쳤어, 내 잘못이야.
+ 3. E192 네 생일을 깜빡했어, 너무 미안해.
+ 4. E184 토요일 오후에 시간 돼?
+ 5. E185 화요일에 볼까? 나한테 딱 좋아.
+ 6. E186 나 아파. 월요일로 미룰 수 있을까?
+ 7. E172 오늘 밤에 영화? 좋지!
+ 8. E173 일요일에 등산? 나 콜!
+ 9. E174 차 좀 더 줄까? — 좋지!
+ 10. E115 배고파? 마침 잘됐다, 나 크레프 만들었어.
+ 11. E116 드디어 보고서 다 끝냈어!
+ 12. E117 그 자리 붙었어? 축하할 일이네!
 오늘 표현:
 1. E193 Merci, c'est gentil. = 고마워, 마음 써 줘서.
  말하기) Merci, c'est gentil.
@@ -1354,24 +1836,37 @@ Session 12-09
  질문) Merci d'être venu à ma fête ! — 내 파티에 와 줘서 고마워! → C'est moi qui te remercie, c'était super !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E190 Pardon pour ton verre, je ne l'ai pas fait exprès.
+ 2. E191 On a raté le train, c'est ma faute.
+ 3. E192 J'ai oublié ton anniversaire, je m'en veux.
+ 4. E184 Tu es libre samedi après-midi ?
+ 5. E185 On se voit mardi ? Ça m'arrange bien.
+ 6. E186 Je suis malade. On peut repousser à lundi ?
+ 7. E172 Un film ce soir ? Pourquoi pas !
+ 8. E173 Une randonnée dimanche ? Je suis partant !
+ 9. E174 Encore un peu de thé ? — Volontiers !
+ 10. E115 Tu as faim ? Ça tombe bien, j'ai fait des crêpes.
+ 11. E116 Ça y est, j'ai fini mon rapport !
+ 12. E117 Tu as eu le poste ? Ça se fête !
 
 ## S 12-10
 
 Session 12-10
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E193 기다려 줘서 정말 고마워. → Merci, c'est gentil de m'avoir attendu.
- E194 내 발음이 좋다고? 그래? → Mon accent est bon ? Tu trouves ?
- E195 고마워! — 아니야, 내가 더 고맙지. → Merci à toi ! — Non, c'est moi qui te remercie.
- E187 걔 또 잊어버렸어? 그럴 줄 알았어. → Il a encore oublié ? Je m'en doutais.
- E188 어쩌면 걔 벌써 갔을지도 몰라. → Ça se trouve, il est déjà parti.
- E189 내 기억이 맞다면, 걔 리옹에 살아. → Si je me souviens bien, il habite à Lyon.
- E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네! → Pourquoi les Français dînent si tard ? Bonne question !
- E176 누가 이길까? 말하기 어렵네. → Qui va gagner ? C'est difficile à dire.
- E177 오늘 밤에 나가자고? 잘 모르겠어. → Sortir ce soir ? Je ne sais pas trop.
- E118 너 피곤해 보인다. → On dirait que tu es fatigué.
- E119 다들 피곤한 것 같은 느낌이야. → J'ai l'impression que tout le monde est fatigué.
- E120 20유로? 비싼 것 같은데. → Vingt euros ? Ça me paraît cher.
+ 1. E193 기다려 줘서 정말 고마워.
+ 2. E194 내 발음이 좋다고? 그래?
+ 3. E195 고마워! — 아니야, 내가 더 고맙지.
+ 4. E187 걔 또 잊어버렸어? 그럴 줄 알았어.
+ 5. E188 어쩌면 걔 벌써 갔을지도 몰라.
+ 6. E189 내 기억이 맞다면, 걔 리옹에 살아.
+ 7. E175 프랑스 사람들은 왜 그렇게 늦게 저녁을 먹냐고? 좋은 질문이네!
+ 8. E176 누가 이길까? 말하기 어렵네.
+ 9. E177 오늘 밤에 나가자고? 잘 모르겠어.
+ 10. E118 너 피곤해 보인다.
+ 11. E119 다들 피곤한 것 같은 느낌이야.
+ 12. E120 20유로? 비싼 것 같은데.
 오늘 표현:
 1. E196 Je suis déjà pris(e). = 선약이 있어.
  말하기) Je suis déjà pris.
@@ -1388,24 +1883,37 @@ Session 12-10
  질문) Le concert, c'est ce soir. Tu viens ? — 콘서트 오늘 밤이야. 올래? → Je ne peux pas ce soir. Une prochaine fois, peut-être !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E193 Merci, c'est gentil de m'avoir attendu.
+ 2. E194 Mon accent est bon ? Tu trouves ?
+ 3. E195 Merci à toi ! — Non, c'est moi qui te remercie.
+ 4. E187 Il a encore oublié ? Je m'en doutais.
+ 5. E188 Ça se trouve, il est déjà parti.
+ 6. E189 Si je me souviens bien, il habite à Lyon.
+ 7. E175 Pourquoi les Français dînent si tard ? Bonne question !
+ 8. E176 Qui va gagner ? C'est difficile à dire.
+ 9. E177 Sortir ce soir ? Je ne sais pas trop.
+ 10. E118 On dirait que tu es fatigué.
+ 11. E119 J'ai l'impression que tout le monde est fatigué.
+ 12. E120 Vingt euros ? Ça me paraît cher.
 
 ## S 12-11
 
 Session 12-11
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E196 토요일? 미안, 선약이 있어. → Samedi ? Désolé, je suis déjà pris.
- E197 정말 그러고 싶은데, 일해야 해. → Ça aurait été avec plaisir, mais je travaille.
- E198 오늘 밤은 안 돼. 다음에 하자. → Pas ce soir. Une prochaine fois, peut-être.
- E190 컵 미안해, 일부러 그런 거 아니야. → Pardon pour ton verre, je ne l'ai pas fait exprès.
- E191 우리 기차 놓쳤어, 내 잘못이야. → On a raté le train, c'est ma faute.
- E192 네 생일을 깜빡했어, 너무 미안해. → J'ai oublié ton anniversaire, je m'en veux.
- E178 메시지 고마워, 마음이 따뜻해진다. → Merci pour ton message, ça me fait chaud au cœur.
- E179 걔가 좋대! 날아갈 것 같아! → Elle a dit oui ! Je suis aux anges !
- E180 잠깐 산책했더니 개운해졌어. → Une petite promenade, ça m'a fait du bien.
- E121 정오에 역에서 만날까? → On se retrouve à la gare à midi ?
- E122 토요일 정오, 괜찮아? → Samedi à midi, ça te convient ?
- E123 미안, 오늘 밤에 일이 생겼어. → Désolé, j'ai un empêchement ce soir.
+ 1. E196 토요일? 미안, 선약이 있어.
+ 2. E197 정말 그러고 싶은데, 일해야 해.
+ 3. E198 오늘 밤은 안 돼. 다음에 하자.
+ 4. E190 컵 미안해, 일부러 그런 거 아니야.
+ 5. E191 우리 기차 놓쳤어, 내 잘못이야.
+ 6. E192 네 생일을 깜빡했어, 너무 미안해.
+ 7. E178 메시지 고마워, 마음이 따뜻해진다.
+ 8. E179 걔가 좋대! 날아갈 것 같아!
+ 9. E180 잠깐 산책했더니 개운해졌어.
+ 10. E121 정오에 역에서 만날까?
+ 11. E122 토요일 정오, 괜찮아?
+ 12. E123 미안, 오늘 밤에 일이 생겼어.
 오늘 표현:
 1. E199 Quel temps de chien ! = 날씨 정말 고약하다!
  말하기) Quel temps de chien !
@@ -1424,24 +1932,37 @@ Session 12-11
  질문) Tu sors faire ton jogging ? — 조깅하러 나가? → Non, il pleut des cordes !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E196 Samedi ? Désolé, je suis déjà pris.
+ 2. E197 Ça aurait été avec plaisir, mais je travaille.
+ 3. E198 Pas ce soir. Une prochaine fois, peut-être.
+ 4. E190 Pardon pour ton verre, je ne l'ai pas fait exprès.
+ 5. E191 On a raté le train, c'est ma faute.
+ 6. E192 J'ai oublié ton anniversaire, je m'en veux.
+ 7. E178 Merci pour ton message, ça me fait chaud au cœur.
+ 8. E179 Elle a dit oui ! Je suis aux anges !
+ 9. E180 Une petite promenade, ça m'a fait du bien.
+ 10. E121 On se retrouve à la gare à midi ?
+ 11. E122 Samedi à midi, ça te convient ?
+ 12. E123 Désolé, j'ai un empêchement ce soir.
 
 ## S 12-12
 
 Session 12-12
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E199 또 비야? 날씨 정말 고약하다! → Encore de la pluie ? Quel temps de chien !
- E200 모자 써, 엄청 추워. → Mets ton bonnet, il fait un froid de canard.
- E201 우산 챙겨, 비가 억수같이 와! → Prends un parapluie, il pleut des cordes !
- E193 기다려 줘서 정말 고마워. → Merci, c'est gentil de m'avoir attendu.
- E194 내 발음이 좋다고? 그래? → Mon accent est bon ? Tu trouves ?
- E195 고마워! — 아니야, 내가 더 고맙지. → Merci à toi ! — Non, c'est moi qui te remercie.
- E181 가게가 닫혔다니 무슨 말이야? → Comment ça, le magasin est fermé ?
- E182 너 슬퍼 보여. 다 말해 봐. → Tu as l'air triste. Dis-moi tout.
- E183 이 코트 샀어. 어떻게 생각해? → J'ai acheté ce manteau. Tu en penses quoi ?
- E124 걔가 전화를 안 받아, 걱정돼. → Il ne répond pas au téléphone, ça m'inquiète.
- E125 잘 도착했어? 안심된다. → Tu es bien arrivé ? Ça me rassure.
- E126 내일 발표하는데 떨려. → Demain, je fais un exposé, j'ai le trac.
+ 1. E199 또 비야? 날씨 정말 고약하다!
+ 2. E200 모자 써, 엄청 추워.
+ 3. E201 우산 챙겨, 비가 억수같이 와!
+ 4. E193 기다려 줘서 정말 고마워.
+ 5. E194 내 발음이 좋다고? 그래?
+ 6. E195 고마워! — 아니야, 내가 더 고맙지.
+ 7. E181 가게가 닫혔다니 무슨 말이야?
+ 8. E182 너 슬퍼 보여. 다 말해 봐.
+ 9. E183 이 코트 샀어. 어떻게 생각해?
+ 10. E124 걔가 전화를 안 받아, 걱정돼.
+ 11. E125 잘 도착했어? 안심된다.
+ 12. E126 내일 발표하는데 떨려.
 오늘 표현:
 1. E202 Je n'y suis jamais allé(e). = 거기 가 본 적 없어.
  말하기) Je n'y suis jamais allé.
@@ -1460,24 +1981,37 @@ Session 12-12
  질문) Je cherche un bon restaurant coréen à Paris. — 파리에서 괜찮은 한식당 찾고 있어. → Il y en a un près d'Opéra. Je te le recommande !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E199 Encore de la pluie ? Quel temps de chien !
+ 2. E200 Mets ton bonnet, il fait un froid de canard.
+ 3. E201 Prends un parapluie, il pleut des cordes !
+ 4. E193 Merci, c'est gentil de m'avoir attendu.
+ 5. E194 Mon accent est bon ? Tu trouves ?
+ 6. E195 Merci à toi ! — Non, c'est moi qui te remercie.
+ 7. E181 Comment ça, le magasin est fermé ?
+ 8. E182 Tu as l'air triste. Dis-moi tout.
+ 9. E183 J'ai acheté ce manteau. Tu en penses quoi ?
+ 10. E124 Il ne répond pas au téléphone, ça m'inquiète.
+ 11. E125 Tu es bien arrivé ? Ça me rassure.
+ 12. E126 Demain, je fais un exposé, j'ai le trac.
 
 ## S 12-13
 
 Session 12-13
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E202 일본? 가 본 적 없어. → Le Japon ? Je n'y suis jamais allé.
- E203 그 영화? 좀 실망했어. → Le film ? J'ai été un peu déçu.
- E204 이 책 최고야, 추천해. → Ce livre est génial, je te le recommande.
- E196 토요일? 미안, 선약이 있어. → Samedi ? Désolé, je suis déjà pris.
- E197 정말 그러고 싶은데, 일해야 해. → Ça aurait été avec plaisir, mais je travaille.
- E198 오늘 밤은 안 돼. 다음에 하자. → Pas ce soir. Une prochaine fois, peut-être.
- E184 토요일 오후에 시간 돼? → Tu es libre samedi après-midi ?
- E185 화요일에 볼까? 나한테 딱 좋아. → On se voit mardi ? Ça m'arrange bien.
- E186 나 아파. 월요일로 미룰 수 있을까? → Je suis malade. On peut repousser à lundi ?
- E127 실망했어? 그럴 만해. → Tu es déçu ? Ça se comprend.
- E128 혼자 이사했어? 쉽지 않았겠다. → Tu as déménagé seul ? Ça n'a pas dû être facile.
- E129 안 와? 아쉽다! → Tu ne viens pas ? C'est dommage !
+ 1. E202 일본? 가 본 적 없어.
+ 2. E203 그 영화? 좀 실망했어.
+ 3. E204 이 책 최고야, 추천해.
+ 4. E196 토요일? 미안, 선약이 있어.
+ 5. E197 정말 그러고 싶은데, 일해야 해.
+ 6. E198 오늘 밤은 안 돼. 다음에 하자.
+ 7. E184 토요일 오후에 시간 돼?
+ 8. E185 화요일에 볼까? 나한테 딱 좋아.
+ 9. E186 나 아파. 월요일로 미룰 수 있을까?
+ 10. E127 실망했어? 그럴 만해.
+ 11. E128 혼자 이사했어? 쉽지 않았겠다.
+ 12. E129 안 와? 아쉽다!
 오늘 표현:
 1. E205 J'ai un peu le cafard. = 좀 울적해.
  말하기) J'ai un peu le cafard.
@@ -1495,24 +2029,37 @@ Session 12-13
  질문) Je ne me sens pas bien du tout… — 나 몸이 너무 안 좋아… → Qu'est-ce qui t'arrive ? Tu es malade ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E202 Le Japon ? Je n'y suis jamais allé.
+ 2. E203 Le film ? J'ai été un peu déçu.
+ 3. E204 Ce livre est génial, je te le recommande.
+ 4. E196 Samedi ? Désolé, je suis déjà pris.
+ 5. E197 Ça aurait été avec plaisir, mais je travaille.
+ 6. E198 Pas ce soir. Une prochaine fois, peut-être.
+ 7. E184 Tu es libre samedi après-midi ?
+ 8. E185 On se voit mardi ? Ça m'arrange bien.
+ 9. E186 Je suis malade. On peut repousser à lundi ?
+ 10. E127 Tu es déçu ? Ça se comprend.
+ 11. E128 Tu as déménagé seul ? Ça n'a pas dû être facile.
+ 12. E129 Tu ne viens pas ? C'est dommage !
 
 ## S 12-14
 
 Session 12-14
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E205 날이 흐려서 좀 울적해. → Il fait gris, j'ai un peu le cafard.
- E206 여기 아는 사람이 없어서 좀 어색해. → Je ne connais personne ici, je suis mal à l'aise.
- E207 너 울어? 무슨 일이야? → Tu pleures ? Qu'est-ce qui t'arrive ?
- E199 또 비야? 날씨 정말 고약하다! → Encore de la pluie ? Quel temps de chien !
- E200 모자 써, 엄청 추워. → Mets ton bonnet, il fait un froid de canard.
- E201 우산 챙겨, 비가 억수같이 와! → Prends un parapluie, il pleut des cordes !
- E187 걔 또 잊어버렸어? 그럴 줄 알았어. → Il a encore oublié ? Je m'en doutais.
- E188 어쩌면 걔 벌써 갔을지도 몰라. → Ça se trouve, il est déjà parti.
- E189 내 기억이 맞다면, 걔 리옹에 살아. → Si je me souviens bien, il habite à Lyon.
- E130 네 말에 일리는 있는데, 복잡한 문제야. → Il y a du vrai dans ce que tu dis, mais c'est compliqué.
- E131 그게 웃기다고? 그것도 하나의 관점이지. → Tu trouves ça drôle ? C'est une façon de voir les choses.
- E132 비싸. 근데 또 아주 맛있어. → C'est cher. En même temps, c'est très bon.
+ 1. E205 날이 흐려서 좀 울적해.
+ 2. E206 여기 아는 사람이 없어서 좀 어색해.
+ 3. E207 너 울어? 무슨 일이야?
+ 4. E199 또 비야? 날씨 정말 고약하다!
+ 5. E200 모자 써, 엄청 추워.
+ 6. E201 우산 챙겨, 비가 억수같이 와!
+ 7. E187 걔 또 잊어버렸어? 그럴 줄 알았어.
+ 8. E188 어쩌면 걔 벌써 갔을지도 몰라.
+ 9. E189 내 기억이 맞다면, 걔 리옹에 살아.
+ 10. E130 네 말에 일리는 있는데, 복잡한 문제야.
+ 11. E131 그게 웃기다고? 그것도 하나의 관점이지.
+ 12. E132 비싸. 근데 또 아주 맛있어.
 오늘 표현:
 1. E208 Forcément ! = 당연하지, 그럴 수밖에!
  말하기) Forcément !
@@ -1530,24 +2077,37 @@ Session 12-14
  질문) J'ai bu cinq cafés aujourd'hui. — 오늘 커피 다섯 잔 마셨어. → Cinq cafés ? Tant que ça ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E205 Il fait gris, j'ai un peu le cafard.
+ 2. E206 Je ne connais personne ici, je suis mal à l'aise.
+ 3. E207 Tu pleures ? Qu'est-ce qui t'arrive ?
+ 4. E199 Encore de la pluie ? Quel temps de chien !
+ 5. E200 Mets ton bonnet, il fait un froid de canard.
+ 6. E201 Prends un parapluie, il pleut des cordes !
+ 7. E187 Il a encore oublié ? Je m'en doutais.
+ 8. E188 Ça se trouve, il est déjà parti.
+ 9. E189 Si je me souviens bien, il habite à Lyon.
+ 10. E130 Il y a du vrai dans ce que tu dis, mais c'est compliqué.
+ 11. E131 Tu trouves ça drôle ? C'est une façon de voir les choses.
+ 12. E132 C'est cher. En même temps, c'est très bon.
 
 ## S 12-15
 
 Session 12-15
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E208 잠을 못 잤어? 그러니 피곤할 수밖에. → Tu n'as pas dormi ? Forcément, tu es fatigué.
- E209 그 이름, 어디서 들어 본 것 같아. → Ce nom, ça me dit quelque chose.
- E210 책을 열 권이나 샀어? 그렇게나 많이? → Tu as acheté dix livres ? Tant que ça ?
- E202 일본? 가 본 적 없어. → Le Japon ? Je n'y suis jamais allé.
- E203 그 영화? 좀 실망했어. → Le film ? J'ai été un peu déçu.
- E204 이 책 최고야, 추천해. → Ce livre est génial, je te le recommande.
- E190 컵 미안해, 일부러 그런 거 아니야. → Pardon pour ton verre, je ne l'ai pas fait exprès.
- E191 우리 기차 놓쳤어, 내 잘못이야. → On a raté le train, c'est ma faute.
- E192 네 생일을 깜빡했어, 너무 미안해. → J'ai oublié ton anniversaire, je m'en veux.
- E133 책은 아무 때나 돌려줘, 서두를 거 없어. → Rends-moi le livre quand tu veux, rien ne presse.
- E134 단어 찾는 중이야? 천천히 해. → Tu cherches tes mots ? Prends ton temps.
- E135 안 와도 돼, 알지? → Tu n'es pas obligé de venir, tu sais.
+ 1. E208 잠을 못 잤어? 그러니 피곤할 수밖에.
+ 2. E209 그 이름, 어디서 들어 본 것 같아.
+ 3. E210 책을 열 권이나 샀어? 그렇게나 많이?
+ 4. E202 일본? 가 본 적 없어.
+ 5. E203 그 영화? 좀 실망했어.
+ 6. E204 이 책 최고야, 추천해.
+ 7. E190 컵 미안해, 일부러 그런 거 아니야.
+ 8. E191 우리 기차 놓쳤어, 내 잘못이야.
+ 9. E192 네 생일을 깜빡했어, 너무 미안해.
+ 10. E133 책은 아무 때나 돌려줘, 서두를 거 없어.
+ 11. E134 단어 찾는 중이야? 천천히 해.
+ 12. E135 안 와도 돼, 알지?
 오늘 표현:
 1. E211 Qu'est-ce que tu me conseilles ? = 뭘 추천해? 어떻게 하면 좋을까?
  말하기) Qu'est-ce que tu me conseilles ?
@@ -1566,24 +2126,37 @@ Session 12-15
  질문) Allô ? Oui, c'est Julie. — 여보세요? 응, 쥘리야. → Excuse-moi de te déranger, tu as deux minutes ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E208 Tu n'as pas dormi ? Forcément, tu es fatigué.
+ 2. E209 Ce nom, ça me dit quelque chose.
+ 3. E210 Tu as acheté dix livres ? Tant que ça ?
+ 4. E202 Le Japon ? Je n'y suis jamais allé.
+ 5. E203 Le film ? J'ai été un peu déçu.
+ 6. E204 Ce livre est génial, je te le recommande.
+ 7. E190 Pardon pour ton verre, je ne l'ai pas fait exprès.
+ 8. E191 On a raté le train, c'est ma faute.
+ 9. E192 J'ai oublié ton anniversaire, je m'en veux.
+ 10. E133 Rends-moi le livre quand tu veux, rien ne presse.
+ 11. E134 Tu cherches tes mots ? Prends ton temps.
+ 12. E135 Tu n'es pas obligé de venir, tu sais.
 
 ## S 12-16
 
 Session 12-16
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E211 디저트는 뭘 추천해? → Pour le dessert, qu'est-ce que tu me conseilles ?
- E212 이 가구? 어떻게 해야 할지 모르겠어. → Ce meuble ? Je ne sais pas comment m'y prendre.
- E213 방해해서 미안한데, 잠깐 시간 돼? → Excuse-moi de te déranger, tu as une minute ?
- E205 날이 흐려서 좀 울적해. → Il fait gris, j'ai un peu le cafard.
- E206 여기 아는 사람이 없어서 좀 어색해. → Je ne connais personne ici, je suis mal à l'aise.
- E207 너 울어? 무슨 일이야? → Tu pleures ? Qu'est-ce qui t'arrive ?
- E193 기다려 줘서 정말 고마워. → Merci, c'est gentil de m'avoir attendu.
- E194 내 발음이 좋다고? 그래? → Mon accent est bon ? Tu trouves ?
- E195 고마워! — 아니야, 내가 더 고맙지. → Merci à toi ! — Non, c'est moi qui te remercie.
- E136 날씨 좋아서 기분 좋아. → Il fait beau, je suis de bonne humeur.
- E137 맛있는 커피 한 잔이면 기운이 나. → Un bon café, ça me remonte le moral.
- E138 이 햇살 보니 바다 가고 싶어지네. → Ce soleil, ça me donne envie de partir à la plage.
+ 1. E211 디저트는 뭘 추천해?
+ 2. E212 이 가구? 어떻게 해야 할지 모르겠어.
+ 3. E213 방해해서 미안한데, 잠깐 시간 돼?
+ 4. E205 날이 흐려서 좀 울적해.
+ 5. E206 여기 아는 사람이 없어서 좀 어색해.
+ 6. E207 너 울어? 무슨 일이야?
+ 7. E193 기다려 줘서 정말 고마워.
+ 8. E194 내 발음이 좋다고? 그래?
+ 9. E195 고마워! — 아니야, 내가 더 고맙지.
+ 10. E136 날씨 좋아서 기분 좋아.
+ 11. E137 맛있는 커피 한 잔이면 기운이 나.
+ 12. E138 이 햇살 보니 바다 가고 싶어지네.
 오늘 표현:
 1. E214 J'hésite entre … et … = …랑 … 사이에서 고민 중이야.
  말하기) J'hésite entre… et…
@@ -1600,24 +2173,37 @@ Session 12-16
  질문) Tu achètes un billet de loto ? — 복권 사? → Oui, on ne sait jamais !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E211 Pour le dessert, qu'est-ce que tu me conseilles ?
+ 2. E212 Ce meuble ? Je ne sais pas comment m'y prendre.
+ 3. E213 Excuse-moi de te déranger, tu as une minute ?
+ 4. E205 Il fait gris, j'ai un peu le cafard.
+ 5. E206 Je ne connais personne ici, je suis mal à l'aise.
+ 6. E207 Tu pleures ? Qu'est-ce qui t'arrive ?
+ 7. E193 Merci, c'est gentil de m'avoir attendu.
+ 8. E194 Mon accent est bon ? Tu trouves ?
+ 9. E195 Merci à toi ! — Non, c'est moi qui te remercie.
+ 10. E136 Il fait beau, je suis de bonne humeur.
+ 11. E137 Un bon café, ça me remonte le moral.
+ 12. E138 Ce soleil, ça me donne envie de partir à la plage.
 
 ## S 12-17
 
 Session 12-17
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E214 생선이랑 고기 사이에서 고민 중이야. → J'hésite entre le poisson et la viande.
- E215 네 아이디어 흥미롭다, 생각해 볼게. → Ton idée est intéressante, je vais y réfléchir.
- E216 우산 챙겨, 혹시 모르잖아. → Prends un parapluie, on ne sait jamais.
- E208 잠을 못 잤어? 그러니 피곤할 수밖에. → Tu n'as pas dormi ? Forcément, tu es fatigué.
- E209 그 이름, 어디서 들어 본 것 같아. → Ce nom, ça me dit quelque chose.
- E210 책을 열 권이나 샀어? 그렇게나 많이? → Tu as acheté dix livres ? Tant que ça ?
- E196 토요일? 미안, 선약이 있어. → Samedi ? Désolé, je suis déjà pris.
- E197 정말 그러고 싶은데, 일해야 해. → Ça aurait été avec plaisir, mais je travaille.
- E198 오늘 밤은 안 돼. 다음에 하자. → Pas ce soir. Une prochaine fois, peut-être.
- E139 어제 폴 만났어? 얘기해 봐! → Tu as vu Paul hier ? Raconte !
- E140 너 달리기 싫어해? 나도! → Tu n'aimes pas courir ? Moi non plus !
- E141 내가 방해돼? 전혀 아니야! → Je te dérange ? Mais pas du tout !
+ 1. E214 생선이랑 고기 사이에서 고민 중이야.
+ 2. E215 네 아이디어 흥미롭다, 생각해 볼게.
+ 3. E216 우산 챙겨, 혹시 모르잖아.
+ 4. E208 잠을 못 잤어? 그러니 피곤할 수밖에.
+ 5. E209 그 이름, 어디서 들어 본 것 같아.
+ 6. E210 책을 열 권이나 샀어? 그렇게나 많이?
+ 7. E196 토요일? 미안, 선약이 있어.
+ 8. E197 정말 그러고 싶은데, 일해야 해.
+ 9. E198 오늘 밤은 안 돼. 다음에 하자.
+ 10. E139 어제 폴 만났어? 얘기해 봐!
+ 11. E140 너 달리기 싫어해? 나도!
+ 12. E141 내가 방해돼? 전혀 아니야!
 오늘 표현:
 1. E217 Bon courage ! = 힘내!
  말하기) Bon courage !
@@ -1636,24 +2222,37 @@ Session 12-17
  질문) J'ai cassé mon téléphone le jour de mon anniversaire. — 내 생일날 휴대폰을 깨뜨렸어. → Ce n'est vraiment pas de chance !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E214 J'hésite entre le poisson et la viande.
+ 2. E215 Ton idée est intéressante, je vais y réfléchir.
+ 3. E216 Prends un parapluie, on ne sait jamais.
+ 4. E208 Tu n'as pas dormi ? Forcément, tu es fatigué.
+ 5. E209 Ce nom, ça me dit quelque chose.
+ 6. E210 Tu as acheté dix livres ? Tant que ça ?
+ 7. E196 Samedi ? Désolé, je suis déjà pris.
+ 8. E197 Ça aurait été avec plaisir, mais je travaille.
+ 9. E198 Pas ce soir. Une prochaine fois, peut-être.
+ 10. E139 Tu as vu Paul hier ? Raconte !
+ 11. E140 Tu n'aimes pas courir ? Moi non plus !
+ 12. E141 Je te dérange ? Mais pas du tout !
 
 ## S 12-18
 
 Session 12-18
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E217 내일 시험이야? 힘내! → Tu as un examen demain ? Bon courage !
- E218 힘든 때구나. 마음으로 함께할게. → C'est un moment difficile. Je suis de tout cœur avec toi.
- E219 비행기가 취소됐어? 정말 운이 없었네. → Ton vol est annulé ? Ce n'est vraiment pas de chance.
- E211 디저트는 뭘 추천해? → Pour le dessert, qu'est-ce que tu me conseilles ?
- E212 이 가구? 어떻게 해야 할지 모르겠어. → Ce meuble ? Je ne sais pas comment m'y prendre.
- E213 방해해서 미안한데, 잠깐 시간 돼? → Excuse-moi de te déranger, tu as une minute ?
- E199 또 비야? 날씨 정말 고약하다! → Encore de la pluie ? Quel temps de chien !
- E200 모자 써, 엄청 추워. → Mets ton bonnet, il fait un froid de canard.
- E201 우산 챙겨, 비가 억수같이 와! → Prends un parapluie, il pleut des cordes !
- E142 이 동네 좋아. 문제는 시끄럽다는 거야. → J'aime ce quartier. Le problème, c'est que c'est bruyant.
- E143 거슬리는 건 아무도 고맙다고 안 한다는 거야. → Ce qui me dérange, c'est que personne ne dit merci.
- E144 솔직히 네 메시지 안 읽었어. → Je t'avoue que je n'ai pas lu ton message.
+ 1. E217 내일 시험이야? 힘내!
+ 2. E218 힘든 때구나. 마음으로 함께할게.
+ 3. E219 비행기가 취소됐어? 정말 운이 없었네.
+ 4. E211 디저트는 뭘 추천해?
+ 5. E212 이 가구? 어떻게 해야 할지 모르겠어.
+ 6. E213 방해해서 미안한데, 잠깐 시간 돼?
+ 7. E199 또 비야? 날씨 정말 고약하다!
+ 8. E200 모자 써, 엄청 추워.
+ 9. E201 우산 챙겨, 비가 억수같이 와!
+ 10. E142 이 동네 좋아. 문제는 시끄럽다는 거야.
+ 11. E143 거슬리는 건 아무도 고맙다고 안 한다는 거야.
+ 12. E144 솔직히 네 메시지 안 읽었어.
 오늘 표현:
 1. E220 Tu es au courant ? = 너 그 얘기 들었어?
  말하기) Tu es au courant ?
@@ -1672,24 +2271,37 @@ Session 12-18
  질문) Je ne sais pas si je peux venir samedi. — 토요일에 갈 수 있을지 모르겠어. → D'accord. En tout cas, tu es le bienvenu.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E217 Tu as un examen demain ? Bon courage !
+ 2. E218 C'est un moment difficile. Je suis de tout cœur avec toi.
+ 3. E219 Ton vol est annulé ? Ce n'est vraiment pas de chance.
+ 4. E211 Pour le dessert, qu'est-ce que tu me conseilles ?
+ 5. E212 Ce meuble ? Je ne sais pas comment m'y prendre.
+ 6. E213 Excuse-moi de te déranger, tu as une minute ?
+ 7. E199 Encore de la pluie ? Quel temps de chien !
+ 8. E200 Mets ton bonnet, il fait un froid de canard.
+ 9. E201 Prends un parapluie, il pleut des cordes !
+ 10. E142 J'aime ce quartier. Le problème, c'est que c'est bruyant.
+ 11. E143 Ce qui me dérange, c'est que personne ne dit merci.
+ 12. E144 Je t'avoue que je n'ai pas lu ton message.
 
 ## S 12-19
 
 Session 12-19
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E220 너 그 얘기 들었어? 레아 결혼한대! → Tu es au courant ? Léa va se marier !
- E221 아무도 없어? 어째서 그런 거야? → Il n'y a personne ? Comment ça se fait ?
- E222 잘 모르겠어. 어쨌든, 고마워! → Je ne sais pas. En tout cas, merci !
- E214 생선이랑 고기 사이에서 고민 중이야. → J'hésite entre le poisson et la viande.
- E215 네 아이디어 흥미롭다, 생각해 볼게. → Ton idée est intéressante, je vais y réfléchir.
- E216 우산 챙겨, 혹시 모르잖아. → Prends un parapluie, on ne sait jamais.
- E202 일본? 가 본 적 없어. → Le Japon ? Je n'y suis jamais allé.
- E203 그 영화? 좀 실망했어. → Le film ? J'ai été un peu déçu.
- E204 이 책 최고야, 추천해. → Ce livre est génial, je te le recommande.
- E145 아직 답을 못 받았어, 알려 줄게. → Je n'ai pas encore la réponse, je te tiens au courant.
- E146 약속한 대로 8시에 기다릴게. → Comme convenu, je t'attends à huit heures.
- E147 지하철이야, 다시 전화할게. → Je suis dans le métro, je te rappelle.
+ 1. E220 너 그 얘기 들었어? 레아 결혼한대!
+ 2. E221 아무도 없어? 어째서 그런 거야?
+ 3. E222 잘 모르겠어. 어쨌든, 고마워!
+ 4. E214 생선이랑 고기 사이에서 고민 중이야.
+ 5. E215 네 아이디어 흥미롭다, 생각해 볼게.
+ 6. E216 우산 챙겨, 혹시 모르잖아.
+ 7. E202 일본? 가 본 적 없어.
+ 8. E203 그 영화? 좀 실망했어.
+ 9. E204 이 책 최고야, 추천해.
+ 10. E145 아직 답을 못 받았어, 알려 줄게.
+ 11. E146 약속한 대로 8시에 기다릴게.
+ 12. E147 지하철이야, 다시 전화할게.
 오늘 표현:
 1. E223 On se fait un … ? = 같이 … 할래?(가볍게)
  말하기) On se fait un… ?
@@ -1706,24 +2318,37 @@ Session 12-19
  질문) Tu es prêt ? On y va ? — 준비됐어? 갈까? → Presque ! J'en ai pour deux minutes.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E220 Tu es au courant ? Léa va se marier !
+ 2. E221 Il n'y a personne ? Comment ça se fait ?
+ 3. E222 Je ne sais pas. En tout cas, merci !
+ 4. E214 J'hésite entre le poisson et la viande.
+ 5. E215 Ton idée est intéressante, je vais y réfléchir.
+ 6. E216 Prends un parapluie, on ne sait jamais.
+ 7. E202 Le Japon ? Je n'y suis jamais allé.
+ 8. E203 Le film ? J'ai été un peu déçu.
+ 9. E204 Ce livre est génial, je te le recommande.
+ 10. E145 Je n'ai pas encore la réponse, je te tiens au courant.
+ 11. E146 Comme convenu, je t'attends à huit heures.
+ 12. E147 Je suis dans le métro, je te rappelle.
 
 ## S 12-20
 
 Session 12-20
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E223 춥다. 같이 핫초코 마실래? → Il fait froid. On se fait un chocolat chaud ?
- E224 8시에 데리러 갈게. → Je passe te prendre à huit heures.
- E225 기다려 줘, 5분이면 돼. → Attends-moi, j'en ai pour cinq minutes.
- E217 내일 시험이야? 힘내! → Tu as un examen demain ? Bon courage !
- E218 힘든 때구나. 마음으로 함께할게. → C'est un moment difficile. Je suis de tout cœur avec toi.
- E219 비행기가 취소됐어? 정말 운이 없었네. → Ton vol est annulé ? Ce n'est vraiment pas de chance.
- E205 날이 흐려서 좀 울적해. → Il fait gris, j'ai un peu le cafard.
- E206 여기 아는 사람이 없어서 좀 어색해. → Je ne connais personne ici, je suis mal à l'aise.
- E207 너 울어? 무슨 일이야? → Tu pleures ? Qu'est-ce qui t'arrive ?
- E148 아이스크림 먹고 싶어. → J'ai envie de manger une glace.
- E149 4시네, 출출해. → Il est seize heures, j'ai un petit creux.
- E150 저녁 고마워, 정말 맛있게 먹었어! → Merci pour le dîner, je me suis régalé !
+ 1. E223 춥다. 같이 핫초코 마실래?
+ 2. E224 8시에 데리러 갈게.
+ 3. E225 기다려 줘, 5분이면 돼.
+ 4. E217 내일 시험이야? 힘내!
+ 5. E218 힘든 때구나. 마음으로 함께할게.
+ 6. E219 비행기가 취소됐어? 정말 운이 없었네.
+ 7. E205 날이 흐려서 좀 울적해.
+ 8. E206 여기 아는 사람이 없어서 좀 어색해.
+ 9. E207 너 울어? 무슨 일이야?
+ 10. E148 아이스크림 먹고 싶어.
+ 11. E149 4시네, 출출해.
+ 12. E150 저녁 고마워, 정말 맛있게 먹었어!
 오늘 표현:
 1. E226 Ça saute aux yeux. = 딱 보면 알아, 너무 뻔해.
  말하기) Ça saute aux yeux.
@@ -1742,24 +2367,37 @@ Session 12-20
  질문) Je veux parler français couramment en six mois. — 6개월 안에 프랑스어를 유창하게 하고 싶어. → En six mois ? Ce n'est pas gagné !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E223 Il fait froid. On se fait un chocolat chaud ?
+ 2. E224 Je passe te prendre à huit heures.
+ 3. E225 Attends-moi, j'en ai pour cinq minutes.
+ 4. E217 Tu as un examen demain ? Bon courage !
+ 5. E218 C'est un moment difficile. Je suis de tout cœur avec toi.
+ 6. E219 Ton vol est annulé ? Ce n'est vraiment pas de chance.
+ 7. E205 Il fait gris, j'ai un peu le cafard.
+ 8. E206 Je ne connais personne ici, je suis mal à l'aise.
+ 9. E207 Tu pleures ? Qu'est-ce qui t'arrive ?
+ 10. E148 J'ai envie de manger une glace.
+ 11. E149 Il est seize heures, j'ai un petit creux.
+ 12. E150 Merci pour le dîner, je me suis régalé !
 
 ## S 12-21
 
 Session 12-21
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E226 걔 사랑에 빠졌어, 딱 보면 알아! → Il est amoureux, ça saute aux yeux !
- E227 이 가격? 뭔가 이상해. → Ce prix ? Il y a quelque chose qui cloche.
- E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데. → Finir tout ça ce soir ? Ce n'est pas gagné.
- E220 너 그 얘기 들었어? 레아 결혼한대! → Tu es au courant ? Léa va se marier !
- E221 아무도 없어? 어째서 그런 거야? → Il n'y a personne ? Comment ça se fait ?
- E222 잘 모르겠어. 어쨌든, 고마워! → Je ne sais pas. En tout cas, merci !
- E208 잠을 못 잤어? 그러니 피곤할 수밖에. → Tu n'as pas dormi ? Forcément, tu es fatigué.
- E209 그 이름, 어디서 들어 본 것 같아. → Ce nom, ça me dit quelque chose.
- E210 책을 열 권이나 샀어? 그렇게나 많이? → Tu as acheté dix livres ? Tant que ça ?
- E151 말도 안 돼, 또 버스 놓쳤어! → C'est pas vrai, j'ai encore raté le bus !
- E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어! → Non mais je rêve, il a pris ma place !
- E153 아차, 열쇠 깜빡했다! → Mince, j'ai oublié mes clés !
+ 1. E226 걔 사랑에 빠졌어, 딱 보면 알아!
+ 2. E227 이 가격? 뭔가 이상해.
+ 3. E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데.
+ 4. E220 너 그 얘기 들었어? 레아 결혼한대!
+ 5. E221 아무도 없어? 어째서 그런 거야?
+ 6. E222 잘 모르겠어. 어쨌든, 고마워!
+ 7. E208 잠을 못 잤어? 그러니 피곤할 수밖에.
+ 8. E209 그 이름, 어디서 들어 본 것 같아.
+ 9. E210 책을 열 권이나 샀어? 그렇게나 많이?
+ 10. E151 말도 안 돼, 또 버스 놓쳤어!
+ 11. E152 아니 이게 말이 돼, 그 사람이 내 자리를 차지했어!
+ 12. E153 아차, 열쇠 깜빡했다!
 오늘 표현:
 1. E229 Je n'y peux rien. = 나도 어쩔 수 없어.
  말하기) Je n'y peux rien.
@@ -1777,24 +2415,37 @@ Session 12-21
  질문) Ah, te voilà enfin ! — 아, 드디어 왔네! → Désolé pour le retard, j'ai raté mon bus.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E226 Il est amoureux, ça saute aux yeux !
+ 2. E227 Ce prix ? Il y a quelque chose qui cloche.
+ 3. E228 Finir tout ça ce soir ? Ce n'est pas gagné.
+ 4. E220 Tu es au courant ? Léa va se marier !
+ 5. E221 Il n'y a personne ? Comment ça se fait ?
+ 6. E222 Je ne sais pas. En tout cas, merci !
+ 7. E208 Tu n'as pas dormi ? Forcément, tu es fatigué.
+ 8. E209 Ce nom, ça me dit quelque chose.
+ 9. E210 Tu as acheté dix livres ? Tant que ça ?
+ 10. E151 C'est pas vrai, j'ai encore raté le bus !
+ 11. E152 Non mais je rêve, il a pris ma place !
+ 12. E153 Mince, j'ai oublié mes clés !
 
 ## S 12-22
 
 Session 12-22
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E229 기차가 늦는 걸, 나도 어쩔 수 없어. → Le train est en retard, je n'y peux rien.
- E230 죄송해요, 번호를 잘못 눌렀어요. → Pardon, je me suis trompé de numéro.
- E231 늦어서 미안해, 차가 막혔어. → Désolé pour le retard, il y avait des bouchons.
- E223 춥다. 같이 핫초코 마실래? → Il fait froid. On se fait un chocolat chaud ?
- E224 8시에 데리러 갈게. → Je passe te prendre à huit heures.
- E225 기다려 줘, 5분이면 돼. → Attends-moi, j'en ai pour cinq minutes.
- E211 디저트는 뭘 추천해? → Pour le dessert, qu'est-ce que tu me conseilles ?
- E212 이 가구? 어떻게 해야 할지 모르겠어. → Ce meuble ? Je ne sais pas comment m'y prendre.
- E213 방해해서 미안한데, 잠깐 시간 돼? → Excuse-moi de te déranger, tu as une minute ?
- E154 따져 보니 여기 있는 게 낫겠어. → Tout compte fait, je préfère rester ici.
- E155 졌지만 적어도 해 봤잖아. → On a perdu, mais au moins, on a essayé.
- E156 안 되면 집에서 피자 먹자. → Au pire, on mange une pizza à la maison.
+ 1. E229 기차가 늦는 걸, 나도 어쩔 수 없어.
+ 2. E230 죄송해요, 번호를 잘못 눌렀어요.
+ 3. E231 늦어서 미안해, 차가 막혔어.
+ 4. E223 춥다. 같이 핫초코 마실래?
+ 5. E224 8시에 데리러 갈게.
+ 6. E225 기다려 줘, 5분이면 돼.
+ 7. E211 디저트는 뭘 추천해?
+ 8. E212 이 가구? 어떻게 해야 할지 모르겠어.
+ 9. E213 방해해서 미안한데, 잠깐 시간 돼?
+ 10. E154 따져 보니 여기 있는 게 낫겠어.
+ 11. E155 졌지만 적어도 해 봤잖아.
+ 12. E156 안 되면 집에서 피자 먹자.
 오늘 표현:
 1. E232 J'ai un petit quelque chose pour toi. = 너 주려고 작은 거 하나 준비했어.
  말하기) J'ai un petit quelque chose pour toi.
@@ -1813,24 +2464,37 @@ Session 12-22
  질문) Regarde mon nouveau manteau. Il est bien ? — 내 새 코트 봐. 괜찮아? → Oui, ça te va très bien !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E229 Le train est en retard, je n'y peux rien.
+ 2. E230 Pardon, je me suis trompé de numéro.
+ 3. E231 Désolé pour le retard, il y avait des bouchons.
+ 4. E223 Il fait froid. On se fait un chocolat chaud ?
+ 5. E224 Je passe te prendre à huit heures.
+ 6. E225 Attends-moi, j'en ai pour cinq minutes.
+ 7. E211 Pour le dessert, qu'est-ce que tu me conseilles ?
+ 8. E212 Ce meuble ? Je ne sais pas comment m'y prendre.
+ 9. E213 Excuse-moi de te déranger, tu as une minute ?
+ 10. E154 Tout compte fait, je préfère rester ici.
+ 11. E155 On a perdu, mais au moins, on a essayé.
+ 12. E156 Au pire, on mange une pizza à la maison.
 
 ## S 12-23
 
 Session 12-23
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E232 생일 축하해! 너 주려고 작은 거 하나 준비했어. → Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
- E233 꽃이야? 아, 뭘 이런 걸 다! → Des fleurs ? Oh, tu n'aurais pas dû !
- E234 그 빨간 스웨터, 너한테 잘 어울린다. → Ce pull rouge, ça te va très bien.
- E226 걔 사랑에 빠졌어, 딱 보면 알아! → Il est amoureux, ça saute aux yeux !
- E227 이 가격? 뭔가 이상해. → Ce prix ? Il y a quelque chose qui cloche.
- E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데. → Finir tout ça ce soir ? Ce n'est pas gagné.
- E214 생선이랑 고기 사이에서 고민 중이야. → J'hésite entre le poisson et la viande.
- E215 네 아이디어 흥미롭다, 생각해 볼게. → Ton idée est intéressante, je vais y réfléchir.
- E216 우산 챙겨, 혹시 모르잖아. → Prends un parapluie, on ne sait jamais.
- E157 걱정 마, 내일 다 잘될 거야. → Ne t'inquiète pas, tout va bien se passer demain.
- E158 휴가 가? 잘 즐기고 와! → Tu pars en vacances ? Profites-en bien !
- E159 피곤해 보여. 몸 잘 챙겨. → Tu as l'air fatigué. Prends soin de toi.
+ 1. E232 생일 축하해! 너 주려고 작은 거 하나 준비했어.
+ 2. E233 꽃이야? 아, 뭘 이런 걸 다!
+ 3. E234 그 빨간 스웨터, 너한테 잘 어울린다.
+ 4. E226 걔 사랑에 빠졌어, 딱 보면 알아!
+ 5. E227 이 가격? 뭔가 이상해.
+ 6. E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데.
+ 7. E214 생선이랑 고기 사이에서 고민 중이야.
+ 8. E215 네 아이디어 흥미롭다, 생각해 볼게.
+ 9. E216 우산 챙겨, 혹시 모르잖아.
+ 10. E157 걱정 마, 내일 다 잘될 거야.
+ 11. E158 휴가 가? 잘 즐기고 와!
+ 12. E159 피곤해 보여. 몸 잘 챙겨.
 오늘 표현:
 1. E235 J'ai eu un coup de cœur pour … = …에 반했어, …가 확 마음에 들었어.
  말하기) J'ai eu un coup de cœur pour…
@@ -1847,24 +2511,37 @@ Session 12-23
  질문) Il paraît que tu as presque raté ton avion ? — 너 비행기 놓칠 뻔했다며? → Oui ! Je l'ai échappé belle.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E232 Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
+ 2. E233 Des fleurs ? Oh, tu n'aurais pas dû !
+ 3. E234 Ce pull rouge, ça te va très bien.
+ 4. E226 Il est amoureux, ça saute aux yeux !
+ 5. E227 Ce prix ? Il y a quelque chose qui cloche.
+ 6. E228 Finir tout ça ce soir ? Ce n'est pas gagné.
+ 7. E214 J'hésite entre le poisson et la viande.
+ 8. E215 Ton idée est intéressante, je vais y réfléchir.
+ 9. E216 Prends un parapluie, on ne sait jamais.
+ 10. E157 Ne t'inquiète pas, tout va bien se passer demain.
+ 11. E158 Tu pars en vacances ? Profites-en bien !
+ 12. E159 Tu as l'air fatigué. Prends soin de toi.
 
 ## S 12-24
 
 Session 12-24
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E235 그 작은 도시에 반했어. → J'ai eu un coup de cœur pour cette petite ville.
- E236 집 구하느라 엄청 고생했어! → Pour trouver un appartement, j'ai galéré !
- E237 차가 나를 못 봤어. 큰일 날 뻔했어! → La voiture ne m'a pas vu. Je l'ai échappé belle !
- E229 기차가 늦는 걸, 나도 어쩔 수 없어. → Le train est en retard, je n'y peux rien.
- E230 죄송해요, 번호를 잘못 눌렀어요. → Pardon, je me suis trompé de numéro.
- E231 늦어서 미안해, 차가 막혔어. → Désolé pour le retard, il y avait des bouchons.
- E217 내일 시험이야? 힘내! → Tu as un examen demain ? Bon courage !
- E218 힘든 때구나. 마음으로 함께할게. → C'est un moment difficile. Je suis de tout cœur avec toi.
- E219 비행기가 취소됐어? 정말 운이 없었네. → Ton vol est annulé ? Ce n'est vraiment pas de chance.
- E160 미안, 오늘 정신이 딴 데 가 있어. → Pardon, j'ai la tête ailleurs aujourd'hui.
- E161 힘든 주지만 버티고 있어. → C'est une semaine difficile, mais je tiens le coup.
- E162 점심 못 먹어, 일에 치여 있어. → Je ne peux pas déjeuner, je suis débordé.
+ 1. E235 그 작은 도시에 반했어.
+ 2. E236 집 구하느라 엄청 고생했어!
+ 3. E237 차가 나를 못 봤어. 큰일 날 뻔했어!
+ 4. E229 기차가 늦는 걸, 나도 어쩔 수 없어.
+ 5. E230 죄송해요, 번호를 잘못 눌렀어요.
+ 6. E231 늦어서 미안해, 차가 막혔어.
+ 7. E217 내일 시험이야? 힘내!
+ 8. E218 힘든 때구나. 마음으로 함께할게.
+ 9. E219 비행기가 취소됐어? 정말 운이 없었네.
+ 10. E160 미안, 오늘 정신이 딴 데 가 있어.
+ 11. E161 힘든 주지만 버티고 있어.
+ 12. E162 점심 못 먹어, 일에 치여 있어.
 오늘 표현:
 1. E238 Joyeux Noël ! = 메리 크리스마스!
  말하기) Joyeux Noël !
@@ -1881,24 +2558,37 @@ Session 12-24
  질문) Bonnes vacances, Brice ! — 휴가 잘 보내, 브리스! → Merci, pareillement !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E235 J'ai eu un coup de cœur pour cette petite ville.
+ 2. E236 Pour trouver un appartement, j'ai galéré !
+ 3. E237 La voiture ne m'a pas vu. Je l'ai échappé belle !
+ 4. E229 Le train est en retard, je n'y peux rien.
+ 5. E230 Pardon, je me suis trompé de numéro.
+ 6. E231 Désolé pour le retard, il y avait des bouchons.
+ 7. E217 Tu as un examen demain ? Bon courage !
+ 8. E218 C'est un moment difficile. Je suis de tout cœur avec toi.
+ 9. E219 Ton vol est annulé ? Ce n'est vraiment pas de chance.
+ 10. E160 Pardon, j'ai la tête ailleurs aujourd'hui.
+ 11. E161 C'est une semaine difficile, mais je tiens le coup.
+ 12. E162 Je ne peux pas déjeuner, je suis débordé.
 
 ## S 12-25
 
 Session 12-25
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E238 너랑 너희 가족 모두 메리 크리스마스! → Joyeux Noël à toi et à ta famille !
- E239 나 내일 떠나. 연말 잘 보내! → Je pars demain. Bonnes fêtes de fin d'année !
- E240 주말 잘 보내! — 고마워, 너도! → Bon week-end ! — Merci, pareillement !
- E232 생일 축하해! 너 주려고 작은 거 하나 준비했어. → Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
- E233 꽃이야? 아, 뭘 이런 걸 다! → Des fleurs ? Oh, tu n'aurais pas dû !
- E234 그 빨간 스웨터, 너한테 잘 어울린다. → Ce pull rouge, ça te va très bien.
- E220 너 그 얘기 들었어? 레아 결혼한대! → Tu es au courant ? Léa va se marier !
- E221 아무도 없어? 어째서 그런 거야? → Il n'y a personne ? Comment ça se fait ?
- E222 잘 모르겠어. 어쨌든, 고마워! → Je ne sais pas. En tout cas, merci !
- E163 걔가 제시간에 온다고? 설마. → Il va arriver à l'heure ? Ça m'étonnerait.
- E164 두 시간? 오버하지 마, 20분이었어! → Deux heures ? Tu exagères, c'était vingt minutes !
- E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리! → Les chats détestent les gens ? N'importe quoi !
+ 1. E238 너랑 너희 가족 모두 메리 크리스마스!
+ 2. E239 나 내일 떠나. 연말 잘 보내!
+ 3. E240 주말 잘 보내! — 고마워, 너도!
+ 4. E232 생일 축하해! 너 주려고 작은 거 하나 준비했어.
+ 5. E233 꽃이야? 아, 뭘 이런 걸 다!
+ 6. E234 그 빨간 스웨터, 너한테 잘 어울린다.
+ 7. E220 너 그 얘기 들었어? 레아 결혼한대!
+ 8. E221 아무도 없어? 어째서 그런 거야?
+ 9. E222 잘 모르겠어. 어쨌든, 고마워!
+ 10. E163 걔가 제시간에 온다고? 설마.
+ 11. E164 두 시간? 오버하지 마, 20분이었어!
+ 12. E165 고양이가 사람을 싫어한다고? 말도 안 되는 소리!
 오늘 표현:
 1. E241 J'ai posé quelques jours. = 며칠 휴가 냈어.
  말하기) J'ai posé quelques jours.
@@ -1915,24 +2605,37 @@ Session 12-25
  질문) Je suis crevé, je rentre à la maison. — 나 녹초야, 집에 갈래. → D'accord, repose-toi bien !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E238 Joyeux Noël à toi et à ta famille !
+ 2. E239 Je pars demain. Bonnes fêtes de fin d'année !
+ 3. E240 Bon week-end ! — Merci, pareillement !
+ 4. E232 Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
+ 5. E233 Des fleurs ? Oh, tu n'aurais pas dû !
+ 6. E234 Ce pull rouge, ça te va très bien.
+ 7. E220 Tu es au courant ? Léa va se marier !
+ 8. E221 Il n'y a personne ? Comment ça se fait ?
+ 9. E222 Je ne sais pas. En tout cas, merci !
+ 10. E163 Il va arriver à l'heure ? Ça m'étonnerait.
+ 11. E164 Deux heures ? Tu exagères, c'était vingt minutes !
+ 12. E165 Les chats détestent les gens ? N'importe quoi !
 
 ## S 12-26
 
 Session 12-26
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E241 좀 쉬려고 며칠 휴가 냈어. → J'ai posé quelques jours pour me reposer.
- E242 아직 사흘 더 일해야 해. 어서 휴가가 왔으면! → Encore trois jours de travail. Vivement les vacances !
- E243 피곤해 보여. 푹 쉬어! → Tu as l'air fatigué. Repose-toi bien !
- E235 그 작은 도시에 반했어. → J'ai eu un coup de cœur pour cette petite ville.
- E236 집 구하느라 엄청 고생했어! → Pour trouver un appartement, j'ai galéré !
- E237 차가 나를 못 봤어. 큰일 날 뻔했어! → La voiture ne m'a pas vu. Je l'ai échappé belle !
- E223 춥다. 같이 핫초코 마실래? → Il fait froid. On se fait un chocolat chaud ?
- E224 8시에 데리러 갈게. → Je passe te prendre à huit heures.
- E225 기다려 줘, 5분이면 돼. → Attends-moi, j'en ai pour cinq minutes.
- E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어. → Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
- E167 지하철 타자고? 괜찮은 생각인데. → Prendre le métro ? C'est pas bête.
- E168 이 책은 외로움 얘기야. 와닿아. → Ce livre parle de la solitude. Ça me parle.
+ 1. E241 좀 쉬려고 며칠 휴가 냈어.
+ 2. E242 아직 사흘 더 일해야 해. 어서 휴가가 왔으면!
+ 3. E243 피곤해 보여. 푹 쉬어!
+ 4. E235 그 작은 도시에 반했어.
+ 5. E236 집 구하느라 엄청 고생했어!
+ 6. E237 차가 나를 못 봤어. 큰일 날 뻔했어!
+ 7. E223 춥다. 같이 핫초코 마실래?
+ 8. E224 8시에 데리러 갈게.
+ 9. E225 기다려 줘, 5분이면 돼.
+ 10. E166 인생의 3분의 1을 잔다고? 생각도 못 해 봤어.
+ 11. E167 지하철 타자고? 괜찮은 생각인데.
+ 12. E168 이 책은 외로움 얘기야. 와닿아.
 오늘 표현:
 1. E244 Quoi de neuf ? = 별일 없어? 요즘 어때?
  말하기) Quoi de neuf ?
@@ -1949,24 +2652,37 @@ Session 12-26
  질문) Tu te rends compte ? C'est bientôt la fin de l'année. — 실감 나? 곧 연말이야. → Oui, le temps passe trop vite !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E241 J'ai posé quelques jours pour me reposer.
+ 2. E242 Encore trois jours de travail. Vivement les vacances !
+ 3. E243 Tu as l'air fatigué. Repose-toi bien !
+ 4. E235 J'ai eu un coup de cœur pour cette petite ville.
+ 5. E236 Pour trouver un appartement, j'ai galéré !
+ 6. E237 La voiture ne m'a pas vu. Je l'ai échappé belle !
+ 7. E223 Il fait froid. On se fait un chocolat chaud ?
+ 8. E224 Je passe te prendre à huit heures.
+ 9. E225 Attends-moi, j'en ai pour cinq minutes.
+ 10. E166 Un tiers de notre vie à dormir ? Je n'y avais jamais pensé.
+ 11. E167 Prendre le métro ? C'est pas bête.
+ 12. E168 Ce livre parle de la solitude. Ça me parle.
 
 ## S 12-27
 
 Session 12-27
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E244 안녕 마크! 요즘 어때? → Salut Marc ! Quoi de neuf ?
- E245 요즘은 집-회사-집 쳇바퀴야. → En ce moment, c'est métro-boulot-dodo.
- E246 벌써 12월이야? 시간 진짜 빨리 간다! → Déjà décembre ? Le temps passe trop vite !
- E238 너랑 너희 가족 모두 메리 크리스마스! → Joyeux Noël à toi et à ta famille !
- E239 나 내일 떠나. 연말 잘 보내! → Je pars demain. Bonnes fêtes de fin d'année !
- E240 주말 잘 보내! — 고마워, 너도! → Bon week-end ! — Merci, pareillement !
- E226 걔 사랑에 빠졌어, 딱 보면 알아! → Il est amoureux, ça saute aux yeux !
- E227 이 가격? 뭔가 이상해. → Ce prix ? Il y a quelque chose qui cloche.
- E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데. → Finir tout ça ce soir ? Ce n'est pas gagné.
- E01 미안, 못 들었어. 다시 말해 줄래? → Désolé, je n'ai pas entendu. Tu peux répéter, s'il te plaît ?
- E02 너 말 빨라! 좀 더 천천히. → Tu parles vite ! Plus lentement, s'il te plaît.
- E03 그 단어 몰라. 써 줄 수 있어? → Je ne connais pas ce mot. Tu peux l'écrire ?
+ 1. E244 안녕 마크! 요즘 어때?
+ 2. E245 요즘은 집-회사-집 쳇바퀴야.
+ 3. E246 벌써 12월이야? 시간 진짜 빨리 간다!
+ 4. E238 너랑 너희 가족 모두 메리 크리스마스!
+ 5. E239 나 내일 떠나. 연말 잘 보내!
+ 6. E240 주말 잘 보내! — 고마워, 너도!
+ 7. E226 걔 사랑에 빠졌어, 딱 보면 알아!
+ 8. E227 이 가격? 뭔가 이상해.
+ 9. E228 오늘 밤에 이걸 다 끝낸다고? 쉽지 않겠는데.
+ 10. E01 미안, 못 들었어. 다시 말해 줄래?
+ 11. E02 너 말 빨라! 좀 더 천천히.
+ 12. E03 그 단어 몰라. 써 줄 수 있어?
 오늘 표현:
 1. E247 Je compte sur toi ! = 너만 믿을게!
  말하기) Je compte sur toi !
@@ -1985,24 +2701,37 @@ Session 12-27
  질문) Je cherche toujours un nouvel appartement. — 아직 새 집 찾는 중이야. → Ah oui ? Tu en es où ?
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E244 Salut Marc ! Quoi de neuf ?
+ 2. E245 En ce moment, c'est métro-boulot-dodo.
+ 3. E246 Déjà décembre ? Le temps passe trop vite !
+ 4. E238 Joyeux Noël à toi et à ta famille !
+ 5. E239 Je pars demain. Bonnes fêtes de fin d'année !
+ 6. E240 Bon week-end ! — Merci, pareillement !
+ 7. E226 Il est amoureux, ça saute aux yeux !
+ 8. E227 Ce prix ? Il y a quelque chose qui cloche.
+ 9. E228 Finir tout ça ce soir ? Ce n'est pas gagné.
+ 10. E01 Désolé, je n'ai pas entendu. Tu peux répéter, s'il te plaît ?
+ 11. E02 Tu parles vite ! Plus lentement, s'il te plaît.
+ 12. E03 Je ne connais pas ce mot. Tu peux l'écrire ?
 
 ## S 12-28
 
 Session 12-28
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E247 디저트 네가 가져오는 거지? 너만 믿을게! → Tu apportes le dessert ? Je compte sur toi !
- E248 월요일 9시에 만나는 거지? 기억해 둘게. → Rendez-vous lundi à neuf heures ? C'est noté.
- E249 그래서 네 프로젝트는 어떻게 돼 가? → Et ton projet, tu en es où ?
- E241 좀 쉬려고 며칠 휴가 냈어. → J'ai posé quelques jours pour me reposer.
- E242 아직 사흘 더 일해야 해. 어서 휴가가 왔으면! → Encore trois jours de travail. Vivement les vacances !
- E243 피곤해 보여. 푹 쉬어! → Tu as l'air fatigué. Repose-toi bien !
- E229 기차가 늦는 걸, 나도 어쩔 수 없어. → Le train est en retard, je n'y peux rien.
- E230 죄송해요, 번호를 잘못 눌렀어요. → Pardon, je me suis trompé de numéro.
- E231 늦어서 미안해, 차가 막혔어. → Désolé pour le retard, il y avait des bouchons.
- E04 « crevé »가 무슨 뜻이야? → Qu'est-ce que ça veut dire, « crevé » ?
- E05 ‘회식’을 프랑스어로 뭐라고 해? → Comment on dit « 회식 » en français ?
- E06 잠깐… 단어가 안 떠올라. → Attends… je cherche le mot.
+ 1. E247 디저트 네가 가져오는 거지? 너만 믿을게!
+ 2. E248 월요일 9시에 만나는 거지? 기억해 둘게.
+ 3. E249 그래서 네 프로젝트는 어떻게 돼 가?
+ 4. E241 좀 쉬려고 며칠 휴가 냈어.
+ 5. E242 아직 사흘 더 일해야 해. 어서 휴가가 왔으면!
+ 6. E243 피곤해 보여. 푹 쉬어!
+ 7. E229 기차가 늦는 걸, 나도 어쩔 수 없어.
+ 8. E230 죄송해요, 번호를 잘못 눌렀어요.
+ 9. E231 늦어서 미안해, 차가 막혔어.
+ 10. E04 « crevé »가 무슨 뜻이야?
+ 11. E05 ‘회식’을 프랑스어로 뭐라고 해?
+ 12. E06 잠깐… 단어가 안 떠올라.
 오늘 표현:
 1. E250 À la tienne ! = 너를 위해 건배!
  말하기) À la tienne !
@@ -2020,24 +2749,37 @@ Session 12-28
  질문) C'est notre dernier cours de l'année ! — 올해 마지막 수업이야! → Oui ! Merci et à l'année prochaine !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E247 Tu apportes le dessert ? Je compte sur toi !
+ 2. E248 Rendez-vous lundi à neuf heures ? C'est noté.
+ 3. E249 Et ton projet, tu en es où ?
+ 4. E241 J'ai posé quelques jours pour me reposer.
+ 5. E242 Encore trois jours de travail. Vivement les vacances !
+ 6. E243 Tu as l'air fatigué. Repose-toi bien !
+ 7. E229 Le train est en retard, je n'y peux rien.
+ 8. E230 Pardon, je me suis trompé de numéro.
+ 9. E231 Désolé pour le retard, il y avait des bouchons.
+ 10. E04 Qu'est-ce que ça veut dire, « crevé » ?
+ 11. E05 Comment on dit « 회식 » en français ?
+ 12. E06 Attends… je cherche le mot.
 
 ## S 12-29
 
 Session 12-29
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E250 생일 축하해, 폴! 너를 위해 건배! → Bon anniversaire, Paul ! À la tienne !
- E251 31일은 부모님 댁에서 보내? 즐거운 송년 파티 해! → Tu passes le 31 chez tes parents ? Bon réveillon !
- E252 다 고마웠어, 내년에 보자! → Merci pour tout et à l'année prochaine !
- E244 안녕 마크! 요즘 어때? → Salut Marc ! Quoi de neuf ?
- E245 요즘은 집-회사-집 쳇바퀴야. → En ce moment, c'est métro-boulot-dodo.
- E246 벌써 12월이야? 시간 진짜 빨리 간다! → Déjà décembre ? Le temps passe trop vite !
- E232 생일 축하해! 너 주려고 작은 거 하나 준비했어. → Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
- E233 꽃이야? 아, 뭘 이런 걸 다! → Des fleurs ? Oh, tu n'aurais pas dû !
- E234 그 빨간 스웨터, 너한테 잘 어울린다. → Ce pull rouge, ça te va très bien.
- E07 어렵네… 어떻게 말할지 모르겠어. → C'est difficile… je ne sais pas comment le dire.
- E08 내 말은 쉬어야 한다는 거야. → Je veux dire que j'ai besoin de repos.
- E09 나 개발자야, 그러니까 코드를 짜. → Je suis développeur, c'est-à-dire que j'écris du code.
+ 1. E250 생일 축하해, 폴! 너를 위해 건배!
+ 2. E251 31일은 부모님 댁에서 보내? 즐거운 송년 파티 해!
+ 3. E252 다 고마웠어, 내년에 보자!
+ 4. E244 안녕 마크! 요즘 어때?
+ 5. E245 요즘은 집-회사-집 쳇바퀴야.
+ 6. E246 벌써 12월이야? 시간 진짜 빨리 간다!
+ 7. E232 생일 축하해! 너 주려고 작은 거 하나 준비했어.
+ 8. E233 꽃이야? 아, 뭘 이런 걸 다!
+ 9. E234 그 빨간 스웨터, 너한테 잘 어울린다.
+ 10. E07 어렵네… 어떻게 말할지 모르겠어.
+ 11. E08 내 말은 쉬어야 한다는 거야.
+ 12. E09 나 개발자야, 그러니까 코드를 짜.
 오늘 표현:
 1. E253 Ma résolution, c'est de … = 내 새해 목표는 …하는 거야.
  말하기) Ma résolution, c'est de…
@@ -2055,24 +2797,37 @@ Session 12-29
  질문) Je n'ai jamais fait de ski. J'ai un peu peur. — 스키 한 번도 안 타 봤어. 좀 무서워. → Ce n'est pas grave. Il faut bien un début à tout !
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E250 Bon anniversaire, Paul ! À la tienne !
+ 2. E251 Tu passes le 31 chez tes parents ? Bon réveillon !
+ 3. E252 Merci pour tout et à l'année prochaine !
+ 4. E244 Salut Marc ! Quoi de neuf ?
+ 5. E245 En ce moment, c'est métro-boulot-dodo.
+ 6. E246 Déjà décembre ? Le temps passe trop vite !
+ 7. E232 Joyeux anniversaire ! J'ai un petit quelque chose pour toi.
+ 8. E233 Des fleurs ? Oh, tu n'aurais pas dû !
+ 9. E234 Ce pull rouge, ça te va très bien.
+ 10. E07 C'est difficile… je ne sais pas comment le dire.
+ 11. E08 Je veux dire que j'ai besoin de repos.
+ 12. E09 Je suis développeur, c'est-à-dire que j'écris du code.
 
 ## S 12-30
 
 Session 12-30
-순서: 복습 → 표현 1·2·3 → 연습 → 끝
+순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝
 복습:
- E253 올해 내 목표는 운동하는 거야. → Cette année, ma résolution, c'est de faire du sport.
- E254 나는 크리스마스에 과식하는 편이야. → J'ai tendance à trop manger à Noël.
- E255 케이크를 망쳤다고? 뭐든 처음은 있는 거지! → Ton gâteau est raté ? Il faut bien un début à tout !
- E247 디저트 네가 가져오는 거지? 너만 믿을게! → Tu apportes le dessert ? Je compte sur toi !
- E248 월요일 9시에 만나는 거지? 기억해 둘게. → Rendez-vous lundi à neuf heures ? C'est noté.
- E249 그래서 네 프로젝트는 어떻게 돼 가? → Et ton projet, tu en es où ?
- E235 그 작은 도시에 반했어. → J'ai eu un coup de cœur pour cette petite ville.
- E236 집 구하느라 엄청 고생했어! → Pour trouver un appartement, j'ai galéré !
- E237 차가 나를 못 봤어. 큰일 날 뻔했어! → La voiture ne m'a pas vu. Je l'ai échappé belle !
- E10 제일 좋아하는 와인? 잠깐, 생각 좀. → Ton vin préféré ? Attends, je réfléchis.
- E11 어제 나는… 아니, 그게 아니라. 다시 말할게. → Hier, je suis… non, ce n'est pas ça. Je recommence.
- E12 김치는 일종의 발효 배추야. → Le kimchi, c'est une sorte de chou fermenté.
+ 1. E253 올해 내 목표는 운동하는 거야.
+ 2. E254 나는 크리스마스에 과식하는 편이야.
+ 3. E255 케이크를 망쳤다고? 뭐든 처음은 있는 거지!
+ 4. E247 디저트 네가 가져오는 거지? 너만 믿을게!
+ 5. E248 월요일 9시에 만나는 거지? 기억해 둘게.
+ 6. E249 그래서 네 프로젝트는 어떻게 돼 가?
+ 7. E235 그 작은 도시에 반했어.
+ 8. E236 집 구하느라 엄청 고생했어!
+ 9. E237 차가 나를 못 봤어. 큰일 날 뻔했어!
+ 10. E10 제일 좋아하는 와인? 잠깐, 생각 좀.
+ 11. E11 어제 나는… 아니, 그게 아니라. 다시 말할게.
+ 12. E12 김치는 일종의 발효 배추야.
 오늘 표현:
 1. E256 Bonne année, bonne santé ! = 새해 복 많이 받고, 건강해!
  말하기) Bonne année, bonne santé !
@@ -2090,4 +2845,17 @@ Session 12-30
  질문) Merci pour tout cette année, tu m'as beaucoup aidé. — 올해 다 고마웠어, 네가 많이 도와줬어. → Avec plaisir ! Je te souhaite le meilleur.
 연습: 질문 3 → 1 → 2 (예문 없이 다시)
 → 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.
+복습 정답(소리 내어 먼저 읽지 않는다):
+ 1. E253 Cette année, ma résolution, c'est de faire du sport.
+ 2. E254 J'ai tendance à trop manger à Noël.
+ 3. E255 Ton gâteau est raté ? Il faut bien un début à tout !
+ 4. E247 Tu apportes le dessert ? Je compte sur toi !
+ 5. E248 Rendez-vous lundi à neuf heures ? C'est noté.
+ 6. E249 Et ton projet, tu en es où ?
+ 7. E235 J'ai eu un coup de cœur pour cette petite ville.
+ 8. E236 Pour trouver un appartement, j'ai galéré !
+ 9. E237 La voiture ne m'a pas vu. Je l'ai échappé belle !
+ 10. E10 Ton vin préféré ? Attends, je réfléchis.
+ 11. E11 Hier, je suis… non, ce n'est pas ça. Je recommence.
+ 12. E12 Le kimchi, c'est une sorte de chou fermenté.
 

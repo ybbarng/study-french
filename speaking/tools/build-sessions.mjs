@@ -7,6 +7,7 @@
 // - 오늘 표현: 11-01~11-04는 이미 한 그대로(E82~90, E61~63). 11-05부터는 새 표현 E91~ 3개씩.
 // - 복습: 1·3·7회 전 세션의 오늘 표현(9줄) + 옛 표현 E01~E90을 3개씩 돌리는 줄(한 달에 한 바퀴).
 // - 세션 이름 = 월-회차(11-01 … 11-30). 새 표현이 모자란 회차는 만들지 않는다.
+// - 복습 줄엔 한국어만, 프랑스어 정답은 카드 끝 「복습 정답」에 같은 순서 번호로 (2026-12-06 지침 v12.1, 선생님이 정답을 먼저 읽어서).
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -69,22 +70,30 @@ const pieces = (s) => {
   const c = cuts.sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0];
   return [s.slice(0, c).trim(), s.slice(c).trim()];
 };
-const reviewLine = (x) => {
+const reviewLine = (x, i) => {
   const e = byNum.get(x);
-  return ` ${e.id} ${e.example.ko} → ${e.example.fr}`;
+  return ` ${i + 1}. ${e.id} ${e.example.ko}`;
+};
+const answerLine = (x, i) => {
+  const e = byNum.get(x);
+  return ` ${i + 1}. ${e.id} ${e.example.fr}`;
 };
 
 const out = [
   "# 말하기 세션 카드 (v10)",
   "",
   "이 파일은 스크립트가 만든다(speaking/tools/build-sessions.mjs). 「S 월-회차」 카드를 글자 그대로 쓴다.",
-  "복습 줄 = 한국어 → 프랑스어 정답. 표현의 「말하기」 = 소리 내어 말할 형태(틀 기호 없음).",
+  "복습 줄 = 한국어만. 프랑스어 정답은 카드 끝 「복습 정답」의 같은 번호. 표현의 「말하기」 = 소리 내어 말할 형태(틀 기호 없음).",
   "",
 ];
 for (let k = 0; k < count; k++) {
   const n = label(k);
   out.push(`## S ${n}`, "");
-  out.push(`Session ${n}`, "순서: 복습 → 표현 1·2·3 → 연습 → 끝", "복습:");
+  out.push(
+    `Session ${n}`,
+    "순서: 복습(한국어만) → 표현마다 ④ Question+질문+대답+Répète 한 차례 → ⑤ À toi !+질문만 → 연습 → 끝",
+    "복습:",
+  );
   const seen = new Set(sessions[k]);
   const lines = [];
   for (const s of [k - 1, k - 3, k - 7]) for (const x of todayOf(s) ?? []) if (!seen.has(x)) (seen.add(x), lines.push(x));
@@ -102,7 +111,8 @@ for (let k = 0; k < count; k++) {
     out.push(` 질문) ${c.cue} — ${c.cueKo} → ${c.reply}`);
   });
   out.push(`연습: 질문 3 → 1 → 2 (예문 없이 다시)`);
-  out.push("→ 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.", "");
+  out.push("→ 카드를 소리 내어 한 번 읽고 음성 버튼을 눌러.");
+  out.push("복습 정답(소리 내어 먼저 읽지 않는다):", ...lines.map(answerLine), "");
 }
 writeFileSync(join(dir, "chatgpt-sessions.md"), `${out.join("\n")}\n`);
 console.log(`${label(0)}~${label(count - 1)} 카드 ${count}개 (새 표현 ${newIds.length}개)`);
