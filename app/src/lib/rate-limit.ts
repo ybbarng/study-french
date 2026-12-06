@@ -9,7 +9,8 @@ interface AttemptRecord {
 
 const attempts = new Map<string, AttemptRecord>();
 
-const MAX_ATTEMPTS = 5; // 최대 실패 횟수
+// 같은 집 Wi-Fi 의 폰·PC 가 한 IP 로 함께 세어지므로 넉넉하게 둔다(2026-12-06 사용자)
+const MAX_ATTEMPTS = 20; // 최대 실패 횟수
 const WINDOW_MS = 15 * 60 * 1000; // 15분 (첫 실패부터)
 
 export interface RateLimitResult {

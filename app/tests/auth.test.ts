@@ -86,13 +86,13 @@ describe("auth", () => {
       const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
       const ip = "192.168.2.5";
 
-      // 5번 실패
-      for (let i = 0; i < 5; i++) {
+      // 20번 실패
+      for (let i = 0; i < 20; i++) {
         const request = createMockRequest("wrong", ip);
         verifyPasswordWithRateLimit(request);
       }
 
-      // 6번째 시도
+      // 21번째 시도
       const request = createMockRequest("wrong", ip);
       const result = verifyPasswordWithRateLimit(request);
 
@@ -104,7 +104,7 @@ describe("auth", () => {
       }
     });
 
-    it("should show remaining attempts on failed login", async () => {
+    it("틀린 암호의 401 메시지에 남은 횟수를 알리지 않는다", async () => {
       vi.stubEnv("ADMIN_PASSWORD", "correct-password");
 
       const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
@@ -114,16 +114,18 @@ describe("auth", () => {
 
       expect(result.success).toBe(false);
       if (!result.success) {
-        const json = await result.response.json();
-        expect(json.error).toContain("tentative");
+        expect(result.response.status).toBe(401);
+        expect(await result.response.json()).toEqual({ error: "Mot de passe incorrect." });
       }
     });
   });
 
   describe("verifyPasswordWithRateLimit 의 시도 횟수", () => {
-    beforeEach(() => {
+    let verifyPasswordWithRateLimit: typeof import("../src/lib/auth").verifyPasswordWithRateLimit;
+    beforeEach(async () => {
       vi.resetModules();
       vi.stubEnv("ADMIN_PASSWORD", "correct-password");
+      ({ verifyPasswordWithRateLimit } = await import("../src/lib/auth"));
     });
 
     afterEach(() => {
@@ -133,38 +135,32 @@ describe("auth", () => {
     const errorOf = async (result: { success: boolean; response?: Response }) =>
       result.success ? "success" : (await (result.response as Response).json()).error;
 
-    it("틀릴 때마다 남은 횟수가 하나씩 줄고 다섯 번 틀린 뒤 429 를 준다", async () => {
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const ip = "192.168.3.1";
+    const failTimes = async (n: number, ip: string) => {
       const messages = [];
-      for (let i = 0; i < 6; i++) {
+      for (let i = 0; i < n; i++) {
         messages.push(await errorOf(verifyPasswordWithRateLimit(createMockRequest("wrong", ip))));
       }
-      expect(messages).toEqual([
-        "Mot de passe incorrect. 4 tentative(s) restante(s).",
-        "Mot de passe incorrect. 3 tentative(s) restante(s).",
-        "Mot de passe incorrect. 2 tentative(s) restante(s).",
-        "Mot de passe incorrect. 1 tentative(s) restante(s).",
-        "Mot de passe incorrect. 0 tentative(s) restante(s).",
-        "Trop de tentatives. Réessayez dans 15 minute(s).",
-      ]);
+      return messages;
+    };
+
+    it("스무 번 틀릴 때까지는 401, 스물한 번째부터 429 를 준다", async () => {
+      const messages = await failTimes(21, "192.168.3.1");
+      expect(messages.slice(0, 20)).toEqual(Array(20).fill("Mot de passe incorrect."));
+      expect(messages[20]).toBe("Trop de tentatives. Réessayez dans 15 minute(s).");
     });
 
-    it("맞는 암호를 넣으면 실패 횟수를 지워 다음 실패의 남은 횟수가 다시 4 다", async () => {
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
+    it("맞는 암호를 넣으면 실패 횟수를 지워 다시 스무 번까지 틀릴 수 있다", async () => {
       const ip = "192.168.3.2";
-      verifyPasswordWithRateLimit(createMockRequest("wrong", ip));
-      verifyPasswordWithRateLimit(createMockRequest("wrong", ip));
+      await failTimes(19, ip);
       expect(verifyPasswordWithRateLimit(createMockRequest("correct-password", ip)).success).toBe(
         true
       );
-      expect(await errorOf(verifyPasswordWithRateLimit(createMockRequest("wrong", ip)))).toBe(
-        "Mot de passe incorrect. 4 tentative(s) restante(s)."
-      );
+      const messages = await failTimes(21, ip);
+      expect(messages[19]).toBe("Mot de passe incorrect.");
+      expect(messages[20]).toBe("Trop de tentatives. Réessayez dans 15 minute(s).");
     });
 
     it("맞는 암호로 여러 번 요청해도 막히지 않는다", async () => {
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
       const results = [];
       for (let i = 0; i < 7; i++) {
         results.push(

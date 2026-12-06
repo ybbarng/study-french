@@ -47,16 +47,12 @@ describe("헤더 자물쇠와 저장된 암호", () => {
     });
 
     it("틀린 암호면 저장하지 않고 서버 메시지를 입력 칸 옆에 보인다", async () => {
-      fetchMock.mockResolvedValue(
-        json({ error: "Mot de passe incorrect. 4 tentative(s) restante(s)." }, 401)
-      );
+      fetchMock.mockResolvedValue(json({ error: "Mot de passe incorrect." }, 401));
       render(<PasswordPrompt />);
       await submitPassword("pw-wrong");
 
       expect(localStorage.getItem(STORAGE_KEY)).toBeNull();
-      expect(screen.getByRole("alert")).toHaveTextContent(
-        "Mot de passe incorrect. 4 tentative(s) restante(s)."
-      );
+      expect(screen.getByRole("alert")).toHaveTextContent("Mot de passe incorrect.");
       expect(screen.getByPlaceholderText("Mot de passe")).toBeInTheDocument();
     });
 

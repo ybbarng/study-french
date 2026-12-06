@@ -27,18 +27,16 @@ describe("/api/auth/check", () => {
     expect(await res.json()).toEqual({ ok: true });
   });
 
-  it("틀린 암호면 401 과 남은 횟수를 준다", async () => {
+  it("틀린 암호면 남은 횟수 없이 401 을 준다", async () => {
     const { POST } = await load();
     const res = POST(req("pw-wrong"));
     expect(res.status).toBe(401);
-    expect(await res.json()).toEqual({
-      error: "Mot de passe incorrect. 4 tentative(s) restante(s).",
-    });
+    expect(await res.json()).toEqual({ error: "Mot de passe incorrect." });
   });
 
-  it("다섯 번 틀린 뒤에는 맞는 암호도 429 로 막는다", async () => {
+  it("스무 번 틀린 뒤에는 맞는 암호도 429 로 막는다", async () => {
     const { POST } = await load();
-    for (let i = 0; i < 5; i++) POST(req("pw-wrong", "10.9.0.2"));
+    for (let i = 0; i < 20; i++) POST(req("pw-wrong", "10.9.0.2"));
     const res = POST(req("pw-correct", "10.9.0.2"));
     expect(res.status).toBe(429);
     expect((await res.json()).error).toMatch(/^Trop de tentatives\. Réessayez dans \d+ minute/);

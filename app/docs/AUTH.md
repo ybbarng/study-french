@@ -59,7 +59,7 @@ const res = await fetchWithAuth("/api/sync", {
 
 Brute force 공격 방지를 위해 IP당 틀린 시도 제한이 적용됩니다. 틀린 시도만 한 번씩 세고, 맞는 암호를 넣으면 센 횟수를 지웁니다:
 
-- **최대 시도 횟수**: 틀린 시도 5회 (남은 횟수가 4, 3, 2, 1, 0으로 줄고 여섯 번째 시도부터 429)
+- **최대 시도 횟수**: 틀린 시도 20회 (스물한 번째 시도부터 429). 같은 집 Wi-Fi의 폰·PC가 한 IP로 함께 세어지므로 넉넉하게 둔다. 남은 횟수는 화면에 알리지 않는다(2026-12-06 사용자)
 - **제한 기간**: 첫 실패부터 15분
 - **제한 초과 시**: 429 응답 + 재시도 가능 시간 안내
 
@@ -68,7 +68,7 @@ Brute force 공격 방지를 위해 IP당 틀린 시도 제한이 적용됩니�
 | 코드 | 상황 | 메시지 |
 |------|------|--------|
 | 200 | 성공 | - |
-| 401 | 암호 틀림 | "Mot de passe incorrect. N tentative(s) restante(s)." |
+| 401 | 암호 틀림 | "Mot de passe incorrect." |
 | 429 | 시도 횟수 초과 | "Trop de tentatives. Réessayez dans N minute(s)." |
 | 503 | 암호 미설정 | "ADMIN_PASSWORD non configuré sur le serveur." |
 

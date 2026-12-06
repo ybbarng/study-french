@@ -42,10 +42,10 @@ export function verifyPasswordWithRateLimit(request: NextRequest): AuthResult {
   const isValid = password === ADMIN_PASSWORD;
 
   if (!isValid) {
-    const remaining = recordFailedAttempt(ip);
+    recordFailedAttempt(ip);
     return {
       success: false,
-      response: unauthorizedResponse(remaining),
+      response: unauthorizedResponse(),
     };
   }
 
@@ -70,12 +70,9 @@ export function passwordNotConfiguredResponse() {
   );
 }
 
-export function unauthorizedResponse(remainingAttempts?: number) {
-  const message =
-    remainingAttempts !== undefined
-      ? `Mot de passe incorrect. ${remainingAttempts} tentative(s) restante(s).`
-      : "Mot de passe incorrect";
-  return NextResponse.json({ error: message }, { status: 401 });
+// 남은 시도 횟수는 화면에 알리지 않는다(2026-12-06 사용자)
+export function unauthorizedResponse() {
+  return NextResponse.json({ error: "Mot de passe incorrect." }, { status: 401 });
 }
 
 export function rateLimitedResponse(retryAfterSeconds: number) {
