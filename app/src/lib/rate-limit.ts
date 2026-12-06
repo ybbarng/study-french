@@ -1,5 +1,6 @@
 // 간단한 In-Memory Rate Limiting
 // 서버리스 환경에서는 인스턴스 재시작 시 리셋됨
+// 틀린 시도만 센다. 확인(checkRateLimit)은 횟수를 바꾸지 않는다.
 
 interface AttemptRecord {
   count: number;
@@ -8,8 +9,8 @@ interface AttemptRecord {
 
 const attempts = new Map<string, AttemptRecord>();
 
-const MAX_ATTEMPTS = 5; // 최대 시도 횟수
-const WINDOW_MS = 15 * 60 * 1000; // 15분
+const MAX_ATTEMPTS = 5; // 최대 실패 횟수
+const WINDOW_MS = 15 * 60 * 1000; // 15분 (첫 실패부터)
 
 export interface RateLimitResult {
   allowed: boolean;
@@ -17,18 +18,22 @@ export interface RateLimitResult {
   retryAfterSeconds?: number;
 }
 
+function currentRecord(ip: string, now: number): AttemptRecord | undefined {
+  const record = attempts.get(ip);
+  if (record && now > record.resetAt) {
+    attempts.delete(ip);
+    return undefined;
+  }
+  return record;
+}
+
+// 이 IP 가 지금 시도해도 되는지 본다. 횟수는 바꾸지 않는다.
 export function checkRateLimit(ip: string): RateLimitResult {
   const now = Date.now();
-  const record = attempts.get(ip);
+  const record = currentRecord(ip, now);
+  const count = record?.count ?? 0;
 
-  // 기록이 없거나 윈도우가 지났으면 리셋
-  if (!record || now > record.resetAt) {
-    attempts.set(ip, { count: 1, resetAt: now + WINDOW_MS });
-    return { allowed: true, remaining: MAX_ATTEMPTS - 1 };
-  }
-
-  // 최대 시도 횟수 초과
-  if (record.count >= MAX_ATTEMPTS) {
+  if (record && count >= MAX_ATTEMPTS) {
     return {
       allowed: false,
       remaining: 0,
@@ -36,19 +41,20 @@ export function checkRateLimit(ip: string): RateLimitResult {
     };
   }
 
-  record.count++;
-  return { allowed: true, remaining: MAX_ATTEMPTS - record.count };
+  return { allowed: true, remaining: MAX_ATTEMPTS - count };
 }
 
-export function recordFailedAttempt(ip: string): void {
+// 틀린 시도를 한 번 세고 남은 횟수를 돌려준다.
+export function recordFailedAttempt(ip: string): number {
   const now = Date.now();
-  const record = attempts.get(ip);
+  const record = currentRecord(ip, now);
 
-  if (!record || now > record.resetAt) {
+  if (!record) {
     attempts.set(ip, { count: 1, resetAt: now + WINDOW_MS });
-  } else {
-    record.count++;
+    return MAX_ATTEMPTS - 1;
   }
+  record.count++;
+  return Math.max(0, MAX_ATTEMPTS - record.count);
 }
 
 export function clearFailedAttempts(ip: string): void {

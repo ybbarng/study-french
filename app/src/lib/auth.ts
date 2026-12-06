@@ -42,10 +42,10 @@ export function verifyPasswordWithRateLimit(request: NextRequest): AuthResult {
   const isValid = password === ADMIN_PASSWORD;
 
   if (!isValid) {
-    recordFailedAttempt(ip);
+    const remaining = recordFailedAttempt(ip);
     return {
       success: false,
-      response: unauthorizedResponse(rateLimit.remaining),
+      response: unauthorizedResponse(remaining),
     };
   }
 

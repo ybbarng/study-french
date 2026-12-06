@@ -120,6 +120,61 @@ describe("auth", () => {
     });
   });
 
+  describe("verifyPasswordWithRateLimit 의 시도 횟수", () => {
+    beforeEach(() => {
+      vi.resetModules();
+      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
+    });
+
+    afterEach(() => {
+      vi.unstubAllEnvs();
+    });
+
+    const errorOf = async (result: { success: boolean; response?: Response }) =>
+      result.success ? "success" : (await (result.response as Response).json()).error;
+
+    it("틀릴 때마다 남은 횟수가 하나씩 줄고 다섯 번 틀린 뒤 429 를 준다", async () => {
+      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
+      const ip = "192.168.3.1";
+      const messages = [];
+      for (let i = 0; i < 6; i++) {
+        messages.push(await errorOf(verifyPasswordWithRateLimit(createMockRequest("wrong", ip))));
+      }
+      expect(messages).toEqual([
+        "Mot de passe incorrect. 4 tentative(s) restante(s).",
+        "Mot de passe incorrect. 3 tentative(s) restante(s).",
+        "Mot de passe incorrect. 2 tentative(s) restante(s).",
+        "Mot de passe incorrect. 1 tentative(s) restante(s).",
+        "Mot de passe incorrect. 0 tentative(s) restante(s).",
+        "Trop de tentatives. Réessayez dans 15 minute(s).",
+      ]);
+    });
+
+    it("맞는 암호를 넣으면 실패 횟수를 지워 다음 실패의 남은 횟수가 다시 4 다", async () => {
+      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
+      const ip = "192.168.3.2";
+      verifyPasswordWithRateLimit(createMockRequest("wrong", ip));
+      verifyPasswordWithRateLimit(createMockRequest("wrong", ip));
+      expect(verifyPasswordWithRateLimit(createMockRequest("correct-password", ip)).success).toBe(
+        true
+      );
+      expect(await errorOf(verifyPasswordWithRateLimit(createMockRequest("wrong", ip)))).toBe(
+        "Mot de passe incorrect. 4 tentative(s) restante(s)."
+      );
+    });
+
+    it("맞는 암호로 여러 번 요청해도 막히지 않는다", async () => {
+      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
+      const results = [];
+      for (let i = 0; i < 7; i++) {
+        results.push(
+          verifyPasswordWithRateLimit(createMockRequest("correct-password", "192.168.3.3")).success
+        );
+      }
+      expect(results).toEqual([true, true, true, true, true, true, true]);
+    });
+  });
+
   describe("verifyPassword (legacy)", () => {
     beforeEach(() => {
       vi.resetModules();

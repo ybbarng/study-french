@@ -1,125 +1,86 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { checkRateLimit, cleanupExpiredRecords, recordFailedAttempt } from "../src/lib/rate-limit";
+
+// 시도 기록은 모듈 안 Map 에 있으므로 테스트마다 모듈을 새로 불러 상태를 나누지 않는다.
+const load = () => import("../src/lib/rate-limit");
+
+const WINDOW_MS = 15 * 60 * 1000;
 
 describe("rate-limit", () => {
   beforeEach(() => {
-    // 각 테스트 전에 상태 초기화를 위해 cleanup 호출
-    cleanupExpiredRecords();
+    vi.resetModules();
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-06T09:00:00Z"));
   });
 
   afterEach(() => {
     vi.useRealTimers();
   });
 
-  describe("checkRateLimit", () => {
-    it("should allow first request", () => {
-      const result = checkRateLimit("192.168.1.1");
-      expect(result.allowed).toBe(true);
-      expect(result.remaining).toBe(4); // 5 - 1 = 4
-    });
+  it("처음 보는 IP 는 허용하고 남은 횟수는 5 다", async () => {
+    const { checkRateLimit } = await load();
+    expect(checkRateLimit("10.0.0.1")).toEqual({ allowed: true, remaining: 5 });
+  });
 
-    it("should track multiple requests from same IP", () => {
-      const ip = "192.168.1.2";
+  it("확인만 해서는 남은 횟수가 줄지 않는다", async () => {
+    const { checkRateLimit } = await load();
+    checkRateLimit("10.0.0.1");
+    checkRateLimit("10.0.0.1");
+    expect(checkRateLimit("10.0.0.1")).toEqual({ allowed: true, remaining: 5 });
+  });
 
-      const r1 = checkRateLimit(ip);
-      expect(r1.remaining).toBe(4);
+  it("한 번 틀리면 남은 횟수는 4 다", async () => {
+    const { checkRateLimit, recordFailedAttempt } = await load();
+    checkRateLimit("10.0.0.1");
+    expect(recordFailedAttempt("10.0.0.1")).toBe(4);
+    expect(checkRateLimit("10.0.0.1")).toEqual({ allowed: true, remaining: 4 });
+  });
 
-      const r2 = checkRateLimit(ip);
-      expect(r2.remaining).toBe(3);
-
-      const r3 = checkRateLimit(ip);
-      expect(r3.remaining).toBe(2);
-    });
-
-    it("should block after max attempts exceeded", () => {
-      const ip = "192.168.1.3";
-
-      // 5번 요청
-      for (let i = 0; i < 5; i++) {
-        checkRateLimit(ip);
-      }
-
-      // 6번째 요청은 차단
-      const result = checkRateLimit(ip);
-      expect(result.allowed).toBe(false);
-      expect(result.remaining).toBe(0);
-      expect(result.retryAfterSeconds).toBeGreaterThan(0);
-    });
-
-    it("should track different IPs separately", () => {
-      const ip1 = "192.168.1.4";
-      const ip2 = "192.168.1.5";
-
-      // ip1에서 5번 요청
-      for (let i = 0; i < 5; i++) {
-        checkRateLimit(ip1);
-      }
-
-      // ip1은 차단
-      expect(checkRateLimit(ip1).allowed).toBe(false);
-
-      // ip2는 허용
-      expect(checkRateLimit(ip2).allowed).toBe(true);
-    });
-
-    it("should reset after window expires", () => {
-      vi.useFakeTimers();
-      const ip = "192.168.1.6";
-
-      // 5번 요청하여 한도 초과
-      for (let i = 0; i < 5; i++) {
-        checkRateLimit(ip);
-      }
-      expect(checkRateLimit(ip).allowed).toBe(false);
-
-      // 15분 + 1초 후
-      vi.advanceTimersByTime(15 * 60 * 1000 + 1000);
-
-      // 다시 허용
-      const result = checkRateLimit(ip);
-      expect(result.allowed).toBe(true);
-      expect(result.remaining).toBe(4);
+  it("다섯 번 틀리면 다음 시도는 막고 15분 뒤에 다시 하라고 알려 준다", async () => {
+    const { checkRateLimit, recordFailedAttempt } = await load();
+    const remaining = [];
+    for (let i = 0; i < 5; i++) {
+      checkRateLimit("10.0.0.1");
+      remaining.push(recordFailedAttempt("10.0.0.1"));
+    }
+    expect(remaining).toEqual([4, 3, 2, 1, 0]);
+    expect(checkRateLimit("10.0.0.1")).toEqual({
+      allowed: false,
+      remaining: 0,
+      retryAfterSeconds: 900,
     });
   });
 
-  describe("recordFailedAttempt", () => {
-    it("should increment count for existing IP", () => {
-      const ip = "192.168.1.7";
-
-      checkRateLimit(ip); // count: 1
-      recordFailedAttempt(ip); // count: 2
-
-      const result = checkRateLimit(ip); // count: 3
-      expect(result.remaining).toBe(2); // 5 - 3 = 2
-    });
-
-    it("should create new record for unknown IP", () => {
-      const ip = "192.168.1.8";
-
-      recordFailedAttempt(ip); // count: 1
-
-      const result = checkRateLimit(ip); // count: 2
-      expect(result.remaining).toBe(3); // 5 - 2 = 3
-    });
+  it("IP 마다 따로 센다", async () => {
+    const { checkRateLimit, recordFailedAttempt } = await load();
+    for (let i = 0; i < 5; i++) recordFailedAttempt("10.0.0.1");
+    expect(checkRateLimit("10.0.0.1").allowed).toBe(false);
+    expect(checkRateLimit("10.0.0.2")).toEqual({ allowed: true, remaining: 5 });
   });
 
-  describe("cleanupExpiredRecords", () => {
-    it("should remove expired records", () => {
-      vi.useFakeTimers();
-      const ip = "192.168.1.9";
+  it("성공해서 기록을 지우면 처음부터 다시 센다", async () => {
+    const { checkRateLimit, clearFailedAttempts, recordFailedAttempt } = await load();
+    recordFailedAttempt("10.0.0.1");
+    recordFailedAttempt("10.0.0.1");
+    clearFailedAttempts("10.0.0.1");
+    expect(checkRateLimit("10.0.0.1")).toEqual({ allowed: true, remaining: 5 });
+    expect(recordFailedAttempt("10.0.0.1")).toBe(4);
+  });
 
-      // 요청 생성
-      checkRateLimit(ip);
+  it("첫 실패에서 15분이 지나면 다시 허용하고 처음부터 센다", async () => {
+    const { checkRateLimit, recordFailedAttempt } = await load();
+    for (let i = 0; i < 5; i++) recordFailedAttempt("10.0.0.1");
+    vi.advanceTimersByTime(WINDOW_MS + 1000);
+    expect(checkRateLimit("10.0.0.1")).toEqual({ allowed: true, remaining: 5 });
+    expect(recordFailedAttempt("10.0.0.1")).toBe(4);
+  });
 
-      // 15분 + 1초 후
-      vi.advanceTimersByTime(15 * 60 * 1000 + 1000);
-
-      // 정리 실행
-      cleanupExpiredRecords();
-
-      // 새로운 요청은 처음부터 시작
-      const result = checkRateLimit(ip);
-      expect(result.remaining).toBe(4);
-    });
+  it("cleanupExpiredRecords 는 기간이 지난 기록만 지운다", async () => {
+    const { checkRateLimit, cleanupExpiredRecords, recordFailedAttempt } = await load();
+    recordFailedAttempt("10.0.0.1");
+    vi.advanceTimersByTime(WINDOW_MS + 1000);
+    recordFailedAttempt("10.0.0.2");
+    cleanupExpiredRecords();
+    expect(checkRateLimit("10.0.0.1").remaining).toBe(5);
+    expect(checkRateLimit("10.0.0.2").remaining).toBe(4);
   });
 });
