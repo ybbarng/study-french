@@ -69,16 +69,16 @@ describe("헤더 자물쇠와 저장된 암호", () => {
       expect(screen.getByPlaceholderText("Mot de passe")).toBeInTheDocument();
     });
 
-    it("시도 제한(429)이면 저장하지 않고 서버 메시지를 보인다", async () => {
+    it("서버에 암호가 설정되지 않았으면(503) 저장하지 않고 서버 메시지를 보인다", async () => {
       fetchMock.mockResolvedValue(
-        json({ error: "Trop de tentatives. Réessayez dans 15 minute(s)." }, 429)
+        json({ error: "ADMIN_PASSWORD non configuré sur le serveur." }, 503)
       );
       render(<PasswordPrompt />);
       await submitPassword("pw-correct");
 
       expect(localStorage.getItem(STORAGE_KEY)).toBeNull();
       expect(screen.getByRole("alert")).toHaveTextContent(
-        "Trop de tentatives. Réessayez dans 15 minute(s)."
+        "ADMIN_PASSWORD non configuré sur le serveur."
       );
     });
 
@@ -122,9 +122,9 @@ describe("헤더 자물쇠와 저장된 암호", () => {
       expect(screen.getByTitle("Entrer le mot de passe")).toBeInTheDocument();
     });
 
-    it("429 는 암호가 틀렸다는 뜻이 아니라 저장된 암호를 남긴다", async () => {
+    it("503 은 암호가 틀렸다는 뜻이 아니라 저장된 암호를 남긴다", async () => {
       localStorage.setItem(STORAGE_KEY, "pw-old");
-      fetchMock.mockResolvedValue(json({ error: "Trop de tentatives." }, 429));
+      fetchMock.mockResolvedValue(json({ error: "ADMIN_PASSWORD non configuré" }, 503));
       await fetchWithAuth("/api/expressions/practice-setting", { method: "POST" });
       expect(localStorage.getItem(STORAGE_KEY)).toBe("pw-old");
     });

@@ -1,12 +1,12 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { scrapeAllExercises, scrapeSectionExercises } from "@/features/exercises/lib/scraper";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { exerciseDb } from "@/lib/db";
 import { generateShortId } from "@/lib/id";
 import type { SyncResult } from "@/types";
 
 export async function POST(request: NextRequest) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }

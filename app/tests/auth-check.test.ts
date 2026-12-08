@@ -34,12 +34,11 @@ describe("/api/auth/check", () => {
     expect(await res.json()).toEqual({ error: "Mot de passe incorrect." });
   });
 
-  it("스무 번 틀린 뒤에는 맞는 암호도 429 로 막는다", async () => {
+  it("같은 IP 에서 여러 번 틀린 뒤에도 맞는 암호면 200 을 준다", async () => {
     const { POST } = await load();
-    for (let i = 0; i < 20; i++) POST(req("pw-wrong", "10.9.0.2"));
+    for (let i = 0; i < 30; i++) POST(req("pw-wrong", "10.9.0.2"));
     const res = POST(req("pw-correct", "10.9.0.2"));
-    expect(res.status).toBe(429);
-    expect((await res.json()).error).toMatch(/^Trop de tentatives\. Réessayez dans \d+ minute/);
+    expect(res.status).toBe(200);
   });
 
   it("서버에 암호가 설정되지 않았으면 503 을 준다", async () => {

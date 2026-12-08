@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { EXPRESSION_ID_PATTERN } from "@/features/expressions/lib/expressions";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { progressDb } from "@/lib/db";
 
 // 읽기는 암호 없이: 「익힘」 표시된 표현 id 목록
@@ -19,7 +19,7 @@ export async function GET() {
 
 // 쓰기는 암호 보호: { expressionId, learned } 로 「익힘」을 켜고 끈다
 export async function POST(request: NextRequest) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }

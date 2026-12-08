@@ -2,7 +2,7 @@ import { type NextRequest, NextResponse } from "next/server";
 import { gradeDelfSet, sanitizeAnswers, sanitizeWriting } from "@/features/delf/lib/grade";
 import { DELF_SET_ID_PATTERN } from "@/features/delf/lib/set";
 import { DelfSetNotFoundError, loadDelfSet } from "@/features/delf/server/load-set";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { progressDb } from "@/lib/db";
 
 interface AttemptRow {
@@ -83,7 +83,7 @@ export async function GET(request: NextRequest) {
 // 쓰기는 암호 보호: { setId, answers, writing } 을 받아 서버가 세트 파일로 다시 채점해 저장한다.
 // 클라이언트가 점수를 보내도 쓰지 않는다.
 export async function POST(request: NextRequest) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }

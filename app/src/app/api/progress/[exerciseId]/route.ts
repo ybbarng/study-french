@@ -1,5 +1,5 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { exerciseDb, progressDb } from "@/lib/db";
 import type { ProgressInput } from "@/types";
 
@@ -32,7 +32,7 @@ export async function GET(request: NextRequest, context: RouteContext) {
 }
 
 export async function POST(request: NextRequest, context: RouteContext) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }
@@ -89,7 +89,7 @@ export async function POST(request: NextRequest, context: RouteContext) {
 }
 
 export async function PATCH(request: NextRequest, context: RouteContext) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }

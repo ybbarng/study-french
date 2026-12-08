@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { parsePracticeRange } from "@/features/expressions/lib/practice-range";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { progressDb } from "@/lib/db";
 
 // 말하기 표현 연습의 연습 범위. 폰과 맥이 같이 보도록 progress.db 에 둔다.
@@ -32,7 +32,7 @@ export async function GET() {
 
 // 쓰기는 암호 보호: { range: { mode: "cumulative"|"single"|"span", from?: "MM-DD", to: "MM-DD" } }
 export async function POST(request: NextRequest) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }

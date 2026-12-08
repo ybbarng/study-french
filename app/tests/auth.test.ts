@@ -1,116 +1,47 @@
 import type { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-// 환경변수 모킹을 위해 auth 모듈을 동적으로 import
+// ADMIN_PASSWORD 는 auth 모듈을 불러올 때 읽으므로 테스트마다 새로 불러온다
 describe("auth", () => {
-  const createMockRequest = (password?: string, ip?: string): NextRequest => {
-    const headers = new Headers();
-    if (password) {
-      headers.set("x-admin-password", password);
-    }
-    if (ip) {
-      headers.set("x-forwarded-for", ip);
-    }
-    return {
-      headers,
-    } as unknown as NextRequest;
+  const createMockRequest = (password?: string, ip = "192.168.0.10"): NextRequest => {
+    const headers = new Headers({ "x-forwarded-for": ip });
+    if (password) headers.set("x-admin-password", password);
+    return { headers } as unknown as NextRequest;
   };
 
-  describe("verifyPasswordWithRateLimit", () => {
-    beforeEach(() => {
-      vi.resetModules();
-    });
+  beforeEach(() => {
+    vi.resetModules();
+  });
 
-    afterEach(() => {
-      vi.unstubAllEnvs();
-    });
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
 
-    it("should return 503 when ADMIN_PASSWORD is not set", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "");
+  describe("verifyAdminPassword", () => {
+    const load = async (password: string) => {
+      vi.stubEnv("ADMIN_PASSWORD", password);
+      return (await import("../src/lib/auth")).verifyAdminPassword;
+    };
 
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const request = createMockRequest("any-password", "192.168.2.1");
-
-      const result = verifyPasswordWithRateLimit(request);
+    it("서버에 암호가 설정되지 않았으면 503 을 준다", async () => {
+      const verify = await load("");
+      const result = verify(createMockRequest("any-password"));
 
       expect(result.success).toBe(false);
       if (!result.success) {
-        const json = await result.response.json();
         expect(result.response.status).toBe(503);
-        expect(json.error).toContain("ADMIN_PASSWORD");
+        expect((await result.response.json()).error).toContain("ADMIN_PASSWORD");
       }
     });
 
-    it("should return success when password matches", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const request = createMockRequest("correct-password", "192.168.2.2");
-
-      const result = verifyPasswordWithRateLimit(request);
-
-      expect(result.success).toBe(true);
+    it("맞는 암호면 통과시킨다", async () => {
+      const verify = await load("correct-password");
+      expect(verify(createMockRequest("correct-password")).success).toBe(true);
     });
 
-    it("should return 401 when password is incorrect", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const request = createMockRequest("wrong-password", "192.168.2.3");
-
-      const result = verifyPasswordWithRateLimit(request);
-
-      expect(result.success).toBe(false);
-      if (!result.success) {
-        expect(result.response.status).toBe(401);
-      }
-    });
-
-    it("should return 401 when no password provided", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const request = createMockRequest(undefined, "192.168.2.4");
-
-      const result = verifyPasswordWithRateLimit(request);
-
-      expect(result.success).toBe(false);
-      if (!result.success) {
-        expect(result.response.status).toBe(401);
-      }
-    });
-
-    it("should return 429 after too many failed attempts", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const ip = "192.168.2.5";
-
-      // 20번 실패
-      for (let i = 0; i < 20; i++) {
-        const request = createMockRequest("wrong", ip);
-        verifyPasswordWithRateLimit(request);
-      }
-
-      // 21번째 시도
-      const request = createMockRequest("wrong", ip);
-      const result = verifyPasswordWithRateLimit(request);
-
-      expect(result.success).toBe(false);
-      if (!result.success) {
-        expect(result.response.status).toBe(429);
-        const json = await result.response.json();
-        expect(json.error).toContain("Trop de tentatives");
-      }
-    });
-
-    it("틀린 암호의 401 메시지에 남은 횟수를 알리지 않는다", async () => {
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-
-      const { verifyPasswordWithRateLimit } = await import("../src/lib/auth");
-      const request = createMockRequest("wrong", "192.168.2.6");
-
-      const result = verifyPasswordWithRateLimit(request);
+    it("틀린 암호면 남은 횟수 없이 401 을 준다", async () => {
+      const verify = await load("correct-password");
+      const result = verify(createMockRequest("wrong-password"));
 
       expect(result.success).toBe(false);
       if (!result.success) {
@@ -118,93 +49,45 @@ describe("auth", () => {
         expect(await result.response.json()).toEqual({ error: "Mot de passe incorrect." });
       }
     });
-  });
 
-  describe("verifyPasswordWithRateLimit 의 시도 횟수", () => {
-    let verifyPasswordWithRateLimit: typeof import("../src/lib/auth").verifyPasswordWithRateLimit;
-    beforeEach(async () => {
-      vi.resetModules();
-      vi.stubEnv("ADMIN_PASSWORD", "correct-password");
-      ({ verifyPasswordWithRateLimit } = await import("../src/lib/auth"));
+    it("암호 헤더가 없으면 401 을 준다", async () => {
+      const verify = await load("correct-password");
+      const result = verify(createMockRequest(undefined));
+
+      expect(result.success).toBe(false);
+      if (!result.success) expect(result.response.status).toBe(401);
     });
 
-    afterEach(() => {
-      vi.unstubAllEnvs();
-    });
-
-    const errorOf = async (result: { success: boolean; response?: Response }) =>
-      result.success ? "success" : (await (result.response as Response).json()).error;
-
-    const failTimes = async (n: number, ip: string) => {
-      const messages = [];
-      for (let i = 0; i < n; i++) {
-        messages.push(await errorOf(verifyPasswordWithRateLimit(createMockRequest("wrong", ip))));
+    it("같은 IP 에서 여러 번 틀린 뒤에도 맞는 암호는 통과한다", async () => {
+      const verify = await load("correct-password");
+      const statuses = [];
+      for (let i = 0; i < 30; i++) {
+        const result = verify(createMockRequest("wrong", "192.168.0.20"));
+        statuses.push(result.success ? 200 : result.response.status);
       }
-      return messages;
-    };
 
-    it("스무 번 틀릴 때까지는 401, 스물한 번째부터 429 를 준다", async () => {
-      const messages = await failTimes(21, "192.168.3.1");
-      expect(messages.slice(0, 20)).toEqual(Array(20).fill("Mot de passe incorrect."));
-      expect(messages[20]).toBe("Trop de tentatives. Réessayez dans 15 minute(s).");
-    });
-
-    it("맞는 암호를 넣으면 실패 횟수를 지워 다시 스무 번까지 틀릴 수 있다", async () => {
-      const ip = "192.168.3.2";
-      await failTimes(19, ip);
-      expect(verifyPasswordWithRateLimit(createMockRequest("correct-password", ip)).success).toBe(
-        true
-      );
-      const messages = await failTimes(21, ip);
-      expect(messages[19]).toBe("Mot de passe incorrect.");
-      expect(messages[20]).toBe("Trop de tentatives. Réessayez dans 15 minute(s).");
-    });
-
-    it("맞는 암호로 여러 번 요청해도 막히지 않는다", async () => {
-      const results = [];
-      for (let i = 0; i < 7; i++) {
-        results.push(
-          verifyPasswordWithRateLimit(createMockRequest("correct-password", "192.168.3.3")).success
-        );
-      }
-      expect(results).toEqual([true, true, true, true, true, true, true]);
+      expect(statuses).toEqual(Array(30).fill(401));
+      expect(verify(createMockRequest("correct-password", "192.168.0.20")).success).toBe(true);
     });
   });
 
   describe("verifyPassword (legacy)", () => {
-    beforeEach(() => {
-      vi.resetModules();
-    });
-
-    afterEach(() => {
-      vi.unstubAllEnvs();
-    });
-
-    it("should return false when ADMIN_PASSWORD is not set", async () => {
+    it("서버에 암호가 설정되지 않았으면 false", async () => {
       vi.stubEnv("ADMIN_PASSWORD", "");
-
       const { verifyPassword } = await import("../src/lib/auth");
-      const request = createMockRequest("any-password");
-
-      expect(verifyPassword(request)).toBe(false);
+      expect(verifyPassword(createMockRequest("any-password"))).toBe(false);
     });
 
-    it("should return true when password matches", async () => {
+    it("맞는 암호면 true", async () => {
       vi.stubEnv("ADMIN_PASSWORD", "test-password");
-
       const { verifyPassword } = await import("../src/lib/auth");
-      const request = createMockRequest("test-password");
-
-      expect(verifyPassword(request)).toBe(true);
+      expect(verifyPassword(createMockRequest("test-password"))).toBe(true);
     });
 
-    it("should return false when password is incorrect", async () => {
+    it("틀린 암호면 false", async () => {
       vi.stubEnv("ADMIN_PASSWORD", "test-password");
-
       const { verifyPassword } = await import("../src/lib/auth");
-      const request = createMockRequest("wrong-password");
-
-      expect(verifyPassword(request)).toBe(false);
+      expect(verifyPassword(createMockRequest("wrong-password"))).toBe(false);
     });
   });
 });

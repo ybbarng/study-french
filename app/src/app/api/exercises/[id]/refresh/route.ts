@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { scrapeExerciseDetail } from "@/features/exercises/lib/scraper";
-import { verifyPasswordWithRateLimit } from "@/lib/auth";
+import { verifyAdminPassword } from "@/lib/auth";
 import { exerciseDb, progressDb } from "@/lib/db";
 
 interface RouteParams {
@@ -8,7 +8,7 @@ interface RouteParams {
 }
 
 export async function POST(request: NextRequest, { params }: RouteParams) {
-  const auth = verifyPasswordWithRateLimit(request);
+  const auth = verifyAdminPassword(request);
   if (!auth.success) {
     return auth.response;
   }
