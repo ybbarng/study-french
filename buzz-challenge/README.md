@@ -9,7 +9,7 @@ Buzzvil 사내 챌린지에 분기별로 참여한 기록. 각 분기 폴더에 
 | **2026 Q1** (1\~3월) | 듣기 | Focus (1개월) | RFI 「Français facile」 연습 문제를 매달 날짜 수만큼(1월 31·2월 28·3월 31) | 연습 사이트 화면이 인증 | [1월](https://study-fr.byb.kr/buzz-challenge/janvier) · [2월](https://study-fr.byb.kr/buzz-challenge/fevrier) · [3월](https://study-fr.byb.kr/buzz-challenge/mars) · [app/docs/BUZZ-CHALLENGE.md](../app/docs/BUZZ-CHALLENGE.md) |
 | **2026 Q2** (4\~6월) | 문법 | Focus (1개월) | 월말누적평가 95점 이상 | ✅ 4·5·6월 전부 통과 | [Q2/](Q2/) |
 | **2026 Q3** (7\~9월) | 작문 | Focus (1개월) | 매달 1,500단어 이상 작문 | ✅ 7·8·9월 전부 달성 | [Q3/](Q3/) |
-| **2026 Q4** (10\~12월) | 말하기 | Focus (1개월) | 매달 ChatGPT 프랑스어 회화 **30세션 이상** (유연 조정) | ✅ 10월 달성 · ⏳ 11월 | [Q4/](Q4/) |
+| **2026 Q4** (10\~12월) | 말하기 | Focus (1개월) | 매달 ChatGPT 프랑스어 회화 **30세션 이상** (유연 조정) | ✅ 10·11·12월 전부 달성 (90세션) | [Q4/](Q4/) |
 
 ## 챌린지 방식
 - **Focus Challenge**: 매달 달성 여부를 인증하는 단기집중형.
