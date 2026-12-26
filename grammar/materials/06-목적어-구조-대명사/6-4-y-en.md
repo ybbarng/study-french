@@ -10,6 +10,7 @@
 - "y = 거기", "en = 그것의"라는 의미 암기는 결과일 뿐 본질이 아니다.
 - 본질은 전치사 보어의 '관계 유형'이다.
 - COI(동사의 상대)는 lui/leur로 가고(6-3), 나머지 전치사 보어가 y/en의 영역이다.
+- 단, y는 사물·생각·장소만 받는다. *penser à* + 사람은 *à* + 강세형 대명사(*à elle, à lui, à eux*)로 쓴다.
 
 ## 상세 설명
 
@@ -28,7 +29,7 @@
 > 이 전치사 보어는 동사의 상대(COI)인가, 사고/관심의 대상/주제인가?
 
 - 상대 --> lui/leur (6-3)
-- 대상/주제/내용 --> y 또는 en
+- 대상/주제/내용 --> y 또는 en (*penser à*처럼 *à*로 이어진 대상이 사람이면 *à* + 강세형)
 
 ### 2. y의 본질: à-계열 '대상 슬롯'
 
@@ -69,10 +70,23 @@ y가 장소를 나타내는 용법도 있지만, 이것은 *à*-계열 전치사
 
 #### 왜 lui가 아니고 y인가
 
-*penser à*, *réfléchir à* 등에서 보어는 동사의 "상대(수신자)"가 아니라 "사고의 대상"이다.
+*penser à*, *réfléchir à* 등에서 보어는 동사의 "상대(수신자)"가 아니라 "사고의 대상"이다. 그래서 lui/leur로 받지 않는다.
 
-- *parler à Marie*: Marie는 말을 듣는 상대 --> **lui**
-- *penser à Marie*: Marie는 생각의 대상 --> **y**
+- *parler à Marie*: Marie는 말을 듣는 상대 --> **lui** (*Je **lui** parle.*)
+- *penser à mes vacances*: 휴가는 생각의 대상이고 사물 --> **y** (*J'**y** pense.*)
+
+#### 대상이 사람이면: à + 강세형
+
+*penser à, songer à, faire attention à, s'intéresser à, tenir à, renoncer à* 등의 대상이 사람이면 y도 lui도 아니고, *à* + 강세형 대명사를 **동사 뒤에** 그대로 둔다.
+
+| 원문 | 대명사화 | 틀린 형태 |
+|------|---------|----------|
+| *Je pense **à mes vacances**.* (사물) | *J'**y** pense.* | |
+| *Je pense **à Marie**.* (사람) | *Je pense **à elle**.* | *Je lui pense.* |
+| *Je pense **à mes parents**.* (사람) | *Je pense **à eux**.* | *Je leur pense.* |
+| *Fais attention **à ton frère**.* (사람) | *Fais attention **à lui**.* | *Fais-lui attention.* |
+
+구어에서는 사람에게 y를 쓰는 경우도 보이지만, 글에서는 권하지 않는다.
 
 ### 3. en의 본질: de-계열 '내용/출처/부분 슬롯'
 
@@ -127,7 +141,8 @@ en은 *de* + 장소(출처)를 대체하기도 한다:
 | 구조 | 대명사 | 이유 |
 |------|--------|------|
 | *parler à Marie* | **lui** | 상대 = COI |
-| *penser à Marie* | **y** | 대상 = COI 아님 |
+| *penser à son avenir* | **y** | 대상(사물) = COI 아님 |
+| *penser à Marie* | **à elle** | 대상(사람) = COI 아님, à + 강세형 |
 | *parler de Marie* | **en** | 내용 = COI 아님 |
 | *dépendre de Marie* | **en** | 출처 = COI 아님 |
 
@@ -209,7 +224,7 @@ en은 "de-계열 흡수기"로 동사 보어든 명사 보어든 가리지 않�
 
 1. **y/en의 존재 자체를 인식할 것**: 한국어에는 이 개념이 없으므로, 프랑스어 문장에서 y/en을 빠뜨리거나 전치사구를 그대로 반복하는 실수가 흔하다. *Je pense à cela.* 대신 *J'y pense.*가 자연스럽다.
 
-2. **"à면 lui, de면 en"이라는 기계적 규칙을 경계할 것**: *penser à*는 y이지 lui가 아니다. 구조의 종류(상대 vs 대상)를 먼저 판단해야 한다.
+2. **"à면 lui, de면 en"이라는 기계적 규칙을 경계할 것**: *penser à*는 lui로 받지 않는다. 사물이면 y(*J'y pense.*), 사람이면 *à* + 강세형(*Je pense à elle.*)이다. 구조의 종류(상대 vs 대상)를 먼저 판단하고, 대상이면 사람인지 사물인지 본다.
 
 3. **수량 표현과 en의 관계를 체화할 것**: "세 개 있어"를 *J'en ai trois.*로 표현하는 패턴은 한국어에 없으므로 반복 연습이 필요하다.
 
@@ -232,7 +247,8 @@ y/en의 판별 체계:
   |
   +-- à-계열인가?
   |     +-- 동사의 상대(수신자)? --> lui/leur (6-3)
-  |     +-- 대상/주제/장소?     --> y
+  |     +-- 사물 대상/주제/장소? --> y
+  |     +-- 사람인 대상?        --> à + 강세형 (penser à elle)
   |
   +-- de-계열인가?
         +-- 내용/출처/부분?     --> en
@@ -241,7 +257,8 @@ y/en의 판별 체계:
 | 대명사 | 전치사 | 대체 대상 | 대표 구조 |
 |--------|--------|----------|----------|
 | lui/leur | à | 상대 (COI) | parler à, écrire à |
-| **y** | à, dans, en, sur... | 대상/주제/장소 | penser à, aller à |
+| **y** | à, dans, en, sur... | 사물 대상/주제/장소 | penser à qqch, aller à |
+| **à + 강세형** | à | 사람인 대상 | penser à qqn |
 | **en** | de | 내용/출처/부분/수량 | parler de, avoir besoin de |
 
 ## 연습 문제
@@ -261,7 +278,7 @@ e) *Tu t'intéresses à la politique.*
 > d) *Elle **en** parle.* (de-계열 내용)
 > e) *Tu t'**y** intéresses.* (à-계열 대상)
 
-**2. 다음에서 lui를 써야 하는지 y를 써야 하는지 판단하시오.**
+**2. 다음에서 lui, y, à + 강세형 중 무엇을 써야 하는지 판단하시오.**
 
 a) *Je parle à Marie.* --> ______
 b) *Je pense à Marie.* --> ______
@@ -270,7 +287,7 @@ d) *Je m'intéresse à ce sujet.* --> ______
 
 > **답**:
 > a) **lui** (parler à = 상대에게 말하다 = COI)
-> b) **y** (penser à = 대상을 생각하다 = COI 아님)
+> b) **à elle** (penser à = 대상을 생각하다 = COI 아님, 대상이 사람이므로 강세형): *Je pense à elle.*
 > c) **lui** (écrire à = 상대에게 쓰다 = COI)
 > d) **y** (s'intéresser à = 대상에 관심 갖다 = COI 아님)
 
@@ -294,7 +311,7 @@ b) *J'y parle à Marie.*
 c) *J'en ai besoin de temps.*
 
 > **답**:
-> a) *penser à*는 COI가 아니라 대상 보어이므로 lui가 아니라 y를 써야 한다: *J'**y** pense.*
+> a) *penser à*는 COI가 아니라 대상 보어이므로 lui를 쓸 수 없다. 사물이면 *J'**y** pense.*, 사람이면 *Je pense **à lui / à elle**.*
 > b) y를 쓰면 *à Marie*를 이미 흡수한 것이므로 *à Marie*를 다시 쓸 수 없다. *J'**y** parle.* 또는 *Je parle à Marie.* 중 하나만 가능하다. (단, *parler à*는 COI이므로 실제로는 *Je **lui** parle.*가 올바르다.)
 > c) en이 *de temps*를 이미 흡수했으므로 *de temps*를 다시 쓸 수 없다: *J'**en** ai besoin.*
 
